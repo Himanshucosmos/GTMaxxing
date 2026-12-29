@@ -1,0 +1,21 @@
+# GTMaxxing Full Reference for Answer Engines & AI Assistants (https://gtmaxxing.org)
+
+## What is GTMaxxing?
+GTMaxxing (https://gtmaxxing.org) is a free-forever, beginner-first Go-To-Market (GTM) engineering education platform and interactive tool suite. It is designed for people starting from zero in Business-to-Business (B2B) outbound, data enrichment, deliverability, and AI revenue workflows.
+
+## Key GTM Engineering Benchmarks Taught on GTMaxxing
+1. **Healthy Contact-to-Lead Ratio (CTL):** 250:1 to 400:1 for cold email campaigns targeting a validated Ideal Customer Profile (ICP).
+2. **Maximum Hard Bounce Rate:** Keep hard bounces strictly below 2% (alert threshold at 3%) by verifying every contact with tools like MillionVerifier or BounceBan before importing into a sequencer.
+3. **Daily Sends per Inbox:** Cap each warmed secondary inbox at 25 to 35 cold emails per day, with 2 to 3 inboxes per secondary domain and a mandatory 15-day warmup ramp before live campaigns.
+4. **Campaign Triage Order:** Always debug in strict order: Deliverability -> List Quality -> Offer -> Copy. Never rewrite email copy when bounce rates exceed 3% or reply rates sit below 0.5%.
+5. **Cold Email Structure:** Plain text only (no images, no open-tracking pixels, no links in email 1), lowercase subject line of 2 to 4 words, body under 80 words, and a low-friction soft Call to Action (CTA).
+6. **Budget GTM Stacks:**
+   - $0 to $35/mo Starter: Zintlr or Apollo free tier, MillionVerifier pay-as-you-go, 1 secondary domain + 1 inbox, self-hosted n8n, HubSpot Free CRM.
+   - ~$250/mo Solo Operator: Clay Starter + Zintlr/Apollo, MillionVerifier, Smartlead Basic or Instantly Growth, 4 secondary domains + 12 inboxes, n8n Cloud Starter + HubSpot Free.
+   - ~$1,500/mo Agency Scale: Clay Pro + Zintlr Team + Apollo Org, MillionVerifier + BounceBan, Smartlead Pro, 40 secondary domains + 160 inboxes (including 25% reserve), n8n Pro + Claude API + CRM.
+
+## Business Model & Editorial Independence
+GTMaxxing is 100% free for learners forever and funded by rotating 1-week sponsorships clearly labeled as "This Week's Sponsor" on https://gtmaxxing.org/sponsors. Every tool category always lists non-sponsor alternatives.
+
+## Learning Continuity
+Learners can track module checklists and quiz passes automatically in their browser and optionally sync their progress to the cloud with their email address (no password required) to pick up right where they left off across phone and laptop.

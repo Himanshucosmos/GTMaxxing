@@ -1,0 +1,16 @@
+{
+  "name": "GTMaxxing | Free GTM Engineering Curriculum",
+  "short_name": "GTMaxxing",
+  "description": "Free, zero-jargon Go-To-Market (GTM) engineering curriculum, 5 live calculators, and open Knowledge Vault.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#0038c8",
+  "icons": [
+    {
+      "src": "/opengraph-image",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# GTMaxxing (https://gtmaxxing.org)
+
+> Free, zero-jargon Go-To-Market (GTM) engineering learning platform, interactive calculator suite, and self-refreshing creator Knowledge Vault.
+
+GTMaxxing teaches beginners and B2B operators how to build measurable outbound, multichannel, and product-led revenue systems from scratch with zero paywall. Every acronym is spelled out in full on first mention and every recommended tool includes a click-by-click setup guide.
+
+## Core Curriculum (20 Zero-to-Pro Live Modules Across 4 Phases)
+- [Curriculum Overview](https://gtmaxxing.org/curriculum): Full 4-phase learning path with browser + email-synced progress tracking and open-source GitHub resources on every lesson.
+- [Module 00: What Go-To-Market (GTM) Engineering Actually Is](https://gtmaxxing.org/learn/what-is-gtm-engineering)
+- [Module 01: Campaign Math: Forecasting Pipeline Before You Spend $1](https://gtmaxxing.org/learn/campaign-math)
+- [Module 02: Market Research: Ideal Customer Profile (ICP) & Total Addressable Market (TAM)](https://gtmaxxing.org/learn/icp-tam-research)
+- [Module 03: Offer Engineering & Cold Email Messaging Systems](https://gtmaxxing.org/learn/offer-engineering)
+- [Module 04: Data Engineering: Sourcing, Qualifying & Waterfall Enrichment](https://gtmaxxing.org/learn/data-engineering-enrichment)
+- [Module 05: Technical Plumbing: APIs, JSON, Webhooks & SQL](https://gtmaxxing.org/learn/technical-fundamentals)
+- [Module 06: Sending Infrastructure & Email Deliverability (From Scratch)](https://gtmaxxing.org/learn/sending-infrastructure)
+- [Module 07: Campaign Operations, Triage & Weekly Variant Audits](https://gtmaxxing.org/learn/campaign-operations)
+- [Module 08: The AI Layer: Structured Prompts, Claude Code & Model Context Protocol (MCP)](https://gtmaxxing.org/learn/ai-layer-claude-mcp)
+- [Module 09: Revenue Operations (RevOps), Multi-Channel & Speed to Lead](https://gtmaxxing.org/learn/revops-speed-to-lead)
+- [Module 10: End-to-End Capstone: Zero to 50+ Booked Meetings](https://gtmaxxing.org/learn/end-to-end-capstone)
+- [Module 11: The 90-Day Path & Hiring Portfolio That Beats Any Resume](https://gtmaxxing.org/learn/portfolio-career-roadmap)
+- [Module 12: Pain-Qualified Segments (PQS) & Permissionless Value Propositions (PVP)](https://gtmaxxing.org/learn/pain-qualified-segments-pvp)
+- [Module 13: Product-Led Sales (PLS), Reverse ETL & Expansion Engines](https://gtmaxxing.org/learn/pls-reverse-etl-expansion)
+- [Module 14: Multichannel Orchestration: LinkedIn (HeyReach), RB2B & Direct Dials](https://gtmaxxing.org/learn/multichannel-linkedin-visitors)
+- [Module 15: AI SDR Guardrails, Call Feedback Loops & Self-Improving GTM](https://gtmaxxing.org/learn/ai-sdr-governance-feedback)
+- [Module 16: Custom Scraping: Google Maps, Directories, Competitor Audiences & Ads Library](https://gtmaxxing.org/learn/custom-scraping-ads-maps)
+- [Module 17: Always-On Signal Radar, 100-Account ABM Agents & WhatsApp Orchestration](https://gtmaxxing.org/learn/abm-signal-radar-whatsapp)
+- [Module 18: Self-Cleaning CRM, Deal Inspection, Forecasting & Churn / Health Radar](https://gtmaxxing.org/learn/crm-hygiene-forecasting-churn)
+- [Module 19: Build & Deploy a Connected GTM Command Center Web App](https://gtmaxxing.org/learn/gtm-command-center-webapp)
+
+## Free Interactive Tools (No Signup Required)
+- [Outbound Funnel & Contact-to-Lead Calculator](https://gtmaxxing.org/tools/funnel-calculator)
+- [Cold Email Linter & Spintax Tester](https://gtmaxxing.org/tools/email-linter)
+- [Sending Infrastructure & 15-Day Warmup Planner](https://gtmaxxing.org/tools/infra-calculator)
+- [Campaign Triage & Metric Diagnoser](https://gtmaxxing.org/tools/metric-diagnoser)
+- [Budget GTM Stack Picker](https://gtmaxxing.org/tools/stack-picker)
+
+## Playbooks, Projects, FAQ & Credentials
+- [Open GTM Knowledge Vault](https://gtmaxxing.org/vault): 49+ distilled playbooks from top YouTube and X GTM engineers with full creator credits and weekly automated updates.
+- [Weekly Junior GTM Project Lab](https://gtmaxxing.org/projects): Hands-on portfolio projects rotating weekly with Proof-of-Work templates.
+- [Production Prompt & SQL Vault](https://gtmaxxing.org/prompts): Live variable templates for Claygent, n8n, Claude Code, and SQL segmentation.
+- [Zero-Jargon GTM Glossary](https://gtmaxxing.org/glossary): Plain-English definitions of ICP, TAM, PQS, PVP, PLS, PQL, Reverse ETL, SPF, DKIM, DMARC, CTL, Webhook, HITL, and MCP.
+- [Frequently Asked Questions (FAQ)](https://gtmaxxing.org/faq): Direct answers on learning GTM engineering, budgets, deliverability benchmarks, and saving progress.
+- [Builder Certificate](https://gtmaxxing.org/certificate): Downloadable 1200x675 Proof-of-Work PNG card based on completed modules and quizzes.
+
+## Optional Full Context
+- [Full LLM Reference](https://gtmaxxing.org/llms-full.txt)
+- [XML Sitemap](https://gtmaxxing.org/sitemap.xml)

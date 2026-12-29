@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "gtmaxxing",
+  "main": "custom-worker.ts",
+  "compatibility_date": "2026-04-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "GTMAXXING_KV",
+      "id": "9cfa92cf9772400584e3839740a39188"
+    }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://gtmaxxing.org"
+  },
+  "triggers": {
+    "crons": ["0 9 * * 1"]
+  },
+  "observability": {
+    "enabled": true
+  }
+}
