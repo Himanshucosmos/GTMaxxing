@@ -160,7 +160,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "Sponsors & Free Model",
     question: "How can someone sponsor GTMaxxing for a week?",
     answer:
-      "Anyone (SaaS tool, agency, newsletter, solo founder, or creator) can claim one of our 5 rotating Weekly Site Sponsor slots for $20 per week directly on the Sponsors page or by emailing himanshu.cosmos9@gmail.com. Every sponsor gets featured across the homepage, tools, curriculum, and bi-weekly changelog, plus verified click counts from our privacy-first redirect ledger.",
+      "Anyone (SaaS tool, agency, solo founder, or creator) can claim one of our 10 rotating Weekly Site Sponsor slots for $20 per week directly on the Sponsors page or by emailing himanshu.cosmos9@gmail.com. Every sponsor gets featured with their logo and tracked link, plus verified click counts from our privacy-first redirect ledger.",
     relatedHref: "/sponsors#apply",
     relatedLabel: "Claim a $20/wk Slot",
   },

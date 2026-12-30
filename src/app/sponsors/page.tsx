@@ -29,7 +29,7 @@ const WEEKLY_SLOTS = [
     number: "SLOT 03",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & bi-weekly email",
+    note: "Sponsor your company here for 7 days",
     logo: null as string | null,
     href: null as string | null,
   },
@@ -38,7 +38,7 @@ const WEEKLY_SLOTS = [
     number: "SLOT 04",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & bi-weekly email",
+    note: "Sponsor your company here for 7 days",
     logo: null as string | null,
     href: null as string | null,
   },
@@ -47,17 +47,62 @@ const WEEKLY_SLOTS = [
     number: "SLOT 05",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & bi-weekly email",
+    note: "Sponsor your company here for 7 days",
+    logo: null as string | null,
+    href: null as string | null,
+  },
+  {
+    id: "slot-06",
+    number: "SLOT 06",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Sponsor your company here for 7 days",
+    logo: null as string | null,
+    href: null as string | null,
+  },
+  {
+    id: "slot-07",
+    number: "SLOT 07",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Sponsor your company here for 7 days",
+    logo: null as string | null,
+    href: null as string | null,
+  },
+  {
+    id: "slot-08",
+    number: "SLOT 08",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Sponsor your company here for 7 days",
+    logo: null as string | null,
+    href: null as string | null,
+  },
+  {
+    id: "slot-09",
+    number: "SLOT 09",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Sponsor your company here for 7 days",
+    logo: null as string | null,
+    href: null as string | null,
+  },
+  {
+    id: "slot-10",
+    number: "SLOT 10",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Sponsor your company here for 7 days",
     logo: null as string | null,
     href: null as string | null,
   },
 ];
 
 const INCLUDED = [
-  "7 full days featured across homepage, 20 modules, and 5 live tools",
-  "Mention + tracked link in the next bi-weekly changelog & GTM digest",
+  "7 full days featured on the homepage sponsor wall with your logo & link",
   "Verified outbound click report from /api/go at week's end",
   "Open to anyone: SaaS tools, solo founders, agencies, or creators",
+  "Zero approval hoops: claim your tile and go live fast",
 ];
 
 export default function SponsorsPage() {
@@ -75,6 +120,13 @@ export default function SponsorsPage() {
       const params = new URLSearchParams(window.location.search);
       if (params.get("checkout") === "success") {
         setCheckoutSuccessSlot(params.get("slot") || "your weekly slot");
+      }
+      const requestedSlot = params.get("slot");
+      if (
+        requestedSlot &&
+        WEEKLY_SLOTS.some((s) => s.id === requestedSlot && s.status === "open")
+      ) {
+        setSlotId(requestedSlot);
       }
     } catch {
       // ignore
@@ -155,14 +207,14 @@ export default function SponsorsPage() {
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 border border-[#c7d8ff] bg-[#eef3ff] px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]">
             <span className="h-1.5 w-1.5 bg-[#0038c8] dark:bg-[#60a5fa]" />
-            <span>5 Weekly Slots · $20 Flat · Open to Anyone</span>
+            <span>10 Weekly Slots · $20 Flat · Open to Anyone</span>
           </div>
           <h1 className="mt-3 text-3xl font-medium leading-[1.1] tracking-[-0.03em] text-[#09090b] dark:text-white sm:text-4xl">
             Weekly Site Sponsor: $20 / week.
           </h1>
           <p className="mt-2.5 text-[14px] leading-[22px] text-[#52525b] dark:text-[#94a3b8]">
-            One flat price. 5 rotating sponsor slots every week. Open to any SaaS product, solo
-            founder, agency, newsletter, or creator. Zero approval hoops.
+            One flat price. 10 rotating sponsor tiles every week. Open to any SaaS product, solo
+            founder, agency, or creator. Zero approval hoops.
           </p>
         </div>
 
@@ -216,18 +268,18 @@ export default function SponsorsPage() {
             </ul>
           </div>
 
-          {/* LIVE 5-SLOT WEEKLY WALL */}
+          {/* LIVE 10-SLOT WEEKLY WALL */}
           <div>
             <div className="mb-3 flex items-center justify-between">
               <p className="font-mono text-[11px] uppercase tracking-wider text-[#71717a]">
-                1. Pick an open slot (3 of 5 available this week)
+                1. Pick an open slot (8 of 10 available this week)
               </p>
               <span className="font-mono text-[10px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
                 Rotates every Monday
               </span>
             </div>
 
-            <div className="grid gap-2.5 sm:grid-cols-1">
+            <div className="grid gap-2.5 sm:grid-cols-2">
               {WEEKLY_SLOTS.map((slot) => {
                 const isBooked = slot.status === "booked";
                 const active = slotId === slot.id;

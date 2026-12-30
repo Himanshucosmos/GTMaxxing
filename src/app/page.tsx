@@ -370,12 +370,12 @@ export default function HomePage() {
             href="/sponsors"
             className="inline-flex items-center gap-1.5 font-mono text-[12px] font-semibold uppercase tracking-wider text-[#0038c8] hover:underline dark:text-[#60a5fa]"
           >
-            $20 / week · 3 of 5 slots open
+            $20 / week · 8 of 10 slots open
             <ArrowUpRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
-        {/* COMPACT 5-SLOT WEEKLY SPONSOR STRIP ($20/WK) */}
+        {/* 10-SLOT WEEKLY SPONSOR WALL (2 ROWS x 5 COLUMNS · $20/WK) */}
         <div className="mt-6 grid grid-cols-1 border-l border-t border-[#e4e4e7] dark:border-[#1e293b] sm:grid-cols-2 lg:grid-cols-5">
           {/* SLOT 01: ACTIVE WEEKLY SPONSOR */}
           <a
@@ -445,16 +445,57 @@ export default function HomePage() {
             </div>
           </a>
 
-          {/* SLOTS 03 TO 05: OPEN $20/WEEK IMPULSE SLOTS */}
-          {["03", "04", "05"].map((num) => (
+          {/* SLOTS 03 TO 10: 8 OPEN $20/WEEK SPOTS */}
+          {[
+            {
+              num: "03",
+              title: "+ Your Company Here",
+              copy: "Put your tool, agency, or project in front of GTM builders.",
+            },
+            {
+              num: "04",
+              title: "+ Claim This Spot",
+              copy: "Sponsor your brand for 7 days. Open to anyone.",
+            },
+            {
+              num: "05",
+              title: "+ Feature Your Stack",
+              copy: "Reach founders & outbound engineers picking tools today.",
+            },
+            {
+              num: "06",
+              title: "+ Go Live Today",
+              copy: "Zero hoops. Drop your logo & link, go live in minutes.",
+            },
+            {
+              num: "07",
+              title: "+ Back Free GTM",
+              copy: "Help keep GTMaxxing free forever for new builders.",
+            },
+            {
+              num: "08",
+              title: "+ Plug Your Product",
+              copy: "SaaS, agency, solo founder, or creator. All welcome.",
+            },
+            {
+              num: "09",
+              title: "+ Grab This Tile",
+              copy: "7 days on the homepage with verified click tracking.",
+            },
+            {
+              num: "10",
+              title: "+ Final Weekly Spot",
+              copy: "Lock in the last tile on this week's board for $20.",
+            },
+          ].map((slot) => (
             <Link
-              key={num}
-              href="/sponsors#apply"
+              key={slot.num}
+              href={`/sponsors?slot=slot-${slot.num}#apply`}
               className="group flex flex-col justify-between border-b border-r border-[#e4e4e7] bg-white p-5 transition-colors duration-75 hover:border-[#0038c8] hover:bg-[#eef3ff]/45 dark:border-[#1e293b] dark:bg-[#0b1120] dark:hover:bg-[#0f172a]"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
-                  SLOT {num} · OPEN
+                  SLOT {slot.num} · OPEN
                 </span>
                 <span className="font-mono text-[11px] font-semibold text-[#0038c8] dark:text-[#60a5fa]">
                   $20/wk
@@ -462,10 +503,10 @@ export default function HomePage() {
               </div>
               <div className="mt-4">
                 <p className="text-[14px] font-medium text-[#09090b] group-hover:text-[#0038c8] dark:text-white dark:group-hover:text-[#60a5fa]">
-                  + Your Brand Here
+                  {slot.title}
                 </p>
-                <p className="mt-1 text-[12px] leading-[17px] text-[#71717a] dark:text-[#94a3b8]">
-                  7 days across site + bi-weekly email. Open to anyone.
+                <p className="mt-1.5 text-[12px] leading-[17px] text-[#71717a] dark:text-[#94a3b8]">
+                  {slot.copy}
                 </p>
               </div>
             </Link>

@@ -14,30 +14,23 @@ const SLOT_CATALOG: Record<
   }
 > = {
   "weekly-spotlight": {
-    label: "Weekly Site Sponsor (7 Days · 1 of 5 Slots)",
+    label: "Weekly Site Sponsor (7 Days · 1 of 10 Slots)",
     amountUsd: 20,
     envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
   },
-  "slot-02": {
-    label: "Weekly Site Sponsor · Slot #02 (7 Days)",
-    amountUsd: 20,
-    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
-  },
-  "slot-03": {
-    label: "Weekly Site Sponsor · Slot #03 (7 Days)",
-    amountUsd: 20,
-    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
-  },
-  "slot-04": {
-    label: "Weekly Site Sponsor · Slot #04 (7 Days)",
-    amountUsd: 20,
-    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
-  },
-  "slot-05": {
-    label: "Weekly Site Sponsor · Slot #05 (7 Days)",
-    amountUsd: 20,
-    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
-  },
+  ...Object.fromEntries(
+    Array.from({ length: 10 }, (_, idx) => {
+      const num = String(idx + 1).padStart(2, "0");
+      return [
+        `slot-${num}`,
+        {
+          label: `Weekly Site Sponsor · Slot #${num} (7 Days)`,
+          amountUsd: 20,
+          envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT" as const,
+        },
+      ];
+    })
+  ),
 };
 
 export async function POST(request: Request) {
