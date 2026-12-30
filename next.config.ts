@@ -6,8 +6,6 @@ if (process.env.NODE_ENV === "development") {
 }
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
   experimental: {
     turbopackPluginRuntimeStrategy: "forceWorkerThreads",
   },
