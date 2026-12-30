@@ -18,34 +18,34 @@ const WEEKLY_SLOTS = [
     number: "SLOT 02",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & weekly email",
+    note: "Homepage, tools, curriculum & bi-weekly email",
   },
   {
     id: "slot-03",
     number: "SLOT 03",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & weekly email",
+    note: "Homepage, tools, curriculum & bi-weekly email",
   },
   {
     id: "slot-04",
     number: "SLOT 04",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & weekly email",
+    note: "Homepage, tools, curriculum & bi-weekly email",
   },
   {
     id: "slot-05",
     number: "SLOT 05",
     status: "open" as const,
     sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & weekly email",
+    note: "Homepage, tools, curriculum & bi-weekly email",
   },
 ];
 
 const INCLUDED = [
   "7 full days featured across homepage, 20 modules, and 5 live tools",
-  "Mention + tracked link in that week's newsletter & changelog",
+  "Mention + tracked link in the next bi-weekly changelog & GTM digest",
   "Verified outbound click report from /api/go at week's end",
   "Open to anyone: SaaS tools, solo founders, agencies, or creators",
 ];

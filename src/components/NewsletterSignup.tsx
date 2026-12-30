@@ -28,8 +28,8 @@ export function NewsletterSignup({ source = "website" }: { source?: string }) {
       setStatus("done");
       setMessage(
         data.alreadySubscribed
-          ? `${email} is already on the dispatch list.`
-          : `Subscribed ${email}. You will get every changelog release and weekly GTM breakdown.`
+          ? `${email} is already on the bi-weekly dispatch list.`
+          : `Subscribed ${email}. You will get our bi-weekly changelog and GTM breakdown every 2 weeks.`
       );
     } catch {
       setStatus("error");

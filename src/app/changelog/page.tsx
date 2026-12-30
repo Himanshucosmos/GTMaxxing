@@ -69,11 +69,11 @@ export default function ChangelogPage() {
 
       <div className="mt-14 border border-[#d9d9d9] bg-white p-6 dark:border-[#262626] dark:bg-[#0a0a0a]">
         <h3 className="text-[16px] font-medium text-black dark:text-white">
-          Get changelog updates &amp; the GTM newsletter
+          Get bi-weekly changelog updates &amp; GTM notes
         </h3>
         <p className="mt-1 text-[13px] text-[#5c5c5c] dark:text-[#a3a3a3]">
-          No fluff. New modules, tool setup updates, and practical GTM systems delivered to your
-          inbox.
+          No fluff. New modules, tool setup updates, and practical GTM systems delivered every 2
+          weeks.
         </p>
         <div className="mt-4">
           <NewsletterSignup source="changelog" />

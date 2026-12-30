@@ -197,9 +197,9 @@ export default function AdminDispatchPage() {
     const res = await fetch("/api/vault").then((r) => r.json());
     const top5 = (res.items ?? []).slice(0, 5);
     if (top5.length === 0) return;
-    setSubject("GTMaxxing Weekly Vault Digest: Top 5 GTM Playbooks");
+    setSubject("GTMaxxing Bi-Weekly Vault Digest: Top 5 GTM Playbooks");
     setBody(
-      `Hey GTM builder,\n\nHere are the top 5 playbooks added to the GTMaxxing Knowledge Vault this week:\n\n` +
+      `Hey GTM builder,\n\nHere are the top 5 playbooks added to the GTMaxxing Knowledge Vault over the last 2 weeks:\n\n` +
         top5
           .map(
             (
@@ -609,7 +609,7 @@ export default function AdminDispatchPage() {
               required
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
-              placeholder="GTMaxxing Weekly: What changed in GTM this week"
+              placeholder="GTMaxxing Bi-Weekly: What changed in GTM"
               className="mt-1 w-full border border-[#e4e4e7] px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
           </label>

@@ -158,10 +158,10 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "how-to-sponsor-gtmaxxing",
     category: "Sponsors & Free Model",
-    question: "How can a B2B software company sponsor GTMaxxing for a week?",
+    question: "How can someone sponsor GTMaxxing for a week?",
     answer:
-      "Companies can reserve a 1-week rotating slot directly on our Sponsors page, choosing between the Weekly Site + Lab Sponsor, Changelog & Newsletter Sponsor, or Interactive Tool Co-Sponsor. Every sponsor receives verified outbound click metrics tracked transparently through our privacy-first redirect ledger.",
+      "Anyone (SaaS tool, agency, newsletter, solo founder, or creator) can claim one of our 5 rotating Weekly Site Sponsor slots for $20 per week directly on the Sponsors page or by emailing himanshu.cosmos9@gmail.com. Every sponsor gets featured across the homepage, tools, curriculum, and bi-weekly changelog, plus verified click counts from our privacy-first redirect ledger.",
     relatedHref: "/sponsors#apply",
-    relatedLabel: "Book a Weekly Slot",
+    relatedLabel: "Claim a $20/wk Slot",
   },
 ];

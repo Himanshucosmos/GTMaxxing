@@ -475,7 +475,7 @@ export default function HomePage() {
 
           <div className="mx-auto mt-10 max-w-md border-t border-[#d9d9d9] pt-8 text-left dark:border-[#2e2e2e]">
             <p className="mb-2.5 text-center font-mono text-[11px] uppercase tracking-wider text-[#737373] dark:text-[#8c8c8c]">
-              Monthly Stack Changelog
+              Bi-Weekly GTM Changelog
             </p>
             <NewsletterSignup />
           </div>
