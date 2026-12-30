@@ -1,4 +1,4 @@
-import INITIAL_VAULT_SEED from "../../data/vault.json";
+import INITIAL_VAULT_SEED from "@/data/vaultSeed.json";
 import { getCloudflareEnv, getRuntimeSecret } from "@/lib/cloudflare";
 
 const KEY_PREFIX = "gtmaxxing:v1:";

@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "feed-growth-unhinged-self-driving-gtm-",
+    "creatorName": "Kyle Poyar (Growth Unhinged)",
+    "platform": "Article",
+    "handle": "@poyark",
+    "sourceUrl": "https://www.growthunhinged.com/p/self-driving-gtm",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "Self-driving GTM?",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Most teams bolt AI onto old processes. Here’s what the best are doing instead.",
+    "keyPlaybook": [
+      "Open the direct Article release from Kyle Poyar (Growth Unhinged) (@poyark) linked below.",
+      "Map how this RevOps & PLG tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Stripe",
+      "Amplitude",
+      "Clay"
+    ],
+    "addedAt": "2026-12-16T11:50:00.000Z"
+  },
+  {
+    "id": "feed-elena-verna-my-predictions-for-b2b-in-2027",
+    "creatorName": "Elena Verna",
+    "platform": "Article",
+    "handle": "@elenaverna",
+    "sourceUrl": "https://www.elenaverna.com/p/my-predictions-for-b2b-in-2027",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "My predictions for B2B in 2027",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "A year of AI consequences",
+    "keyPlaybook": [
+      "Open the direct Article release from Elena Verna (@elenaverna) linked below.",
+      "Map how this RevOps & PLG tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Amplitude",
+      "HubSpot",
+      "Clay"
+    ],
+    "addedAt": "2026-12-17T19:31:36.000Z"
+  },
+  {
+    "id": "feed-lenny-how-microsoft-fixed-copilot-and-why-contex",
+    "creatorName": "Lenny Rachitsky",
+    "platform": "Article",
+    "handle": "@lennysan",
+    "sourceUrl": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Watch now (20 mins) | &#127897;&#65039; Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "keyPlaybook": [
+      "Open the direct Article release from Lenny Rachitsky (@lennysan) linked below.",
+      "Map how this RevOps & PLG tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Mixpanel",
+      "Gong",
+      "HubSpot"
+    ],
+    "addedAt": "2026-12-23T13:02:43.000Z"
+  },
+  {
+    "id": "feed-tom-tunguz-what-comes-after-quadrillion-",
+    "creatorName": "Tomasz Tunguz",
+    "platform": "Article",
+    "handle": "@ttunguz",
+    "sourceUrl": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "What Comes After Quadrillion?",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Once machines could run for hours or days on their own, AI usage broke every familiar scale. OpenRouter analyzed 3.1 quadrillion tokens over the past 12 months & now processes...",
+    "keyPlaybook": [
+      "Open the direct Article release from Tomasz Tunguz (@ttunguz) linked below.",
+      "Map how this RevOps & PLG tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Salesforce",
+      "SQL",
+      "Looker Studio"
+    ],
+    "addedAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+    "id": "feed-n8n-blog-12-best-data-transformation-tools-for-ever",
+    "creatorName": "n8n Official",
+    "platform": "Article",
+    "handle": "@n8n_io",
+    "sourceUrl": "https://blog.n8n.io/data-transformation-tools/",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "12 Best Data Transformation Tools for Every Data Stack",
+    "category": "AI & MCP",
+    "difficulty": "Beginner",
+    "tldr": "Compare the best data transformation tools across warehouse-native ELT, data movement, enterprise ETL, big data, and workflow integrations to fit your stack.",
+    "keyPlaybook": [
+      "Open the direct Article release from n8n Official (@n8n_io) linked below.",
+      "Map how this AI & MCP tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "n8n",
+      "Model Context Protocol",
+      "OpenAI"
+    ],
+    "addedAt": "2026-12-23T19:05:04.000Z"
+  },
+  {
+    "id": "feed-saastr-what-do-the-fastest-growing-b2b-companies-",
+    "creatorName": "Jason Lemkin (SaaStr)",
+    "platform": "Article",
+    "handle": "@Saastr",
+    "sourceUrl": "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "What Do the Fastest-Growing B2B Companies Spend on Sales &#038; Marketing Today? 17-23% of Revenue at the Top, 25-40% for Everyone Else",
+    "category": "RevOps & PLG",
+    "difficulty": "Beginner",
+    "tldr": "The old B2B rule was that growth costs S&#38;M. If you wanted to grow 30%+, you budgeted 40%+ of revenue for sales and marketing, and the board nodded. That rule doesn&#8217;t...",
+    "keyPlaybook": [
+      "Open the direct Article release from Jason Lemkin (SaaStr) (@Saastr) linked below.",
+      "Map how this RevOps & PLG tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Salesforce",
+      "HubSpot",
+      "Clay"
+    ],
+    "addedAt": "2026-12-25T15:00:01.000Z"
+  },
+  {
+    "id": "feed-instantly-blog-single-agent-vs-multi-agent-sales-workflow",
+    "creatorName": "Instantly.ai",
+    "platform": "Article",
+    "handle": "@InstantlyAI",
+    "sourceUrl": "https://instantly.ai/blog/single-agent-vs-multi-agent-sales-workflow/",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "Single-agent vs multi-agent sales workflow architecture: which one should your agency build?",
+    "category": "Deliverability",
+    "difficulty": "Beginner",
+    "tldr": "Single agent vs multi agent sales workflow architecture explained. Use this framework to pick the right setup before you build. Learn when one agent fits, when to split into r...",
+    "keyPlaybook": [
+      "Open the direct Article release from Instantly.ai (@InstantlyAI) linked below.",
+      "Map how this Deliverability tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Instantly.ai",
+      "Google Workspace",
+      "Porkbun"
+    ],
+    "addedAt": "2026-12-18T06:48:11.000Z"
+  },
+  {
+    "id": "feed-salesbread-the-9-best-abm-agencies-to-hire-in-2027",
+    "creatorName": "Jack Reamer (SalesBread)",
+    "platform": "Article",
+    "handle": "@SalesBread",
+    "sourceUrl": "https://salesbread.com/abm-agency/",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "The 9 Best ABM Agencies to Hire in 2027",
+    "category": "Cold Email",
+    "difficulty": "Beginner",
+    "tldr": "Looking for the best ABM agencies to hire in 2027? Here's a comparison of 9, with pricing, reviews, and who they're built for. The post The 9 Best ABM Agencies to Hire in 2027...",
+    "keyPlaybook": [
+      "Open the direct Article release from Jack Reamer (SalesBread) (@SalesBread) linked below.",
+      "Map how this Cold Email tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "LinkedIn Sales Navigator",
+      "Loom",
+      "QuickMail"
+    ],
+    "addedAt": "2026-12-24T13:22:46.000Z"
+  },
+  {
+    "id": "feed-clay-blog-4-agentic-workflows-that-gtm-engineers-are",
+    "creatorName": "Clay Official",
+    "platform": "Article",
+    "handle": "@GrowWithClay",
+    "sourceUrl": "https://www.clay.com/blog/gtm-agentic-workflows",
+    "specialty": "Weekly Auto-Synced Drop",
+    "title": "4 agentic workflows that GTM Engineers are building with Clay - The GTM with Clay Blog",
+    "category": "Clay & Data",
+    "difficulty": "Intermediate",
+    "tldr": "Find, score, route, and personalize every lead with the playbooks that booked 476 meetings in a month and uncovered $2M in pipeline.",
+    "keyPlaybook": [
+      "Open the direct Article release from Clay Official (@GrowWithClay) linked below.",
+      "Map how this Clay & Data tactic connects to your current Ideal Customer Profile (ICP) or outbound workflow.",
+      "Test one concrete takeaway on a 25-account sample before scaling across your full list."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Claygent",
+      "HubSpot"
+    ],
+    "addedAt": "2026-12-23T16:20:10.000Z"
+  },
+  {
+    "id": "eric-nowoslawski-gauntlet-offer-testing",
+    "creatorName": "Eric Nowoslawski",
+    "platform": "YouTube",
+    "handle": "@ericnowoslawski",
+    "sourceUrl": "https://www.youtube.com/@ericnowoslawski",
+    "specialty": "AI Enriched Outbound Systems",
+    "title": "The Gauntlet Offer Testing and Creative Ideas Playbook",
+    "category": "Cold Email",
+    "difficulty": "Advanced",
+    "tldr": "Combine multi-source data enrichment with simultaneous offer testing so every cold email delivers customized business ideas backed by real buying triggers.",
+    "keyPlaybook": [
+      "Build a multi-provider data waterfall in Clay that pulls contacts and enriches each company with live business triggers like open job roles, tech stack changes, or website scrapes.",
+      "Run a Gauntlet test across 3 to 5 messaging angles at the same time, pitting direct offers against lead magnets and meeting incentives to find a value proposition strong enough to stand on its own.",
+      "Deploy a Creative Ideas campaign that uses AI anchored to strict value pillars to generate 3 tailored ways your product can help each prospect's specific business.",
+      "Protect inbox placement at scale by spreading sends across secondary domains with proper authentication records and rotating out dipping inboxes into pre-warmed backups."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Smartlead",
+      "Prospeo",
+      "Dynadot"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "alex-berman-3cs-cold-email-framework",
+    "creatorName": "Alex Berman",
+    "platform": "YouTube",
+    "handle": "@AlexBerman",
+    "sourceUrl": "https://www.youtube.com/@AlexBerman",
+    "specialty": "Three-C Cold Email Framework",
+    "title": "The 10-Second 3C Cold Email Structure",
+    "category": "Cold Email",
+    "difficulty": "Beginner",
+    "tldr": "Write short, mobile-friendly cold emails that pair a specific compliment and a proven client result with a low-friction question to start conversations fast.",
+    "keyPlaybook": [
+      "Target narrow, budget-ready decision-makers in less crowded industries before writing copy, since list quality outweighs clever phrasing.",
+      "Open with a casual lowercase subject line and a single-sentence compliment referencing a specific podcast, company milestone, or recent post.",
+      "State your value proposition in 2 to 3 sentences using a concrete case study from a similar client, then close with a simple yes-or-no question such as offering to send a short Loom breakdown.",
+      "Run a 3 to 4 step follow-up sequence spaced 3 to 4 days apart from warmed secondary domains with low daily send limits per inbox."
+    ],
+    "toolsMentioned": [
+      "Loom",
+      "Apollo.io",
+      "Google Workspace"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "will-breton-signal-based-clay-outbound",
+    "creatorName": "Will Breton",
+    "platform": "YouTube",
+    "handle": "@bretonwill",
+    "sourceUrl": "https://www.youtube.com/@bretonwill",
+    "specialty": "Signal-Based Clay Outbound Engines",
+    "title": "Offer-First Signal Routing in Clay",
+    "category": "Cold Email",
+    "difficulty": "Advanced",
+    "tldr": "Lock in a risk-reversed offer before opening Clay, then filter, verify, and enrich only high-intent accounts before syncing them to your outreach sequencers.",
+    "keyPlaybook": [
+      "Define a narrow ideal customer profile and craft a low-friction, gift-style offer before pulling any prospect data.",
+      "Import targeted seed lists from external databases into Clay, run sequential email waterfalls, and pass every address through strict verification before sending.",
+      "Layer timely buying signals like funding rounds, technology changes, and active hiring into your table, and run AI personalization only on rows that pass qualification filters.",
+      "Push verified, enriched records from Clay directly into dedicated email and LinkedIn sequencers running on isolated, pre-warmed sending domains."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Smartlead",
+      "HeyReach",
+      "MillionVerifier"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "lead-gen-jay-trust-recession-outbound",
+    "creatorName": "Lead Gen Jay (Jay Feldman)",
+    "platform": "YouTube",
+    "handle": "@leadgenjay",
+    "sourceUrl": "https://www.youtube.com/@leadgenjay",
+    "specialty": "Deliverability and AI Outbound",
+    "title": "The 80 Percent List Scrub and 4-Part Cold Email System",
+    "category": "Cold Email",
+    "difficulty": "Intermediate",
+    "tldr": "Beat inbox fatigue by aggressively cleaning raw lead lists, isolating domain risk, and sending short four-part emails built around a clear outcome.",
+    "keyPlaybook": [
+      "Spread sending volume across multiple secondary domain variants with strict email authentication records and monitor inbox placement with external testing tools.",
+      "Apply strict negative keywords and exclusion filters to raw lead exports to remove roughly 40 percent of poor-fit contacts before launching.",
+      "Structure every message into 4 brief parts: a casual lowercase subject line, a genuine trigger-based opener, a clear outcome-focused offer, and a single yes-or-no call to action.",
+      "Automate list enrichment, copy variant generation, and self-improving campaign loops using terminal-based AI agents connected to your sending platform."
+    ],
+    "toolsMentioned": [
+      "Instantly.ai",
+      "Apollo.io",
+      "Claude Code",
+      "GlockApps"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "michel-lieben-coldiq-preview-text-outbound",
+    "creatorName": "Michel Lieben",
+    "platform": "X",
+    "handle": "@MichLieben",
+    "sourceUrl": "https://x.com/MichLieben",
+    "specialty": "Modern Outbound Tech Stacks",
+    "title": "Intent-Driven Preview Text and Modern Outbound Stacks",
+    "category": "Cold Email",
+    "difficulty": "Intermediate",
+    "tldr": "Replace generic funding triggers with real website visitor and role-specific signals while crafting your opening line to win the inbox preview.",
+    "keyPlaybook": [
+      "Skip overused funding alerts and instead build tight target lists around high-intent signals like anonymous website visitor identification paired with firmographic enrichment.",
+      "Treat the email preview text as your true subject line by writing a hyper-specific opening sentence that immediately stands out from standard inbox clutter.",
+      "Use enriched role and account data to tie your pitch directly to an active pain point rather than dropping variables into a generic template.",
+      "Maintain strict contact hygiene, domain warmup, and automated agentic workflows across your enrichment and sending stack to protect sender reputation."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Prospeo",
+      "RB2B",
+      "Instantly.ai"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "samantha-mckenna-show-me-you-know-me",
+    "creatorName": "Samantha McKenna",
+    "platform": "X",
+    "handle": "@smckenna719",
+    "sourceUrl": "https://x.com/smckenna719",
+    "specialty": "Show Me You Know Me",
+    "title": "The Show Me You Know Me Cold Email Method",
+    "category": "Cold Email",
+    "difficulty": "Beginner",
+    "tldr": "Earn high open and reply rates by investing five minutes of human research into each prospect and writing subject lines that only make sense to them.",
+    "keyPlaybook": [
+      "Spend 5 to 7 minutes researching three layers before writing: the individual person, their company milestones, and shifts in their industry.",
+      "Write a hyper-specific subject line referencing a mutual connection, alma mater, or recent post so it confuses strangers but immediately signals relevance to the recipient.",
+      "Bridge your personal observation naturally into a business problem they face, proactively address one likely objection, and never drop a calendar link in the first email.",
+      "Warm up prospects by engaging genuinely with their social posts beforehand, and use light, accountable humor in follow-ups instead of generic bump messages."
+    ],
+    "toolsMentioned": [
+      "LinkedIn Sales Navigator",
+      "Apollo.io",
+      "Salesloft"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "jack-reamer-follow-up-ladder-framework",
+    "creatorName": "Jack Reamer",
+    "platform": "YouTube",
+    "handle": "@SalesBread",
+    "sourceUrl": "https://www.youtube.com/@SalesBread",
+    "specialty": "Ultra-Personalized One-to-One Outreach",
+    "title": "The Anti-Template Opener and Value Follow-Up Ladder",
+    "category": "Cold Email",
+    "difficulty": "Intermediate",
+    "tldr": "Treat small, high-value prospect lists like one-to-one conversations by leading with genuine research and delivering fresh value in every short follow-up.",
+    "keyPlaybook": [
+      "Curate a laser-targeted list of ideal prospects rather than blasting broad segments, matching your copy specificity to the size of your addressable market.",
+      "Open every initial email with the Compliment, Context, Question approach using a real, verified detail about the prospect so the message never reads like a mass template.",
+      "Send your first follow-up 2 to 3 days later and keep every follow-up under 80 words while introducing new proof such as a relevant case study or a quick Loom video.",
+      "Rotate your call to action across 4 to 5 total touchpoints, shifting between soft questions and helpful resources before stopping to protect domain health."
+    ],
+    "toolsMentioned": [
+      "QuickMail",
+      "Loom",
+      "LinkedIn Sales Navigator"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "matt-lakajev-profile-to-pipeline-outbound",
+    "creatorName": "Matt Lakajev",
+    "platform": "YouTube",
+    "handle": "@matthewlakajev",
+    "sourceUrl": "https://www.youtube.com/@matthewlakajev",
+    "specialty": "LinkedIn Profile-to-Pipeline Outbound",
+    "title": "Micro-Positioned Profile and Value-First DM Outbound",
+    "category": "Cold Email",
+    "difficulty": "Beginner",
+    "tldr": "Turn your social profile into a clear landing page for one narrow audience, then convert targeted connections into pipeline through diagnostic conversations.",
+    "keyPlaybook": [
+      "Optimize your profile headline, mobile-friendly banner, and featured resource so any visitor confirms in under 5 seconds that you are real and solve their exact problem.",
+      "Choose one narrow audience with an urgent, expensive pain point and build tightly filtered prospect lists using LinkedIn Sales Navigator.",
+      "Publish tribe-focused posts as social proof to warm up prospects you are already contacting, without waiting for viral reach to generate deals.",
+      "Skip pitch-slapping new connections and instead open dialogues with diagnostic questions and short, problem-focused follow-ups."
+    ],
+    "toolsMentioned": [
+      "LinkedIn Sales Navigator",
+      "LinkedIn",
+      "Substack"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "patrick-spychalski-the-kiln",
+    "creatorName": "Patrick Spychalski",
+    "platform": "YouTube",
+    "handle": "@thekiln",
+    "sourceUrl": "https://www.youtube.com/@thekiln",
+    "specialty": "Automated Clay Outbound Pipelines",
+    "title": "Disqualify First Clay Outbound Architecture",
+    "category": "Clay & Data",
+    "difficulty": "Intermediate",
+    "tldr": "Build automated outbound systems in Clay that clean raw company data and filter out poor-fit accounts before spending credits on contact enrichment or personalized messaging.",
+    "keyPlaybook": [
+      "Combine multiple data sources and niche web scrapers inside Clay instead of relying on a single static contact database.",
+      "Normalize raw company names and job titles first so downstream automated variables read naturally in outbound messages.",
+      "Run multi-step artificial intelligence research columns to evaluate account fit and disqualify weak prospects before enriching their emails.",
+      "Chain multiple contact providers in a waterfall enrichment flow and push only verified, value-mapped rows into your email sequencer or customer database."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "FullEnrich",
+      "LeadMagic",
+      "Smartlead"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "jordan-crawford-blueprint-gtm",
+    "creatorName": "Jordan Crawford",
+    "platform": "YouTube",
+    "handle": "@BlueprintGTM",
+    "sourceUrl": "https://www.youtube.com/@BlueprintGTM",
+    "specialty": "Signal-Based Prospecting Systems",
+    "title": "Pain-Qualified Segments and Permissionless Value",
+    "category": "Clay & Data",
+    "difficulty": "Advanced",
+    "tldr": "Mine public data signals to find companies experiencing a measurable problem right now, then deliver a useful custom insight upfront without asking for a sales call.",
+    "keyPlaybook": [
+      "Reverse-engineer your best past customers to identify the exact operational trigger event that pushed them to buy.",
+      "Scrape public data sources like job postings, technology footprints, domain records, or government filings in Clay to spot companies currently showing that trigger.",
+      "Filter your market list down to a pain-qualified segment where every account shares the same verifiable problem instead of generic company size filters.",
+      "Use artificial intelligence inside Clay to generate an independently useful audit, teardown, or benchmark for each row and include it directly in the first message."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "OpenAI",
+      "Apollo",
+      "Instantly"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "lohit-boruah-yourgtmguy",
+    "creatorName": "Lohit Boruah",
+    "platform": "YouTube",
+    "handle": "@yourgtmguy",
+    "sourceUrl": "https://www.youtube.com/@yourgtmguy",
+    "specialty": "AI Agent Outbound Orchestration",
+    "title": "Clay, n8n, and Claude Outbound Engine",
+    "category": "Clay & Data",
+    "difficulty": "Intermediate",
+    "tldr": "Connect Clay enrichment tables to workflow automation and Claude so every prospect receives research-backed outreach triggered automatically by live company events.",
+    "keyPlaybook": [
+      "Build your core prospect list in Clay using multi-provider waterfalls to gather clean company details and verified decision-maker contacts.",
+      "Connect Clay to n8n or Make via webhooks so scheduled triggers, error handling, and cross-tool routing run outside static spreadsheets.",
+      "Pull fresh context for each lead, including recent news, hiring activity, or executive posts, and pass the structured payload to the Claude API.",
+      "Prompt Claude to draft concise, human-sounding outreach from the live context, then route the finished copy into your sending platform and log statuses back to your database."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "n8n",
+      "Claude",
+      "Make"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "clay-official-youtube",
+    "creatorName": "Clay Official",
+    "platform": "YouTube",
+    "handle": "@GrowWithClay",
+    "sourceUrl": "https://www.youtube.com/@GrowWithClay",
+    "specialty": "Signals, Waterfalls, and Claygent",
+    "title": "Detect, Waterfall, and Research Playbook",
+    "category": "Clay & Data",
+    "difficulty": "Beginner",
+    "tldr": "Pair automated buying signals with sequential data enrichment and an autonomous web research agent inside Clay to reach qualified accounts with timely context.",
+    "keyPlaybook": [
+      "Set up live account signals in Clay to monitor target companies for job changes, funding rounds, hiring spikes, or custom web scrapes.",
+      "Pass every incoming signal through a qualification column to remove noise and confirm the company matches your ideal buyer profile.",
+      "Run a three-to-four-step contact waterfall ordered from lowest-cost to highest-cost providers so Clay stops searching the moment it finds a verified email or phone number.",
+      "Deploy Claygent with a structured prompt to visit each company website, extract one specific operational detail, and feed it into your outreach sequencer."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Claygent",
+      "Apify",
+      "HubSpot"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "yash-tekriwal-clay",
+    "creatorName": "Yash Tekriwal",
+    "platform": "X",
+    "handle": "@yash_tek",
+    "sourceUrl": "https://x.com/yash_tek",
+    "specialty": "Modular GTM Systems Architecture",
+    "title": "Modular Signal-to-Research Clay Playbook",
+    "category": "Clay & Data",
+    "difficulty": "Intermediate",
+    "tldr": "Design reusable modular workflows in Clay that combine deterministic data routing with targeted web research agents to uncover unique buying advantages.",
+    "keyPlaybook": [
+      "Ingest high-intent triggers such as past customer job changes, funding events, or technology changes into a reusable master Clay table.",
+      "Use deterministic enrichment waterfalls and strict verification checks to populate clean contact fields before running any generative steps.",
+      "Reserve Claygent for unstructured qualitative questions that databases cannot answer, such as checking a pricing page for a free tier or specific feature.",
+      "Score each enriched record against your fit criteria and automatically sync qualified prospects into your sales database and outbound sequences."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Claygent",
+      "Salesforce",
+      "HubSpot"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "jesse-ouellette-leadmagic",
+    "creatorName": "Jesse Ouellette",
+    "platform": "X",
+    "handle": "@jesseogtm",
+    "sourceUrl": "https://x.com/jesseogtm",
+    "specialty": "Verification-First Enrichment Waterfalls",
+    "title": "Ghost-Free Email and Mobile Waterfall",
+    "category": "Clay & Data",
+    "difficulty": "Intermediate",
+    "tldr": "Protect email deliverability and maximize valid contact match rates by confirming current employment before running verification-first enrichment waterfalls in Clay.",
+    "keyPlaybook": [
+      "Run a social profile or proof-of-employment check before spending enrichment credits so dead seats and outdated job records are removed early.",
+      "Chain LeadMagic with complementary providers like Prospeo and Datagma inside Clay so each step only executes when the prior provider returns no valid match.",
+      "Route catch-all and risky domains through strict email validation rules rather than pushing unverified addresses into active sending campaigns.",
+      "Send only verified work emails and direct mobile dials from your cleaned Clay table directly into your outbound sequencing tool."
+    ],
+    "toolsMentioned": [
+      "LeadMagic",
+      "Clay",
+      "Prospeo",
+      "Smartlead"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "everett-berry-clay",
+    "creatorName": "Everett Berry",
+    "platform": "X",
+    "handle": "@retttx",
+    "sourceUrl": "https://x.com/retttx",
+    "specialty": "Composite Signals and Data Quality",
+    "title": "Composite Signal Scoring and Data Hygiene",
+    "category": "Clay & Data",
+    "difficulty": "Advanced",
+    "tldr": "Combine multiple custom buying signals into a unified account heat score backed by disciplined data refresh schedules before automating outreach.",
+    "keyPlaybook": [
+      "Audit and evaluate individual data providers by field accuracy, then build multi-vendor waterfalls to cover gaps in firmographic and contact records.",
+      "Assign selective refresh cadences by field volatility so fast-changing attributes like headcount update frequently while static fields do not waste credits.",
+      "Aggregate multiple proprietary signals such as custom web scrapes, product milestones, and hiring patterns into a composite account heat score.",
+      "Summarize raw account context into concise briefs before triggering automated multi-channel workflows with strict domain throttling and suppression guardrails."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "OpenAI",
+      "HubSpot",
+      "Salesforce"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "eric-nowoslawski-growth-engine-x",
+    "creatorName": "Eric Nowoslawski",
+    "platform": "X",
+    "handle": "@ENowoslawski",
+    "sourceUrl": "https://x.com/ENowoslawski",
+    "specialty": "High-Scale Clay Outbound Engineering",
+    "title": "Multi-Source Sourcing and Constrained AI Angles",
+    "category": "Clay & Data",
+    "difficulty": "Advanced",
+    "tldr": "Merge non-obvious lead sources in Clay and use tightly constrained artificial intelligence prompts to pitch tailored business value propositions at scale.",
+    "keyPlaybook": [
+      "Source target lists beyond standard directories by scraping local business maps, competitor social engagement, and champion job changes into Clay.",
+      "Pass raw high-volume lists through multi-provider email verification waterfalls to eliminate invalid and catch-all addresses before launching campaigns.",
+      "Prompt Claygent or an artificial intelligence column to inspect each company website and select from three pre-defined, high-value offer angles rather than writing generic compliments.",
+      "Sync verified, angle-matched leads into your email sequencer while keeping an equal pool of warmed backup domains ready to protect sending reputation."
+    ],
+    "toolsMentioned": [
+      "Clay",
+      "Apollo",
+      "Smartlead",
+      "Instantly"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "christian-bonnier-plain-text-deliverability",
+    "creatorName": "Christian Bonnier",
+    "platform": "YouTube",
+    "handle": "@Cbwritescopy",
+    "sourceUrl": "https://www.youtube.com/@Cbwritescopy",
+    "specialty": "Plain Text Inbox Placement",
+    "title": "Clean Data and Plain Text Outbound Deliverability",
+    "category": "Deliverability",
+    "difficulty": "Beginner",
+    "tldr": "Protect your sender reputation by combining verified contact lists with low daily sending volumes and simple plain-text messages that avoid spam filters.",
+    "keyPlaybook": [
+      "Purchase lookalike secondary domains rather than sending cold outreach from your main company domain, and configure SPF, DKIM, and DMARC authentication records on every inbox.",
+      "Cap daily outreach at 15 to 30 emails per mailbox and spread total volume horizontally across multiple secondary inboxes to avoid triggering volume-based filters.",
+      "Scrub every prospect list to remove catch-all and unverified addresses before launching campaigns so hard bounce rates stay below 1 to 2 percent.",
+      "Send concise plain-text emails without heavy HTML, signature graphics, or tracking links, leading with a relevant value-first offer that drives positive replies."
+    ],
+    "toolsMentioned": [
+      "ListKit",
+      "Smartlead",
+      "Google Workspace"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "smartlead-official-deliverability-infrastructure",
+    "creatorName": "Smartlead Official (Vaibhav Namburi)",
+    "platform": "YouTube",
+    "handle": "@smartleadai",
+    "sourceUrl": "https://www.youtube.com/@smartleadai",
+    "specialty": "Multi-Provider Deliverability Architecture",
+    "title": "Gmail and Outlook Deliverability Infrastructure Masterclass",
+    "category": "Deliverability",
+    "difficulty": "Advanced",
+    "tldr": "Maintain reliable inbox placement at scale by tailoring your email servers, authentication setup, and reply tracking to the different filtering rules of Google and Microsoft.",
+    "keyPlaybook": [
+      "Audit every sending domain for complete SPF, DKIM, and DMARC records and avoid cheap, shared mail servers that inherit damaged IP reputations.",
+      "Separate your campaign strategies for Google Workspace and Microsoft 365 recipients because Microsoft applies stricter filtering to sudden volume spikes and repetitive templates.",
+      "Run regular inbox placement tests with SmartDelivery to catch spam-folder routing early and rotate out degraded domains before blacklist penalties spread.",
+      "Replace generic spintax with genuinely tailored messaging and monitor negative reply signals like unsubscribes and complaints alongside positive reply rates."
+    ],
+    "toolsMentioned": [
+      "Smartlead",
+      "SmartDelivery",
+      "Google Workspace",
+      "Microsoft 365"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "instantly-official-secondary-domain-scaling",
+    "creatorName": "Instantly.ai Official",
+    "platform": "YouTube",
+    "handle": "@InstantlyAI",
+    "sourceUrl": "https://www.youtube.com/@InstantlyAI",
+    "specialty": "Secondary Domain Horizontal Scaling",
+    "title": "Secondary Domain Setup and Safe Horizontal Scaling",
+    "category": "Deliverability",
+    "difficulty": "Beginner",
+    "tldr": "Scale cold email volume safely by spreading small daily send limits across warmed-up secondary domains that shield your primary business domain from spam penalties.",
+    "keyPlaybook": [
+      "Register brand-adjacent secondary domains using prefixes or alternate extensions like .com, .co, or .io so your primary corporate domain is never exposed to cold outreach risk.",
+      "Limit each secondary domain to 3 to 5 email accounts and configure SPF, DKIM, DMARC, and a custom tracking domain aligned with each sending domain.",
+      "Enroll every new mailbox in an automated warmup pool for at least 14 days to build positive engagement history before sending a single cold email.",
+      "Keep daily sending volume between 30 and 50 emails per inbox and scale outreach by adding more domains and mailboxes rather than raising per-inbox limits."
+    ],
+    "toolsMentioned": [
+      "Instantly.ai",
+      "Google Workspace",
+      "Cloudflare"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "daniel-fazio-lookalike-domain-isolation",
+    "creatorName": "Daniel Fazio (Cold Email Wizard)",
+    "platform": "YouTube",
+    "handle": "@danielfazio",
+    "sourceUrl": "https://www.youtube.com/@danielfazio",
+    "specialty": "Lookalike Domain Risk Isolation",
+    "title": "Lookalike Domain Multiplication and Risk Isolation",
+    "category": "Deliverability",
+    "difficulty": "Beginner",
+    "tldr": "Isolate your outbound risk by creating dedicated lookalike domains with minimal inboxes per domain so one flagged campaign never disrupts your core business email.",
+    "keyPlaybook": [
+      "Purchase multiple lookalike variations of your brand domain and set up clean domain forwarding so prospects who type the URL land directly on your main website.",
+      "Restrict each secondary domain to 1 or 2 mailboxes so that if a single domain loses sender reputation, the rest of your outreach fleet remains unaffected.",
+      "Verify that SPF, DKIM, and DMARC records are properly mapped on every secondary domain before connecting accounts to a warmup or sending tool.",
+      "Cap daily sending volume at 30 to 40 emails per mailbox and expand total campaign reach strictly by multiplying domains and inboxes."
+    ],
+    "toolsMentioned": [
+      "Smartlead",
+      "Instantly.ai",
+      "Google Workspace"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "vaibhav-namburi-x-reputation-signals",
+    "creatorName": "Vaibhav Namburi",
+    "platform": "X",
+    "handle": "@veebuv",
+    "sourceUrl": "https://x.com/veebuv",
+    "specialty": "Reputation Signals and Inbox Routing",
+    "title": "Engagement-Driven Sender Reputation and Warmup Control",
+    "category": "Deliverability",
+    "difficulty": "Advanced",
+    "tldr": "Keep outbound emails landing in the primary inbox by treating recipient engagement, reply quality, and ongoing warmup balance as core infrastructure metrics.",
+    "keyPlaybook": [
+      "Track both positive replies and negative signals like spam complaints, bounces, and abrupt opt-outs because inbox providers weigh negative interactions heavily when scoring domains.",
+      "Maintain continuous background warmup alongside live campaigns so mailbox reputation stays cushioned during periods of lower prospect response.",
+      "Pair tight audience segmentation with distinct copy angles per segment so modern spam filters cannot fingerprint repetitive mass-outreach patterns across your domains.",
+      "Monitor inbox placement benchmarks per mailbox provider weekly and pause underperforming sending nodes immediately when reply rates drop unexpectedly."
+    ],
+    "toolsMentioned": [
+      "Smartlead",
+      "SmartDelivery",
+      "Google Workspace",
+      "Microsoft 365"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "jesse-ouellette-x-verification-waterfall",
+    "creatorName": "Jesse Ouellette",
+    "platform": "X",
+    "handle": "@jesseogtm",
+    "sourceUrl": "https://x.com/jesseogtm",
+    "specialty": "Verification-First Bounce Prevention",
+    "title": "Verification-First Data Waterfalls to Stop Hard Bounces",
+    "category": "Deliverability",
+    "difficulty": "Intermediate",
+    "tldr": "Prevent domain blacklisting by filtering out invalid, abandoned, and unverified email addresses through a multi-step verification workflow before they ever enter your sending tool.",
+    "keyPlaybook": [
+      "Build a verification-first enrichment waterfall that strips out invalid formats, role-based addresses, and dead mailboxes before loading any list into your sequencer.",
+      "Layer live employment and social verification signals on top of standard email checks to eliminate ghost records belonging to contacts who already left their company.",
+      "Segment contacts by verification confidence score so high-confidence valid addresses go into primary campaigns while risky catch-all addresses are isolated or excluded.",
+      "Set automated bounce-rate alerts on your sending nodes and pause any campaign immediately if unexpected hard bounces appear, preventing blacklist triggers on Google and Microsoft."
+    ],
+    "toolsMentioned": [
+      "LeadMagic",
+      "Clay",
+      "Smartlead"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "alex-vacca-x-outbound-infrastructure-separation",
+    "creatorName": "Alex Vacca",
+    "platform": "X",
+    "handle": "@itsalexvacca",
+    "sourceUrl": "https://x.com/itsalexvacca",
+    "specialty": "Outbound and Marketing Separation",
+    "title": "Isolated Outbound Fleet and Marketing Separation Playbook",
+    "category": "Deliverability",
+    "difficulty": "Intermediate",
+    "tldr": "Safeguard your brand email reputation by running cold outreach on a dedicated fleet of warmed secondary domains completely separate from newsletters and customer emails.",
+    "keyPlaybook": [
+      "Separate cold outbound infrastructure completely from marketing newsletters, product updates, and transactional emails so a cold campaign complaint never hurts core customer communications.",
+      "Provision a fleet of 10 or more secondary domains for active outbound teams to distribute risk and keep individual mailbox volume well below high-risk daily thresholds.",
+      "Enforce full SPF, DKIM, and DMARC authentication across every outbound domain to satisfy strict bulk-sender compliance rules from Google and Yahoo.",
+      "Run a mandatory warmup period of at least two weeks on every new domain and mailbox before launching live outreach sequences."
+    ],
+    "toolsMentioned": [
+      "ColdIQ",
+      "Smartlead",
+      "Instantly.ai",
+      "Google Workspace"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "nick-abraham-x-multi-tenant-catchall-infra",
+    "creatorName": "Nick Abraham",
+    "platform": "X",
+    "handle": "@NickAbraham12",
+    "sourceUrl": "https://x.com/NickAbraham12",
+    "specialty": "High-Volume Tenant and Catch-All Infrastructure",
+    "title": "Multi-Provider Outbound Infrastructure and Catch-All Validation",
+    "category": "Deliverability",
+    "difficulty": "Advanced",
+    "tldr": "Scale high-volume outbound reliably by diversifying across Google and Microsoft accounts, isolating workspaces per client, and live-testing risky catch-all email addresses before sending.",
+    "keyPlaybook": [
+      "Register secondary domains through registrars like Porkbun and manage all DNS records centrally in Cloudflare with strict SPF, DKIM, and enforced DMARC policies.",
+      "Diversify sending infrastructure across both Google Workspace and Microsoft 365 tenants, matching sending providers to recipient ecosystems and isolating tenants per client or campaign.",
+      "Validate catch-all and risky email addresses through live algorithmic testing with Scrubby so you can safely reach 40 to 60 percent more prospects without hitting spam traps.",
+      "Maintain strict per-inbox daily sending caps inside Smartlead paired with continuous warmup loops and automated reply handling to sustain deliverability at scale."
+    ],
+    "toolsMentioned": [
+      "Scrubby",
+      "Smartlead",
+      "Porkbun",
+      "Cloudflare"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "nick-saraev-youtube",
+    "creatorName": "Nick Saraev",
+    "platform": "YouTube",
+    "handle": "@nicksaraev",
+    "sourceUrl": "https://www.youtube.com/@nicksaraev",
+    "specialty": "n8n Revenue Workflow Automation",
+    "title": "Modular Lead to Proposal Automation in n8n",
+    "category": "AI & MCP",
+    "difficulty": "Intermediate",
+    "tldr": "Break revenue operations into modular n8n workflows that scrape target accounts, personalize cold outreach, and generate client proposals automatically.",
+    "keyPlaybook": [
+      "Trigger an n8n workflow on a schedule to pull raw prospect lists from directories or Google Maps via Apify and batch items to avoid rate limits.",
+      "Enrich each company domain with verified decision-maker emails using Anymail Finder, then strip generic inboxes like info or support before saving to Google Sheets.",
+      "Scrape each prospect's website inside n8n and pass the text to Claude or OpenAI to write a custom first line before syncing leads into Instantly.",
+      "Connect discovery call transcripts or intake forms to an n8n proposal flow that drafts scoped pricing into a Google Docs template and emails a ready-to-sign file."
+    ],
+    "toolsMentioned": [
+      "n8n",
+      "Apify",
+      "Anymail Finder",
+      "Instantly"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "cole-medin-youtube",
+    "creatorName": "Cole Medin",
+    "platform": "YouTube",
+    "handle": "@ColeMedin",
+    "sourceUrl": "https://www.youtube.com/@ColeMedin",
+    "specialty": "n8n Agents and MCP Architecture",
+    "title": "The 7-Node n8n Agent Blueprint With MCP Tooling",
+    "category": "AI & MCP",
+    "difficulty": "Advanced",
+    "tldr": "Prototype reliable artificial intelligence agents visually in n8n using Model Context Protocol servers for dynamic tool access before moving proven logic into production code.",
+    "keyPlaybook": [
+      "Design every workflow around seven core blocks: user input, language model reasoning, external tools, memory, control routing, safety guardrails, and error fallbacks.",
+      "Connect n8n as a Model Context Protocol client to external or Docker-hosted tool servers so agents discover and invoke tools dynamically without brittle custom endpoints.",
+      "Replace static document lookups with agentic retrieval that lets the model choose between vector search in Qdrant, structured SQL queries in Postgres, or live tool calls.",
+      "Add fallback branches around every external tool call and pair the n8n webhook with Open WebUI so timeouts degrade gracefully for end users."
+    ],
+    "toolsMentioned": [
+      "n8n",
+      "Model Context Protocol",
+      "Qdrant",
+      "Postgres"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "liam-ottley-youtube",
+    "creatorName": "Liam Ottley",
+    "platform": "YouTube",
+    "handle": "@liamottley",
+    "sourceUrl": "https://www.youtube.com/@liamottley",
+    "specialty": "AI Automation Agency Systems",
+    "title": "Full-Stack AI Agent Workforces for Service Businesses",
+    "category": "AI & MCP",
+    "difficulty": "Intermediate",
+    "tldr": "Move beyond basic single-step zaps by deploying connected multi-agent workforces that handle lead scraping, voice qualification, and customer relationship updates end to end.",
+    "keyPlaybook": [
+      "Audit a service business for repetitive operational bottlenecks across lead intake, research, and follow-up before selecting any automation software.",
+      "Combine Apify web scrapers with self-hosted n8n workflows to continuously feed structured prospect intelligence into the team's database.",
+      "Deploy specialized multi-agent teams in Relevance AI alongside conversational voice agents in Retell AI to qualify inbound leads and book meetings automatically.",
+      "Use Claude Code to build custom glue scripts and lightweight internal dashboards that tie all agent outputs directly into the client's existing pipeline."
+    ],
+    "toolsMentioned": [
+      "n8n",
+      "Relevance AI",
+      "Apify",
+      "Retell AI"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "n8n-official-youtube",
+    "creatorName": "n8n",
+    "platform": "YouTube",
+    "handle": "@n8n-io",
+    "sourceUrl": "https://www.youtube.com/@n8n-io",
+    "specialty": "Visual AI Workflow Orchestration",
+    "title": "Production Multi-Agent Orchestration and Retrieval in n8n",
+    "category": "AI & MCP",
+    "difficulty": "Beginner",
+    "tldr": "Combine deterministic workflow nodes with autonomous artificial intelligence agent nodes inside n8n to orchestrate reliable retrieval pipelines and connected business actions.",
+    "keyPlaybook": [
+      "Start with deterministic chain nodes for predictable data formatting and reserve autonomous AI Agent nodes for steps that require dynamic decision-making.",
+      "Build a document ingestion pipeline that chunks internal knowledge, generates embeddings, and stores vectors in Qdrant so agents answer from verified company data.",
+      "Attach Model Context Protocol servers and native n8n sub-workflows as callable tools so a central orchestrator agent can delegate tasks across systems.",
+      "Inspect execution logs node by node during testing and lock down structured output schemas before activating production triggers."
+    ],
+    "toolsMentioned": [
+      "n8n",
+      "OpenAI",
+      "Qdrant",
+      "Model Context Protocol"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "greg-isenberg-x",
+    "creatorName": "Greg Isenberg",
+    "platform": "X",
+    "handle": "@gregisenberg",
+    "sourceUrl": "https://x.com/gregisenberg",
+    "specialty": "Audience First AI Distribution",
+    "title": "Audience-First AI Distribution and Free Utility Loops",
+    "category": "AI & MCP",
+    "difficulty": "Beginner",
+    "tldr": "Build distribution into an artificial intelligence product from day one by pairing daily workflow teardowns on X with free micro-tools that capture high-intent buyers.",
+    "keyPlaybook": [
+      "Identify tedious spreadsheet-heavy workflows in overlooked industries and validate demand by posting concise problem statements on X before writing product code.",
+      "Build and launch free public utilities like niche directories or interactive calculators using Gumloop or Claude Code to attract organic search traffic and email signups.",
+      "Publish 60-second screen recordings comparing slow manual processes against your automated workflow, backed by daily text posts and thoughtful replies under niche leaders.",
+      "Maintain a persistent folder of context files, global rules, and error logs for your internal AI agents so every content and operations run compounds in quality."
+    ],
+    "toolsMentioned": [
+      "Claude Code",
+      "Cursor",
+      "Gumloop"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "ben-tossell-x",
+    "creatorName": "Ben Tossell",
+    "platform": "X",
+    "handle": "@bentossell",
+    "sourceUrl": "https://x.com/bentossell",
+    "specialty": "Terminal AI Agent Workflows",
+    "title": "Spec-Driven Claude Code Loops for Non-Technical Builders",
+    "category": "AI & MCP",
+    "difficulty": "Intermediate",
+    "tldr": "Run terminal-based coding agents through a strict context, specification, and autonomous execution loop to ship and host custom automation tools without traditional engineering overhead.",
+    "keyPlaybook": [
+      "Work directly inside the terminal with Claude Code rather than restrictive visual wrappers, favoring lightweight command-line tools to keep the context window clean.",
+      "Maintain a portable agents.md instruction file containing your architecture rules and formatting preferences so every new repository starts with consistent guardrails.",
+      "Force the agent into a planning phase first, interrogate every assumption in the specification, and only grant autonomous execution once the plan is airtight.",
+      "Treat error logs as learning prompts by asking the model to explain failures plainly, then sync working scrapers or trackers onto a cloud server for always-on runs."
+    ],
+    "toolsMentioned": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "nick-saraev-x",
+    "creatorName": "Nick Saraev",
+    "platform": "X",
+    "handle": "@nicksaraev",
+    "sourceUrl": "https://x.com/nicksaraev",
+    "specialty": "Claude Code Automation Ops",
+    "title": "Hybrid Claude Code and n8n Growth Engines",
+    "category": "AI & MCP",
+    "difficulty": "Advanced",
+    "tldr": "Pair custom scripts written by Claude Code with n8n orchestration to build resilient social scraping, content repurposing, and client growth systems.",
+    "keyPlaybook": [
+      "Focus automation builds exclusively on repetitive revenue tasks like social prospecting, content repurposing, and pipeline reporting rather than novelty chat demos.",
+      "Use Claude Code to generate lightweight TypeScript or Python microservices for tricky tasks like rate-limited scraping or custom API handling that no-code connectors break on.",
+      "Orchestrate triggers, schedules, and multi-step routing in self-hosted n8n while invoking your custom scripts and Claude prompts via clean webhook calls.",
+      "Feed long-form videos or scraped industry signals into an automated rewriting pipeline that stages platform-native X threads and posts inside Airtable for fast review."
+    ],
+    "toolsMentioned": [
+      "Claude Code",
+      "n8n",
+      "Apify",
+      "Airtable"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "dan-kulkov-x",
+    "creatorName": "Dan Kulkov",
+    "platform": "X",
+    "handle": "@DanKulkov",
+    "sourceUrl": "https://x.com/DanKulkov",
+    "specialty": "AI Marketing Micro Tools",
+    "title": "Context-First AI Marketing and Free Tool Acquisition",
+    "category": "AI & MCP",
+    "difficulty": "Beginner",
+    "tldr": "Ground artificial intelligence marketing workflows in a structured positioning profile and ship free single-purpose web tools to pull search and social traffic into paid products.",
+    "keyPlaybook": [
+      "Document your exact positioning, value proposition, and buyer personas in a reusable strategy brief before prompting any AI tool to draft campaigns or copy.",
+      "Build small, single-purpose free tools and curated lead magnet libraries targeting high-intent search queries to capture top-of-funnel prospects organically.",
+      "Coordinate multi-platform launches across X, Product Hunt, and Reddit for every new free utility to stack early backlinks and referral traffic.",
+      "Share transparent revenue numbers, failed experiments, and workflow iterations publicly on X to build buyer trust and convert readers with simple one-time pricing."
+    ],
+    "toolsMentioned": [
+      "FounderPal",
+      "OpenAI"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "saastr-ai-gtm-agents-yt",
+    "creatorName": "Jason Lemkin (SaaStr)",
+    "platform": "YouTube",
+    "handle": "@Saastr",
+    "sourceUrl": "https://www.youtube.com/@Saastr",
+    "specialty": "AI Sales Agents and RevOps",
+    "title": "Running a Multi-Agent AI Sales Team Without Losing Conversion Quality",
+    "category": "RevOps & PLG",
+    "difficulty": "Advanced",
+    "tldr": "Deploy specialized artificial intelligence sales agents on top of a clean customer database, backed by weekly human prompt tuning to scale outbound and inbound revenue without bloated headcount.",
+    "keyPlaybook": [
+      "Audit and fix your ideal customer profile, messaging, and customer relationship management data before automating, because artificial intelligence accelerates broken processes just as fast as winning ones.",
+      "Split outreach workflows into specialized single-purpose agents for inbound lead response, cold outbound, lapsed customer win-back, and event follow-up instead of relying on one generic bot.",
+      "Assign an internal technical operator to spend 15 to 20 hours every week reviewing agent transcripts, tightening prompt context, and pruning low-converting sequences.",
+      "Run focused two-vendor evaluations directly with forward-deployed engineers rather than slow ten-vendor bake-offs so your team ships revenue-producing agents in weeks."
+    ],
+    "toolsMentioned": [
+      "Salesforce Agentforce",
+      "Qualified",
+      "Artisan",
+      "Clay"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "lavender-mobile-cold-email-yt",
+    "creatorName": "Will Allred (Lavender)",
+    "platform": "YouTube",
+    "handle": "@itslavenderduh",
+    "sourceUrl": "https://www.youtube.com/@itslavenderduh",
+    "specialty": "Mobile Cold Email Coaching",
+    "title": "The Mobile First Cold Email Tear-Down Playbook",
+    "category": "RevOps & PLG",
+    "difficulty": "Beginner",
+    "tldr": "Format cold sales emails for mobile phone screens using short single-sentence paragraphs and simple fifth-grade vocabulary to double prospect reply rates.",
+    "keyPlaybook": [
+      "Preview every outbound draft on a narrow mobile layout and break dense blocks of text into single-sentence paragraphs with generous white space so readers do not archive on sight.",
+      "Trim total email length down to 25 to 50 words by cutting generic pleasantries, long company introductions, and feature lists that fail the five-second scan test.",
+      "Rewrite complex corporate jargon and passive voice down to a fifth-grade reading level so busy executives can grasp your point immediately while skimming notifications.",
+      "Score live drafts inside your inbox or sequencing platform before sending to catch spam triggers, weak subject lines, and high-friction calendar asks."
+    ],
+    "toolsMentioned": [
+      "Lavender",
+      "HubSpot",
+      "Outreach",
+      "Salesloft"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "elena-verna-ai-native-plg-yt",
+    "creatorName": "Elena Verna",
+    "platform": "YouTube",
+    "handle": "@ProductSchoolSanFrancisco",
+    "sourceUrl": "https://www.youtube.com/@ProductSchoolSanFrancisco",
+    "specialty": "AI Native Product Growth",
+    "title": "Rebuilding Product-Led Growth Loops for the AI Discovery Era",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Replace fading search engine funnels with self-serve product onboarding loops and automated discovery channels so users experience core value before ever speaking to a salesperson.",
+    "keyPlaybook": [
+      "Audit legacy search engine acquisition channels and reallocate effort toward answer engine visibility, community distribution, and built-in product sharing loops.",
+      "Design your free tier or trial to deliver an immediate value realization moment in the first session while reserving team collaboration and governance controls for paid upgrades.",
+      "Embed lightweight profiling questions directly into signup onboarding to capture company size, role, and use case without forcing users onto a sales call.",
+      "Hold off on hiring a dedicated growth team until core retention curves flatten, because acquisition experiments cannot repair weak product-market fit."
+    ],
+    "toolsMentioned": [
+      "Amplitude",
+      "Mixpanel",
+      "Lovable",
+      "Snowflake"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "lennys-podcast-gtm-monetization-yt",
+    "creatorName": "Lenny Rachitsky (Lenny's Podcast)",
+    "platform": "YouTube",
+    "handle": "@LennysPodcast",
+    "sourceUrl": "https://www.youtube.com/@LennysPodcast",
+    "specialty": "Product Growth and Monetization",
+    "title": "Bridging Bottom-Up Activation to Enterprise Revenue",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Pair frictionless self-serve product activation with disciplined pricing experiments and enterprise security tiers to convert individual users into multi-year corporate contracts.",
+    "keyPlaybook": [
+      "Map your self-serve activation funnel in product analytics to pinpoint the exact user actions that predict long-term retention and expansion.",
+      "Align your primary pricing metric directly with customer value scaling, such as active usage or workspace volume, and test willingness to pay early through packaging experiments.",
+      "Gate enterprise capabilities like single sign-on, audit logs, and admin permissions into higher tiers so organic bottom-up adoption naturally triggers top-down procurement.",
+      "Run structured feature flag experiments and review recorded sales calls weekly to feed real buyer objections directly back into onboarding and product messaging."
+    ],
+    "toolsMentioned": [
+      "Eppo",
+      "Amplitude",
+      "Mixpanel",
+      "Gong"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "kyle-poyar-hybrid-usage-pricing-x",
+    "creatorName": "Kyle Poyar",
+    "platform": "X",
+    "handle": "@poyark",
+    "sourceUrl": "https://x.com/poyark",
+    "specialty": "Usage Based SaaS Pricing",
+    "title": "Designing Hybrid Subscription and Usage Credit Pricing Models",
+    "category": "RevOps & PLG",
+    "difficulty": "Advanced",
+    "tldr": "Transition software pricing from rigid per-seat subscriptions to hybrid base-plus-usage credit models that expand revenue automatically as customers consume more value.",
+    "keyPlaybook": [
+      "Form a cross-functional pricing committee across product, finance, and sales, and conduct structured buyer interviews to isolate the value metric that scales organically with customer outcomes.",
+      "Combine a predictable base platform subscription with flexible usage tiers or credit pools so variable artificial intelligence compute costs never erode gross margins.",
+      "Model account-by-account migration impacts before launch to protect net dollar retention and align sales compensation plans with consumption growth rather than upfront seat counts.",
+      "Deploy real-time usage metering and billing infrastructure so your team can run packaging iterations every six months without breaking revenue forecasting."
+    ],
+    "toolsMentioned": [
+      "Metronome",
+      "Stripe",
+      "Chargebee",
+      "Clay"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "elena-verna-product-led-sales-x",
+    "creatorName": "Elena Verna",
+    "platform": "X",
+    "handle": "@elenaverna",
+    "sourceUrl": "https://x.com/elenaverna",
+    "specialty": "Product Led Sales Loops",
+    "title": "Turning Free Workspaces into Enterprise Pipeline with Product-Led Sales",
+    "category": "RevOps & PLG",
+    "difficulty": "Advanced",
+    "tldr": "Turn free self-serve workspaces into enterprise pipeline by scoring real-time product usage signals and routing high-intent accounts directly to sales representatives.",
+    "keyPlaybook": [
+      "Define product-qualified accounts using concrete behavioral thresholds such as multi-user workspace density, fast activation velocity, and repeated paywall hits.",
+      "Sync product event telemetry from your data warehouse into your customer relationship management system and enrich each active account with firmographic and hiring signals.",
+      "Build contextual in-product hand-raiser prompts for security reviews, custom limits, and admin controls so qualified champions request sales assistance at peak intent.",
+      "Equip internal end-user champions with shareable return-on-investment summaries and security documentation so they can sell the enterprise upgrade inside their own organization."
+    ],
+    "toolsMentioned": [
+      "Amplitude",
+      "Clay",
+      "Attio",
+      "Hightouch"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "tomasz-tunguz-saas-unit-economics-x",
+    "creatorName": "Tomasz Tunguz",
+    "platform": "X",
+    "handle": "@ttunguz",
+    "sourceUrl": "https://x.com/ttunguz",
+    "specialty": "SaaS Metrics and Efficiency",
+    "title": "Operating a Capital-Efficient Revenue Engine with Real-Time Unit Economics",
+    "category": "RevOps & PLG",
+    "difficulty": "Intermediate",
+    "tldr": "Track customer acquisition cost payback periods, sales representative ramp times, and net dollar retention across cohorts to scale go-to-market spending without burning excess cash.",
+    "keyPlaybook": [
+      "Prioritize gross-margin-adjusted customer acquisition cost payback months over speculative lifetime value projections so you can spot deteriorating sales efficiency immediately.",
+      "Monitor sales development representative quota attainment as an early leading indicator for account executive performance and tighten onboarding playbooks to shorten rep ramp times.",
+      "Stress-test aggressive marketing budgets against potential cohort retention regression instead of extrapolating early high net dollar retention across the whole business.",
+      "Invest in customer success referral programs that convert 10 to 20 percent of happy accounts into active advocates, compressing effective acquisition costs by a third or more."
+    ],
+    "toolsMentioned": [
+      "Google Sheets",
+      "Microsoft Excel",
+      "Salesforce"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "id": "will-allred-cold-email-science-x",
+    "creatorName": "Will Allred",
+    "platform": "X",
+    "handle": "@WillAllred",
+    "sourceUrl": "https://x.com/WillAllred",
+    "specialty": "Data Backed Cold Email",
+    "title": "The Observation-Problem-Question Cold Email Architecture",
+    "category": "RevOps & PLG",
+    "difficulty": "Beginner",
+    "tldr": "Structure every cold outreach message around a verified company observation, a concrete business problem, and a low-friction question in under fifty words.",
+    "keyPlaybook": [
+      "Use signal-based data enrichment to open with one specific, verifiable observation about the buyer or their company that proves the note is not a generic mass blast.",
+      "Connect that observation directly to a likely operational pain point in the second sentence instead of pitching your product features or company background.",
+      "Close with an interest-based, low-friction question rather than demanding a thirty-minute calendar slot so the prospect can reply with a quick yes or no.",
+      "Continuously test short two-to-four-word neutral subject lines and track positive reply rates across sequences in your customer relationship management system."
+    ],
+    "toolsMentioned": [
+      "Lavender",
+      "Clay",
+      "Apollo.io",
+      "HubSpot"
+    ],
+    "addedAt": "2026-12-26T00:00:00.000Z"
+  }
+]
