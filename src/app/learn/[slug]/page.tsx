@@ -27,6 +27,7 @@ import { ToolSetupCard } from "@/components/ToolSetupCard";
 import { LessonQuiz } from "@/components/LessonQuiz";
 import { ReadingProgressBar } from "@/components/ReadingProgressBar";
 import { LessonVisitTracker } from "@/components/LessonVisitTracker";
+import { SupportCoffeeButton } from "@/components/SupportCoffeeButton";
 import { MobileLessonSwitcher } from "@/components/MobileLessonSwitcher";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
@@ -502,21 +503,8 @@ export default async function LessonPage({
               </section>
             )}
 
-            {/* CLASSY GOODWILL COFFEE STRIP (GITHUB SPONSORS · 0% FEE) */}
-            <div className="flex flex-col items-start justify-between gap-3 border border-[#c7d8ff] bg-[#eef3ff]/60 px-4 py-3.5 dark:border-[#1e3a8a] dark:bg-[#0f172a] sm:flex-row sm:items-center">
-              <p className="text-[13px] leading-[19px] text-[#27272a] dark:text-[#cbd5e1]">
-                Saved you hours? GTMaxxing is free forever with zero paywalls.
-              </p>
-              <a
-                href="/api/go?slug=github-sponsors&placement=lesson-end"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex shrink-0 items-center gap-1.5 border border-[#0038c8] bg-white px-3 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0038c8] transition-colors hover:bg-[#0038c8] hover:text-white dark:border-[#3b82f6] dark:bg-[#0b1120] dark:text-[#60a5fa] dark:hover:bg-[#2563eb] dark:hover:text-white"
-              >
-                Buy Himanshu a Coffee (GitHub)
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-            </div>
+            {/* CLASSY GOODWILL COFFEE STRIP (UPI QR + GITHUB SPONSORS) */}
+            <SupportCoffeeButton variant="lesson-bar" />
 
             {/* PREV / NEXT NAV */}
             <nav className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-8">
