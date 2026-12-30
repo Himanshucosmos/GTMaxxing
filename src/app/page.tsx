@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { CURRICULUM } from "@/data/curriculum";
 import { InteractiveLabTabs } from "@/components/InteractiveLabTabs";
-import { ZintlrSpotlight } from "@/components/ZintlrSpotlight";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ContinueLearningBanner } from "@/components/ContinueLearningBanner";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -365,57 +364,62 @@ export default function HomePage() {
           </h2>
           <Link
             href="/sponsors"
-            className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#5c5c5c] hover:text-black dark:text-[#a3a3a3] dark:hover:text-white"
+            className="inline-flex items-center gap-1.5 font-mono text-[12px] font-semibold uppercase tracking-wider text-[#0038c8] hover:underline dark:text-[#60a5fa]"
           >
-            Book a weekly slot
+            $20 / week · 4 of 5 slots open
             <ArrowUpRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
-        <div className="mt-8">
-          <ZintlrSpotlight />
-        </div>
+        {/* COMPACT 5-SLOT WEEKLY SPONSOR STRIP ($20/WK) */}
+        <div className="mt-6 grid grid-cols-1 border-l border-t border-[#e4e4e7] dark:border-[#1e293b] sm:grid-cols-2 lg:grid-cols-5">
+          {/* SLOT 01: ACTIVE WEEKLY SPONSOR */}
+          <a
+            href="/api/go?slug=zintlr-weekly&placement=home-slot-01"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex flex-col justify-between border-b border-r border-[#e4e4e7] bg-[#eef3ff]/70 p-5 transition-colors duration-75 hover:bg-[#eef3ff] dark:border-[#1e293b] dark:bg-[#0f172a] dark:hover:bg-[#131f3a]"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="bg-[#0038c8] px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-wider text-white dark:bg-[#2563eb]">
+                SLOT 01 · SPONSOR
+              </span>
+              <ArrowUpRight className="h-3.5 w-3.5 text-[#0038c8] dark:text-[#60a5fa]" />
+            </div>
+            <div className="mt-4">
+              <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
+                Zintlr
+              </p>
+              <p className="mt-1 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
+                B2B contact enrichment &amp; buyer intelligence.
+              </p>
+            </div>
+          </a>
 
-        <div className="mt-4 grid border-l border-t border-[#d9d9d9] dark:border-[#262626] md:grid-cols-3">
-          {[
-            {
-              tag: "OPEN · 1 WEEK",
-              title: "Weekly Site + Lab Sponsor",
-              desc: "Own the rotating top sponsor slot across GTMaxxing for one full week, then rotate cleanly.",
-            },
-            {
-              tag: "OPEN · 1 ISSUE",
-              title: "Changelog & Newsletter Sponsor",
-              desc: "Featured placement at the top of our GTM changelog and weekly operator dispatch email.",
-            },
-            {
-              tag: "OPEN · 1 MODULE",
-              title: "Interactive Tool Co-Sponsor",
-              desc: "Pair your GTM tool directly beneath the Funnel Calculator, Email Linter, or Infra Planner.",
-            },
-          ].map((slot) => (
-            <div
-              key={slot.title}
-              className="flex flex-col justify-between border-b border-r border-[#d9d9d9] bg-white p-6 dark:border-[#262626] dark:bg-[#0a0a0a]"
+          {/* SLOTS 02 TO 05: OPEN $20/WEEK IMPULSE SLOTS */}
+          {["02", "03", "04", "05"].map((num) => (
+            <Link
+              key={num}
+              href="/sponsors#apply"
+              className="group flex flex-col justify-between border-b border-r border-[#e4e4e7] bg-white p-5 transition-colors duration-75 hover:border-[#0038c8] hover:bg-[#eef3ff]/45 dark:border-[#1e293b] dark:bg-[#0b1120] dark:hover:bg-[#0f172a]"
             >
-              <div>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-[#737373] dark:text-[#8c8c8c]">
-                  {slot.tag}
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
+                  SLOT {num} · OPEN
                 </span>
-                <h3 className="mt-2 text-[18px] font-medium tracking-[-0.02em] text-black dark:text-white">
-                  {slot.title}
-                </h3>
-                <p className="mt-2 text-[13px] leading-[20px] text-[#5c5c5c] dark:text-[#a3a3a3]">
-                  {slot.desc}
+                <span className="font-mono text-[11px] font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+                  $20/wk
+                </span>
+              </div>
+              <div className="mt-4">
+                <p className="text-[14px] font-medium text-[#09090b] group-hover:text-[#0038c8] dark:text-white dark:group-hover:text-[#60a5fa]">
+                  + Your Brand Here
+                </p>
+                <p className="mt-1 text-[12px] leading-[17px] text-[#71717a] dark:text-[#94a3b8]">
+                  7 days across site + newsletter. Open to anyone.
                 </p>
               </div>
-              <Link
-                href="/sponsors#apply"
-                className="mt-6 inline-flex h-10 items-center justify-center border border-black bg-white text-[13px] font-medium text-black transition-transform duration-75 active:scale-[0.96] hover:bg-[#f5f5f5] dark:border-[#404040] dark:bg-[#0a0a0a] dark:text-white dark:hover:border-white dark:hover:bg-[#141414]"
-              >
-                Reserve a week
-              </Link>
-            </div>
+            </Link>
           ))}
         </div>
       </section>
