@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { CURRICULUM } from "@/data/curriculum";
+import { syncEmailProgressSilently } from "@/lib/progressClient";
 
 interface LessonVisitTrackerProps {
   slug: string;
@@ -33,35 +33,12 @@ export function LessonVisitTracker({ slug, title, number }: LessonVisitTrackerPr
         });
       }
 
-      // If the learner has already linked an email for continuity, keep Cloudflare KV synced silently
-      const syncedEmail = localStorage.getItem("gtmaxxing_sync_email");
-      if (syncedEmail && syncedEmail.includes("@")) {
-        const completedModules: string[] = [];
-        const passedQuizzes: string[] = [];
-        for (const m of CURRICULUM) {
-          if (localStorage.getItem(`gtmaxxing_task_${m.slug}`) === "true") {
-            completedModules.push(m.slug);
-          }
-          if (localStorage.getItem(`gtmaxxing_quiz_${m.slug}`) === "passed") {
-            passedQuizzes.push(m.slug);
-          }
-        }
-        fetch("/api/progress", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            email: syncedEmail,
-            lastSlug: slug,
-            lastTitle: title,
-            lastNumber: number,
-            completedModules,
-            passedQuizzes,
-            subscribeReminders: false,
-          }),
-        }).catch(() => {
-          // ignore offline errors
-        });
-      }
+      // Silently keep Cloudflare KV synced for learners who linked their email
+      syncEmailProgressSilently({
+        lastSlug: slug,
+        lastTitle: title,
+        lastNumber: number,
+      });
     } catch {
       // ignore storage errors
     }

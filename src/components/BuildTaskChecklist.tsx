@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { CheckSquare, Square, Trophy } from "lucide-react";
+import { syncEmailProgressSilently } from "@/lib/progressClient";
 
 export function BuildTaskChecklist({
   moduleId,
@@ -36,6 +37,8 @@ export function BuildTaskChecklist({
       const next = prev.map((v, i) => (i === idx ? !v : v));
       try {
         localStorage.setItem(storageKey, JSON.stringify(next));
+        window.dispatchEvent(new Event("gtmaxxing-progress-updated"));
+        syncEmailProgressSilently();
       } catch {
         // ignore
       }

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Check, X } from "lucide-react";
 import type { QuizQuestion } from "@/data/quizzes";
+import { syncEmailProgressSilently } from "@/lib/progressClient";
 
 export function LessonQuiz({
   moduleId,
@@ -36,6 +37,7 @@ export function LessonQuiz({
       try {
         localStorage.setItem(storageKey, "passed");
         window.dispatchEvent(new Event("gtmaxxing-progress-updated"));
+        syncEmailProgressSilently();
       } catch {
         // ignore
       }

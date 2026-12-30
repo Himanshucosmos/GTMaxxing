@@ -4,6 +4,11 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, History, Mail, RotateCcw } from "lucide-react";
 import { CURRICULUM } from "@/data/curriculum";
+import {
+  applyServerProgressToLocal,
+  collectLocalProgress,
+  type ServerProgressRecord,
+} from "@/lib/progressClient";
 
 interface LastLessonState {
   lastSlug: string;
@@ -34,14 +39,9 @@ export function ContinueLearningBanner() {
         setEmail(savedEmail);
       }
 
-      let mods = 0;
-      let quizzes = 0;
-      for (const m of CURRICULUM) {
-        if (localStorage.getItem(`gtmaxxing_task_${m.slug}`) === "true") mods += 1;
-        if (localStorage.getItem(`gtmaxxing_quiz_${m.slug}`) === "passed") quizzes += 1;
-      }
-      setCompletedCount(mods);
-      setQuizCount(quizzes);
+      const snapshot = collectLocalProgress();
+      setCompletedCount(snapshot.completedTasks.length);
+      setQuizCount(snapshot.passedQuizzes.length);
     } catch {
       // ignore
     }
@@ -49,25 +49,9 @@ export function ContinueLearningBanner() {
 
   useEffect(() => {
     readLocalProgress();
+    window.addEventListener("gtmaxxing-progress-updated", readLocalProgress);
+    return () => window.removeEventListener("gtmaxxing-progress-updated", readLocalProgress);
   }, []);
-
-  const collectLocalArrays = () => {
-    const completedModules: string[] = [];
-    const passedQuizzes: string[] = [];
-    try {
-      for (const m of CURRICULUM) {
-        if (localStorage.getItem(`gtmaxxing_task_${m.slug}`) === "true") {
-          completedModules.push(m.slug);
-        }
-        if (localStorage.getItem(`gtmaxxing_quiz_${m.slug}`) === "passed") {
-          passedQuizzes.push(m.slug);
-        }
-      }
-    } catch {
-      // ignore
-    }
-    return { completedModules, passedQuizzes };
-  };
 
   const handleSync = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -78,7 +62,7 @@ export function ContinueLearningBanner() {
     setStatusMsg("");
     try {
       if (mode === "save") {
-        const { completedModules, passedQuizzes } = collectLocalArrays();
+        const { completedTasks, passedQuizzes } = collectLocalProgress();
         const activeLesson = lastLesson ?? {
           lastSlug: "what-is-gtm-engineering",
           lastTitle: "What Is GTM Engineering?",
@@ -92,24 +76,14 @@ export function ContinueLearningBanner() {
             lastSlug: activeLesson.lastSlug,
             lastTitle: activeLesson.lastTitle,
             lastNumber: activeLesson.lastNumber,
-            completedModules,
+            completedModules: completedTasks,
             passedQuizzes,
             subscribeReminders: true,
           }),
         });
         const data = await res.json();
         if (res.ok && data.progress) {
-          try {
-            localStorage.setItem("gtmaxxing_sync_email", cleanEmail);
-            for (const slug of data.progress.completedModules ?? []) {
-              localStorage.setItem(`gtmaxxing_task_${slug}`, "true");
-            }
-            for (const slug of data.progress.passedQuizzes ?? []) {
-              localStorage.setItem(`gtmaxxing_quiz_${slug}`, "passed");
-            }
-          } catch {
-            // ignore
-          }
+          applyServerProgressToLocal(data.progress as ServerProgressRecord);
           setSyncedEmail(cleanEmail);
           readLocalProgress();
           setStatusMsg("Progress synced to the cloud. Enter this email on any device to resume.");
@@ -120,27 +94,8 @@ export function ContinueLearningBanner() {
         const res = await fetch(`/api/progress?email=${encodeURIComponent(cleanEmail)}`);
         const data = await res.json();
         if (res.ok && data.progress) {
-          const p = data.progress;
-          try {
-            localStorage.setItem("gtmaxxing_sync_email", cleanEmail);
-            localStorage.setItem(
-              "gtmaxxing_last_lesson",
-              JSON.stringify({
-                lastSlug: p.lastSlug,
-                lastTitle: p.lastTitle,
-                lastNumber: p.lastNumber,
-                visitedAt: p.updatedAt,
-              })
-            );
-            for (const slug of p.completedModules ?? []) {
-              localStorage.setItem(`gtmaxxing_task_${slug}`, "true");
-            }
-            for (const slug of p.passedQuizzes ?? []) {
-              localStorage.setItem(`gtmaxxing_quiz_${slug}`, "passed");
-            }
-          } catch {
-            // ignore
-          }
+          const p = data.progress as ServerProgressRecord;
+          applyServerProgressToLocal(p);
           setSyncedEmail(cleanEmail);
           readLocalProgress();
           setStatusMsg(`Restored! Pick up right at Module ${p.lastNumber}: ${p.lastTitle}.`);
@@ -245,7 +200,7 @@ export function ContinueLearningBanner() {
             onChange={(e) => setEmail(e.target.value)}
             placeholder={
               mode === "save"
-                ? "Enter email to save progress & get weekly continuity nudges..."
+                ? "Enter email to save progress & get bi-weekly changelog updates..."
                 : "Enter the email you saved with to rewind to your last module..."
             }
             className="h-9 w-full border border-[#e4e4e7] bg-[#fafafa] pl-8 pr-3 text-[12px] text-[#09090b] outline-none focus:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
