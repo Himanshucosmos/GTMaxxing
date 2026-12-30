@@ -12,10 +12,6 @@ const TRACKED_DESTINATIONS: Record<string, { label: string; destination: string 
     destination:
       "https://www.ekoslabs.com/?utm_source=gtmaxxing&utm_medium=weekly_sponsor&utm_campaign=launch_week",
   },
-  "github-sponsors": {
-    label: "GitHub Sponsors (Buy a Coffee)",
-    destination: "https://github.com/sponsors/Himanshucosmos",
-  },
   "clay": {
     label: "Clay (Enrichment)",
     destination: "https://www.clay.com/?utm_source=gtmaxxing",

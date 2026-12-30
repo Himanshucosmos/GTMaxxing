@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Check, Coffee, Copy, Smartphone, X } from "lucide-react";
+import { Check, Coffee, Copy, Smartphone, X } from "lucide-react";
 
 const UPI_ID = "himanshu.lawliet@okicici";
 const PRESET_AMOUNTS = [
@@ -68,7 +68,7 @@ export function SupportCoffeeButton({ variant = "lesson-bar" }: SupportCoffeeBut
           onClick={() => setOpen(true)}
           className="font-medium text-[#0038c8] hover:underline dark:text-[#60a5fa]"
         >
-          Buy Himanshu a coffee (UPI / GitHub) -&gt;
+          Buy Himanshu a coffee (UPI) -&gt;
         </button>
       )}
 
@@ -78,7 +78,7 @@ export function SupportCoffeeButton({ variant = "lesson-bar" }: SupportCoffeeBut
           onClick={() => setOpen(true)}
           className="text-left hover:text-black dark:hover:text-white"
         >
-          Buy a Coffee (UPI / GitHub)
+          Buy a Coffee (UPI)
         </button>
       )}
 
@@ -189,27 +189,6 @@ export function SupportCoffeeButton({ variant = "lesson-bar" }: SupportCoffeeBut
                   </a>
                 </div>
               </div>
-            </div>
-
-            {/* GLOBAL GITHUB SPONSORS */}
-            <div className="mt-3 flex items-center justify-between gap-3 border border-[#e4e4e7] bg-white px-4 py-3 dark:border-[#1e293b] dark:bg-[#0b1120]">
-              <div>
-                <p className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
-                  OUTSIDE INDIA · CARDS
-                </p>
-                <p className="text-[13px] font-medium text-[#09090b] dark:text-white">
-                  Sponsor via GitHub (0% fee)
-                </p>
-              </div>
-              <a
-                href="/api/go?slug=github-sponsors&placement=coffee-modal"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-8 shrink-0 items-center gap-1 border border-[#09090b] px-3 font-mono text-[11px] font-medium text-[#09090b] hover:bg-[#eef3ff] dark:border-[#334155] dark:text-white dark:hover:bg-[#0f172a]"
-              >
-                Open GitHub
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
             </div>
           </div>
         </div>
