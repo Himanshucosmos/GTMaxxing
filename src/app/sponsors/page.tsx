@@ -5,49 +5,56 @@ import { Check, CheckCircle2, Copy, Mail, ShieldCheck } from "lucide-react";
 
 const CONTACT_EMAIL = "himanshu.cosmos9@gmail.com";
 
-const PACKAGES = [
+const WEEKLY_SLOTS = [
   {
-    id: "weekly-spotlight",
-    tag: "MOST POPULAR · 7 DAYS",
-    title: "Weekly Site Sponsor",
-    price: "$499",
-    unit: "/ week",
-    points: [
-      "Top rotating sponsor bar across homepage, tools, and curriculum",
-      "Verified outbound click report from /api/go at week's end",
-      "Featured mention in that week's changelog & newsletter",
-    ],
+    id: "slot-01",
+    number: "SLOT 01",
+    status: "booked" as const,
+    sponsorName: "Zintlr",
+    note: "Data enrichment & sales intelligence",
   },
   {
-    id: "tool-sponsor",
-    tag: "HIGH INTENT · 7 DAYS",
-    title: "Interactive Tool Co-Sponsor",
-    price: "$349",
-    unit: "/ week",
-    points: [
-      "Placed directly beneath our Funnel, Linter, Infra, or Stack Picker tools",
-      "Great for any SaaS tool, agency, newsletter, or GTM offer",
-      "Verified click count report included",
-    ],
+    id: "slot-02",
+    number: "SLOT 02",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Homepage, tools, curriculum & weekly email",
   },
   {
-    id: "newsletter-issue",
-    tag: "DIRECT INBOX · 1 ISSUE",
-    title: "Newsletter & Vault Issue",
-    price: "$249",
-    unit: "/ issue",
-    points: [
-      "Top featured sponsor block in our weekly GTM operator email",
-      "Direct tracked link to your product, service, or profile",
-      "Zero competing sponsors in the same issue",
-    ],
+    id: "slot-03",
+    number: "SLOT 03",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Homepage, tools, curriculum & weekly email",
+  },
+  {
+    id: "slot-04",
+    number: "SLOT 04",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Homepage, tools, curriculum & weekly email",
+  },
+  {
+    id: "slot-05",
+    number: "SLOT 05",
+    status: "open" as const,
+    sponsorName: "Open Spot",
+    note: "Homepage, tools, curriculum & weekly email",
   },
 ];
 
+const INCLUDED = [
+  "7 full days featured across homepage, 20 modules, and 5 live tools",
+  "Mention + tracked link in that week's newsletter & changelog",
+  "Verified outbound click report from /api/go at week's end",
+  "Open to anyone: SaaS tools, solo founders, agencies, or creators",
+];
+
 export default function SponsorsPage() {
-  const [slotId, setSlotId] = useState("weekly-spotlight");
+  const [slotId, setSlotId] = useState("slot-02");
   const [company, setCompany] = useState("");
   const [email, setEmail] = useState("");
+  const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<"idle" | "saving" | "sent" | "error">("idle");
   const [resultNote, setResultNote] = useState("");
   const [copiedEmail, setCopiedEmail] = useState(false);
@@ -64,11 +71,11 @@ export default function SponsorsPage() {
     }
   }, []);
 
-  const selectedPkg = PACKAGES.find((p) => p.id === slotId) ?? PACKAGES[0];
+  const selectedSlot = WEEKLY_SLOTS.find((s) => s.id === slotId) ?? WEEKLY_SLOTS[1];
   const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-    `Sponsor GTMaxxing: ${selectedPkg.title} (${selectedPkg.price})`
+    `Sponsor GTMaxxing: Weekly Site Sponsor ($20 / week · ${selectedSlot.number})`
   )}&body=${encodeURIComponent(
-    `Hey Himanshu,\n\nI want to book the ${selectedPkg.title} (${selectedPkg.price}) on GTMaxxing.\n\nName / Brand: \nWebsite Link: \nPreferred Week: Next Open Monday\n`
+    `Hey Himanshu,\n\nI want to grab ${selectedSlot.number} as a Weekly Site Sponsor ($20 / week) on GTMaxxing.\n\nName / Brand: \nWebsite Link: \n1-Line Pitch: \n`
   )}`;
 
   const copyEmail = () => {
@@ -93,8 +100,9 @@ export default function SponsorsPage() {
         body: JSON.stringify({
           company,
           email,
+          website,
           slotId,
-          weekLabel: "Next Open Monday",
+          weekLabel: `This Week · ${selectedSlot.number}`,
         }),
       });
       const data = await res.json();
@@ -105,7 +113,7 @@ export default function SponsorsPage() {
       if (res.ok) {
         setStatus("sent");
         setResultNote(
-          `Reserved! Himanshu will reply from ${CONTACT_EMAIL} within 2 hours to confirm your Monday slot.`
+          `Held ${selectedSlot.number} for you! Himanshu will reply from ${CONTACT_EMAIL} with your $20 payment link to go live.`
         );
       } else {
         setStatus("error");
@@ -113,7 +121,7 @@ export default function SponsorsPage() {
       }
     } catch {
       setStatus("error");
-      setResultNote("Could not connect. Email himanshu.cosmos9@gmail.com directly.");
+      setResultNote(`Could not connect. Email ${CONTACT_EMAIL} directly.`);
     }
   };
 
@@ -127,7 +135,7 @@ export default function SponsorsPage() {
             <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold text-[#0038c8] underline">
               {CONTACT_EMAIL}
             </a>{" "}
-            and we will put you live.
+            and we will put you live today.
           </span>
         </div>
       )}
@@ -137,14 +145,14 @@ export default function SponsorsPage() {
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 border border-[#c7d8ff] bg-[#eef3ff] px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]">
             <span className="h-1.5 w-1.5 bg-[#0038c8] dark:bg-[#60a5fa]" />
-            <span>Open to Anyone · 1 Sponsor Per Week</span>
+            <span>5 Weekly Slots · $20 Flat · Open to Anyone</span>
           </div>
           <h1 className="mt-3 text-3xl font-medium leading-[1.1] tracking-[-0.03em] text-[#09090b] dark:text-white sm:text-4xl">
-            Sponsor GTMaxxing for a week.
+            Weekly Site Sponsor: $20 / week.
           </h1>
           <p className="mt-2.5 text-[14px] leading-[22px] text-[#52525b] dark:text-[#94a3b8]">
-            Open to any SaaS product, agency, solo founder, creator, or newsletter. Zero approval
-            hoops. Pick a slot below or email directly in 1 click.
+            One flat price. 5 rotating sponsor slots every week. Open to any SaaS product, solo
+            founder, agency, newsletter, or creator. Zero approval hoops.
           </p>
         </div>
 
@@ -167,71 +175,115 @@ export default function SponsorsPage() {
         </div>
       </div>
 
-      {/* CLEAN 2-COLUMN SPLIT: PICK PACKAGE (LEFT) + 2-FIELD INSTANT BOOKING (RIGHT) */}
+      {/* CLEAN 2-COLUMN SPLIT: 5 WEEKLY SLOTS BOARD (LEFT) + INSTANT CLAIM CARD (RIGHT) */}
       <div id="apply" className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
-        <div className="space-y-3 lg:col-span-7">
-          <p className="font-mono text-[11px] uppercase tracking-wider text-[#71717a]">
-            1. Pick a weekly package
-          </p>
-          {PACKAGES.map((pkg) => {
-            const active = slotId === pkg.id;
-            return (
-              <button
-                key={pkg.id}
-                type="button"
-                onClick={() => {
-                  setSlotId(pkg.id);
-                  setStatus("idle");
-                }}
-                className={`block w-full border p-5 text-left transition-colors duration-75 ${
-                  active
-                    ? "border-[#0038c8] bg-[#eef3ff]/75 dark:border-[#3b82f6] dark:bg-[#0f172a]"
-                    : "border-[#e4e4e7] bg-white hover:border-[#0038c8]/50 dark:border-[#1e293b] dark:bg-[#0b1120]"
-                }`}
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
-                      {pkg.tag}
-                    </span>
-                    <h2 className="mt-1 text-[17px] font-medium text-[#09090b] dark:text-white">
-                      {pkg.title}
-                    </h2>
-                  </div>
-                  <div className="text-right">
-                    <span className="font-mono text-2xl font-semibold text-[#09090b] tabular-nums dark:text-white">
-                      {pkg.price}
-                    </span>
-                    <span className="ml-1 font-mono text-[11px] text-[#71717a]">{pkg.unit}</span>
-                  </div>
-                </div>
+        <div className="space-y-5 lg:col-span-7">
+          {/* WHAT EVERY $20 SLOT INCLUDES */}
+          <div className="border border-[#0038c8] bg-[#eef3ff]/65 p-5 dark:border-[#2563eb] dark:bg-[#0f172a]">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
+                EVERY WEEKLY SITE SPONSOR SLOT INCLUDES
+              </span>
+              <div>
+                <span className="font-mono text-2xl font-semibold text-[#09090b] tabular-nums dark:text-white">
+                  $20
+                </span>
+                <span className="ml-1 font-mono text-[11px] text-[#52525b] dark:text-[#94a3b8]">
+                  / 7 days
+                </span>
+              </div>
+            </div>
+            <ul className="mt-3 space-y-1.5">
+              {INCLUDED.map((pt) => (
+                <li
+                  key={pt}
+                  className="flex items-start gap-2 text-[13px] leading-[19px] text-[#27272a] dark:text-[#cbd5e1]"
+                >
+                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
+                  <span>{pt}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
 
-                <ul className="mt-3 space-y-1.5">
-                  {pkg.points.map((pt) => (
-                    <li
-                      key={pt}
-                      className="flex items-start gap-2 text-[13px] leading-[19px] text-[#52525b] dark:text-[#94a3b8]"
+          {/* LIVE 5-SLOT WEEKLY WALL */}
+          <div>
+            <div className="mb-3 flex items-center justify-between">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-[#71717a]">
+                1. Pick an open slot (4 of 5 available this week)
+              </p>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
+                Rotates every Monday
+              </span>
+            </div>
+
+            <div className="grid gap-2.5 sm:grid-cols-1">
+              {WEEKLY_SLOTS.map((slot) => {
+                const isBooked = slot.status === "booked";
+                const active = slotId === slot.id;
+                return (
+                  <button
+                    key={slot.id}
+                    type="button"
+                    disabled={isBooked}
+                    onClick={() => {
+                      setSlotId(slot.id);
+                      setStatus("idle");
+                    }}
+                    className={`flex w-full items-center justify-between gap-4 border px-4 py-3.5 text-left transition-colors duration-75 ${
+                      isBooked
+                        ? "cursor-default border-[#e4e4e7] bg-[#fafafa] opacity-70 dark:border-[#1e293b] dark:bg-[#050914]"
+                        : active
+                          ? "border-[#0038c8] bg-[#eef3ff]/80 dark:border-[#3b82f6] dark:bg-[#0f172a]"
+                          : "border-[#e4e4e7] bg-white hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120]"
+                    }`}
+                  >
+                    <div className="flex items-center gap-3.5">
+                      <span
+                        className={`px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider ${
+                          isBooked
+                            ? "bg-[#e4e4e7] text-[#52525b] dark:bg-[#1e293b] dark:text-[#94a3b8]"
+                            : active
+                              ? "bg-[#0038c8] text-white dark:bg-[#2563eb]"
+                              : "border border-[#c7d8ff] bg-[#eef3ff] text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]"
+                        }`}
+                      >
+                        {slot.number}
+                      </span>
+                      <div>
+                        <p className="text-[14px] font-medium text-[#09090b] dark:text-white">
+                          {slot.sponsorName}
+                        </p>
+                        <p className="text-[12px] text-[#52525b] dark:text-[#94a3b8]">{slot.note}</p>
+                      </div>
+                    </div>
+
+                    <span
+                      className={`shrink-0 font-mono text-[12px] font-semibold ${
+                        isBooked
+                          ? "text-[#71717a]"
+                          : "text-[#0038c8] dark:text-[#60a5fa]"
+                      }`}
                     >
-                      <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
-                      <span>{pt}</span>
-                    </li>
-                  ))}
-                </ul>
-              </button>
-            );
-          })}
+                      {isBooked ? "BOOKED" : "$20 / wk"}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
-        {/* 2-FIELD INSTANT BOOKING CARD + 1-CLICK MAILTO */}
+        {/* INSTANT CLAIM CARD */}
         <div className="border border-[#0038c8] bg-white p-6 dark:border-[#2563eb] dark:bg-[#0b1120] lg:col-span-5">
           <p className="font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
-            2. Lock your slot (5 seconds)
+            2. Claim {selectedSlot.number} ($20 / week)
           </p>
           <h2 className="mt-1 text-[18px] font-medium text-[#09090b] dark:text-white">
-            {selectedPkg.title} ({selectedPkg.price})
+            Weekly Site Sponsor ($20)
           </h2>
           <p className="mt-1 text-[12px] leading-[18px] text-[#52525b] dark:text-[#94a3b8]">
-            Just drop your name/brand and email. Or skip the form and email directly.
+            Takes 5 seconds. Drop your brand + email, or email directly.
           </p>
 
           {status === "sent" ? (
@@ -280,16 +332,29 @@ export default function SponsorsPage() {
                 />
               </label>
 
+              <label className="block">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
+                  Website or X Profile (Optional)
+                </span>
+                <input
+                  type="url"
+                  value={website}
+                  onChange={(e) => setWebsite(e.target.value)}
+                  placeholder="https://yourproduct.com"
+                  className="mt-1 w-full border border-[#e4e4e7] px-3 py-2.5 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+                />
+              </label>
+
               <button
                 type="submit"
                 disabled={status === "saving"}
                 className="inline-flex h-11 w-full items-center justify-center bg-[#0038c8] px-4 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.98] hover:bg-[#002999] disabled:opacity-60 dark:bg-[#2563eb] dark:hover:bg-[#1d4ed8]"
               >
-                {status === "saving" ? "Booking..." : `Reserve ${selectedPkg.title} ->`}
+                {status === "saving" ? "Holding Slot..." : `Claim ${selectedSlot.number} ($20 / wk) ->`}
               </button>
 
               <div className="border-t border-[#e4e4e7] pt-3 text-center text-[12px] text-[#52525b] dark:border-[#1e293b] dark:text-[#94a3b8]">
-                Prefer email?{" "}
+                Skip the form and email directly:{" "}
                 <a
                   href={mailtoHref}
                   className="font-medium text-[#0038c8] hover:underline dark:text-[#60a5fa]"
@@ -317,11 +382,11 @@ export default function SponsorsPage() {
         </div>
         <span>Anyone can sponsor</span>
         <span>·</span>
-        <span>Explicit sponsor label</span>
+        <span>5 slots per week at $20 flat</span>
         <span>·</span>
         <span>Verified /api/go click report</span>
         <span>·</span>
-        <span>Direct contact: {CONTACT_EMAIL}</span>
+        <span>{CONTACT_EMAIL}</span>
       </div>
     </div>
   );

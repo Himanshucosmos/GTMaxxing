@@ -14,19 +14,29 @@ const SLOT_CATALOG: Record<
   }
 > = {
   "weekly-spotlight": {
-    label: "Weekly Site + Lab Sponsor (7 Days)",
-    amountUsd: 499,
+    label: "Weekly Site Sponsor (7 Days · 1 of 5 Slots)",
+    amountUsd: 20,
     envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
   },
-  "newsletter-issue": {
-    label: "Changelog & Newsletter Issue Sponsor",
-    amountUsd: 249,
-    envKey: "DODO_PRODUCT_NEWSLETTER_ISSUE",
+  "slot-02": {
+    label: "Weekly Site Sponsor · Slot #02 (7 Days)",
+    amountUsd: 20,
+    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
   },
-  "tool-sponsor": {
-    label: "Interactive Tool Co-Sponsor (7 Days)",
-    amountUsd: 349,
-    envKey: "DODO_PRODUCT_TOOL_SPONSOR",
+  "slot-03": {
+    label: "Weekly Site Sponsor · Slot #03 (7 Days)",
+    amountUsd: 20,
+    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
+  },
+  "slot-04": {
+    label: "Weekly Site Sponsor · Slot #04 (7 Days)",
+    amountUsd: 20,
+    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
+  },
+  "slot-05": {
+    label: "Weekly Site Sponsor · Slot #05 (7 Days)",
+    amountUsd: 20,
+    envKey: "DODO_PRODUCT_WEEKLY_SPOTLIGHT",
   },
 };
 
