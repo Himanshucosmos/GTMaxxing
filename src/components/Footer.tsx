@@ -26,6 +26,15 @@ export function Footer() {
             <p className="mt-3 max-w-xs text-[14px] leading-[21px] text-[#5c5c5c] dark:text-[#a3a3a3]">
               Revenue systems for builders. Free forever, zero jargon, updated monthly.
             </p>
+            <p className="mt-3 text-[13px] text-[#5c5c5c] dark:text-[#a3a3a3]">
+              Direct contact &amp; sponsorships:{" "}
+              <a
+                href="mailto:himanshu.cosmos9@gmail.com"
+                className="font-medium text-[#0038c8] hover:underline dark:text-[#60a5fa]"
+              >
+                himanshu.cosmos9@gmail.com
+              </a>
+            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-7">
@@ -122,7 +131,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="text-[13px] font-medium text-black dark:text-white">Sponsorships</h3>
+              <h3 className="text-[13px] font-medium text-black dark:text-white">Sponsorships &amp; Contact</h3>
               <ul className="mt-3 space-y-2 text-[13px] text-[#5c5c5c] dark:text-[#a3a3a3]">
                 <li>
                   <Link href="/sponsors" className="hover:text-black dark:hover:text-white">
@@ -130,11 +139,16 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link
-                    href="/sponsors#editorial-policy"
+                  <a
+                    href="mailto:himanshu.cosmos9@gmail.com?subject=GTMaxxing%20Inquiry"
                     className="hover:text-black dark:hover:text-white"
                   >
-                    Editorial Policy
+                    himanshu.cosmos9@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <Link href="/vault/capture" className="hover:text-black dark:hover:text-white">
+                    Quick Add Resource
                   </Link>
                 </li>
                 <li>

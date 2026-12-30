@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, CheckCircle2, ShieldCheck } from "lucide-react";
+import { Check, CheckCircle2, Copy, Mail, ShieldCheck } from "lucide-react";
+
+const CONTACT_EMAIL = "himanshu.cosmos9@gmail.com";
 
 const PACKAGES = [
   {
@@ -13,7 +15,7 @@ const PACKAGES = [
     points: [
       "Top rotating sponsor bar across homepage, tools, and curriculum",
       "Verified outbound click report from /api/go at week's end",
-      "Mention in that week's changelog & newsletter dispatch",
+      "Featured mention in that week's changelog & newsletter",
     ],
   },
   {
@@ -24,7 +26,7 @@ const PACKAGES = [
     unit: "/ week",
     points: [
       "Placed directly beneath our Funnel, Linter, Infra, or Stack Picker tools",
-      "Ideal for data, sequencer, warmup, or automation tools",
+      "Great for any SaaS tool, agency, newsletter, or GTM offer",
       "Verified click count report included",
     ],
   },
@@ -36,7 +38,7 @@ const PACKAGES = [
     unit: "/ issue",
     points: [
       "Top featured sponsor block in our weekly GTM operator email",
-      "Direct tracked link to your product or free trial",
+      "Direct tracked link to your product, service, or profile",
       "Zero competing sponsors in the same issue",
     ],
   },
@@ -46,9 +48,9 @@ export default function SponsorsPage() {
   const [slotId, setSlotId] = useState("weekly-spotlight");
   const [company, setCompany] = useState("");
   const [email, setEmail] = useState("");
-  const [weekLabel, setWeekLabel] = useState("Launch Week (Next Open Monday)");
   const [status, setStatus] = useState<"idle" | "saving" | "sent" | "error">("idle");
   const [resultNote, setResultNote] = useState("");
+  const [copiedEmail, setCopiedEmail] = useState(false);
   const [checkoutSuccessSlot, setCheckoutSuccessSlot] = useState<string | null>(null);
 
   useEffect(() => {
@@ -63,6 +65,21 @@ export default function SponsorsPage() {
   }, []);
 
   const selectedPkg = PACKAGES.find((p) => p.id === slotId) ?? PACKAGES[0];
+  const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+    `Sponsor GTMaxxing: ${selectedPkg.title} (${selectedPkg.price})`
+  )}&body=${encodeURIComponent(
+    `Hey Himanshu,\n\nI want to book the ${selectedPkg.title} (${selectedPkg.price}) on GTMaxxing.\n\nName / Brand: \nWebsite Link: \nPreferred Week: Next Open Monday\n`
+  )}`;
+
+  const copyEmail = () => {
+    try {
+      navigator.clipboard.writeText(CONTACT_EMAIL);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 1800);
+    } catch {
+      // ignore
+    }
+  };
 
   const handleReserve = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -73,7 +90,12 @@ export default function SponsorsPage() {
       const res = await fetch("/api/sponsors/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ company, email, slotId, weekLabel }),
+        body: JSON.stringify({
+          company,
+          email,
+          slotId,
+          weekLabel: "Next Open Monday",
+        }),
       });
       const data = await res.json();
       if (res.ok && data.mode === "dodo-live" && data.checkoutUrl) {
@@ -83,7 +105,7 @@ export default function SponsorsPage() {
       if (res.ok) {
         setStatus("sent");
         setResultNote(
-          "Slot reserved! We will confirm availability and email your invoice link within 2 hours."
+          `Reserved! Himanshu will reply from ${CONTACT_EMAIL} within 2 hours to confirm your Monday slot.`
         );
       } else {
         setStatus("error");
@@ -91,7 +113,7 @@ export default function SponsorsPage() {
       }
     } catch {
       setStatus("error");
-      setResultNote("Could not connect. Please try again.");
+      setResultNote("Could not connect. Email himanshu.cosmos9@gmail.com directly.");
     }
   };
 
@@ -101,28 +123,51 @@ export default function SponsorsPage() {
         <div className="mb-8 flex items-center gap-3 border border-[#0038c8] bg-[#eef3ff] p-4 text-[13px] text-[#09090b] dark:border-[#3b82f6] dark:bg-[#0f172a] dark:text-white">
           <CheckCircle2 className="h-5 w-5 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
           <span>
-            Payment confirmed for <strong>{checkoutSuccessSlot}</strong>. We will email your creative
-            onboarding link shortly.
+            Payment confirmed for <strong>{checkoutSuccessSlot}</strong>. Send your logo and link to{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold text-[#0038c8] underline">
+              {CONTACT_EMAIL}
+            </a>{" "}
+            and we will put you live.
           </span>
         </div>
       )}
 
-      {/* SIMPLE HEADER */}
-      <div className="max-w-2xl border-b border-[#e4e4e7] pb-6 dark:border-[#1e293b]">
-        <div className="inline-flex items-center gap-2 border border-[#c7d8ff] bg-[#eef3ff] px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]">
-          <span className="h-1.5 w-1.5 bg-[#0038c8] dark:bg-[#60a5fa]" />
-          <span>1 Sponsor Per Week · Rotates Every Monday</span>
+      {/* SIMPLE HEADER + 1-CLICK DIRECT EMAIL */}
+      <div className="flex flex-wrap items-end justify-between gap-6 border-b border-[#e4e4e7] pb-6 dark:border-[#1e293b]">
+        <div className="max-w-2xl">
+          <div className="inline-flex items-center gap-2 border border-[#c7d8ff] bg-[#eef3ff] px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]">
+            <span className="h-1.5 w-1.5 bg-[#0038c8] dark:bg-[#60a5fa]" />
+            <span>Open to Anyone · 1 Sponsor Per Week</span>
+          </div>
+          <h1 className="mt-3 text-3xl font-medium leading-[1.1] tracking-[-0.03em] text-[#09090b] dark:text-white sm:text-4xl">
+            Sponsor GTMaxxing for a week.
+          </h1>
+          <p className="mt-2.5 text-[14px] leading-[22px] text-[#52525b] dark:text-[#94a3b8]">
+            Open to any SaaS product, agency, solo founder, creator, or newsletter. Zero approval
+            hoops. Pick a slot below or email directly in 1 click.
+          </p>
         </div>
-        <h1 className="mt-3 text-3xl font-medium leading-[1.1] tracking-[-0.03em] text-[#09090b] dark:text-white sm:text-4xl">
-          Sponsor GTMaxxing for a week.
-        </h1>
-        <p className="mt-2.5 text-[14px] leading-[22px] text-[#52525b] dark:text-[#94a3b8]">
-          Put your product in front of GTM engineers, RevOps teams, and founders picking their stack.
-          No permanent ad clutter, explicit sponsor labeling, and verified click proof.
-        </p>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <a
+            href={mailtoHref}
+            className="inline-flex h-10 items-center gap-2 bg-[#0038c8] px-4 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.96] hover:bg-[#002999] dark:bg-[#2563eb]"
+          >
+            <Mail className="h-4 w-4" />
+            Email {CONTACT_EMAIL}
+          </a>
+          <button
+            type="button"
+            onClick={copyEmail}
+            className="inline-flex h-10 items-center gap-1.5 border border-[#e4e4e7] bg-white px-3.5 font-mono text-[12px] text-[#09090b] hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-white"
+          >
+            {copiedEmail ? <Check className="h-3.5 w-3.5 text-[#0038c8]" /> : <Copy className="h-3.5 w-3.5" />}
+            {copiedEmail ? "Copied" : "Copy Email"}
+          </button>
+        </div>
       </div>
 
-      {/* CLEAN 2-COLUMN SPLIT: PICK PACKAGE (LEFT) + RESERVE FORM (RIGHT) */}
+      {/* CLEAN 2-COLUMN SPLIT: PICK PACKAGE (LEFT) + 2-FIELD INSTANT BOOKING (RIGHT) */}
       <div id="apply" className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
         <div className="space-y-3 lg:col-span-7">
           <p className="font-mono text-[11px] uppercase tracking-wider text-[#71717a]">
@@ -177,69 +222,62 @@ export default function SponsorsPage() {
           })}
         </div>
 
-        {/* MINIMAL 3-FIELD RESERVATION CARD */}
+        {/* 2-FIELD INSTANT BOOKING CARD + 1-CLICK MAILTO */}
         <div className="border border-[#0038c8] bg-white p-6 dark:border-[#2563eb] dark:bg-[#0b1120] lg:col-span-5">
           <p className="font-mono text-[11px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
-            2. Reserve your week
+            2. Lock your slot (5 seconds)
           </p>
           <h2 className="mt-1 text-[18px] font-medium text-[#09090b] dark:text-white">
             {selectedPkg.title} ({selectedPkg.price})
           </h2>
           <p className="mt-1 text-[12px] leading-[18px] text-[#52525b] dark:text-[#94a3b8]">
-            Takes 15 seconds. No upfront commitment until we confirm your target Monday.
+            Just drop your name/brand and email. Or skip the form and email directly.
           </p>
 
           {status === "sent" ? (
-            <div className="mt-5 flex items-start gap-2.5 border border-[#c7d8ff] bg-[#eef3ff] p-4 text-[13px] text-[#09090b] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-white">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
-              <span>
-                <strong>{company}</strong> ({weekLabel}): {resultNote}
-              </span>
+            <div className="mt-5 space-y-3 border border-[#c7d8ff] bg-[#eef3ff] p-4 text-[13px] text-[#09090b] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-white">
+              <div className="flex items-start gap-2.5">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
+                <span>
+                  <strong>{company}</strong>: {resultNote}
+                </span>
+              </div>
+              <a
+                href={mailtoHref}
+                className="inline-flex h-9 items-center gap-1.5 bg-[#0038c8] px-3.5 text-[12px] font-medium text-white hover:bg-[#002999]"
+              >
+                <Mail className="h-3.5 w-3.5" />
+                Send Logo &amp; Link Now -&gt;
+              </a>
             </div>
           ) : (
             <form onSubmit={handleReserve} className="mt-5 space-y-4">
               <label className="block">
                 <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
-                  Company Name
+                  Your Name or Brand
                 </span>
                 <input
                   type="text"
                   required
                   value={company}
                   onChange={(e) => setCompany(e.target.value)}
-                  placeholder="e.g. Clay, Smartlead, Attio"
+                  placeholder="e.g. Your name, startup, or agency"
                   className="mt-1 w-full border border-[#e4e4e7] px-3 py-2.5 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
                 />
               </label>
 
               <label className="block">
                 <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
-                  Work Email
+                  Your Email
                 </span>
                 <input
                   type="email"
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="you@company.com"
+                  placeholder="you@domain.com"
                   className="mt-1 w-full border border-[#e4e4e7] px-3 py-2.5 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
                 />
-              </label>
-
-              <label className="block">
-                <span className="font-mono text-[10px] uppercase tracking-wider text-[#71717a]">
-                  Preferred Week
-                </span>
-                <select
-                  value={weekLabel}
-                  onChange={(e) => setWeekLabel(e.target.value)}
-                  className="mt-1 w-full border border-[#e4e4e7] px-3 py-2.5 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
-                >
-                  <option>Launch Week (Next Open Monday)</option>
-                  <option>Week +2</option>
-                  <option>Week +3</option>
-                  <option>Flexible / First Open Slot</option>
-                </select>
               </label>
 
               <button
@@ -247,8 +285,18 @@ export default function SponsorsPage() {
                 disabled={status === "saving"}
                 className="inline-flex h-11 w-full items-center justify-center bg-[#0038c8] px-4 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.98] hover:bg-[#002999] disabled:opacity-60 dark:bg-[#2563eb] dark:hover:bg-[#1d4ed8]"
               >
-                {status === "saving" ? "Reserving..." : `Reserve ${selectedPkg.title} ->`}
+                {status === "saving" ? "Booking..." : `Reserve ${selectedPkg.title} ->`}
               </button>
+
+              <div className="border-t border-[#e4e4e7] pt-3 text-center text-[12px] text-[#52525b] dark:border-[#1e293b] dark:text-[#94a3b8]">
+                Prefer email?{" "}
+                <a
+                  href={mailtoHref}
+                  className="font-medium text-[#0038c8] hover:underline dark:text-[#60a5fa]"
+                >
+                  {CONTACT_EMAIL}
+                </a>
+              </div>
 
               {status === "error" && (
                 <p className="font-mono text-[11px] text-red-500">{resultNote}</p>
@@ -258,22 +306,22 @@ export default function SponsorsPage() {
         </div>
       </div>
 
-      {/* COMPACT 1-ROW EDITORIAL & BILLING POLICY */}
+      {/* COMPACT 1-ROW POLICY STRIP */}
       <div
         id="editorial-policy"
         className="mt-10 flex flex-wrap items-center justify-between gap-4 border border-[#e4e4e7] bg-white px-5 py-4 text-[12px] text-[#52525b] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-[#94a3b8]"
       >
         <div className="flex items-center gap-2 font-medium text-[#09090b] dark:text-white">
           <ShieldCheck className="h-4 w-4 text-[#0038c8] dark:text-[#60a5fa]" />
-          <span>Editorial Policy:</span>
+          <span>Simple Rules:</span>
         </div>
-        <span>Explicit sponsor labels</span>
+        <span>Anyone can sponsor</span>
         <span>·</span>
-        <span>Zero editorial control over lessons</span>
+        <span>Explicit sponsor label</span>
         <span>·</span>
-        <span>Non-sponsor alternatives listed in every category</span>
+        <span>Verified /api/go click report</span>
         <span>·</span>
-        <span>Global invoicing via Dodo Payments</span>
+        <span>Direct contact: {CONTACT_EMAIL}</span>
       </div>
     </div>
   );

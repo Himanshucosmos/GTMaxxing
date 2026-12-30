@@ -38,16 +38,21 @@ export async function POST(request: Request) {
 
     const sourceUrl = String(body?.sourceUrl ?? "").trim();
     let title = String(body?.title ?? "").trim();
-    const tldr = String(body?.tldr ?? "").trim();
+    let tldr = String(body?.tldr ?? "").trim();
 
     if (!title && sourceUrl.startsWith("http")) {
       const fetched = await tryFetchPageTitle(sourceUrl);
       if (fetched) title = fetched;
+      else title = sourceUrl.replace(/^https?:\/\/(www\.)?/, "").slice(0, 72);
     }
 
-    if (!title || !tldr) {
+    if (!tldr && title) {
+      tldr = "Curated GTM resource shared directly by the founder.";
+    }
+
+    if (!title) {
       return NextResponse.json(
-        { error: "A title (or valid URL) and a short takeaway are required." },
+        { error: "Paste a link or type a short title to publish." },
         { status: 400 }
       );
     }
