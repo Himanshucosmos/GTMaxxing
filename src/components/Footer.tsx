@@ -35,6 +35,17 @@ export function Footer() {
                 himanshu.cosmos9@gmail.com
               </a>
             </p>
+            <p className="mt-2 text-[13px] text-[#5c5c5c] dark:text-[#a3a3a3]">
+              Enjoying the free curriculum?{" "}
+              <a
+                href="/api/go?slug=github-sponsors&placement=footer"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-[#0038c8] hover:underline dark:text-[#60a5fa]"
+              >
+                Sponsor on GitHub (0% fee) -&gt;
+              </a>
+            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-7">
@@ -137,6 +148,16 @@ export function Footer() {
                   <Link href="/sponsors" className="hover:text-black dark:hover:text-white">
                     Book a Weekly Slot
                   </Link>
+                </li>
+                <li>
+                  <a
+                    href="/api/go?slug=github-sponsors&placement=footer-links"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-black dark:hover:text-white"
+                  >
+                    Buy a Coffee (GitHub Sponsors)
+                  </a>
                 </li>
                 <li>
                   <a
