@@ -391,10 +391,21 @@ export default function HomePage() {
               <ArrowUpRight className="h-3.5 w-3.5 text-[#0038c8] dark:text-[#60a5fa]" />
             </div>
             <div className="mt-4">
-              <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
-                Zintlr
-              </p>
-              <p className="mt-1 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center border border-[#c7d8ff] bg-white p-1 dark:border-[#1e3a8a]">
+                  <img
+                    src="/sponsors/zintlr.png"
+                    alt="Zintlr symbol"
+                    width={20}
+                    height={20}
+                    className="h-5 w-5 object-contain"
+                  />
+                </span>
+                <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
+                  Zintlr
+                </p>
+              </div>
+              <p className="mt-2 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
                 B2B contact enrichment &amp; buyer intelligence.
               </p>
             </div>
@@ -414,10 +425,21 @@ export default function HomePage() {
               <ArrowUpRight className="h-3.5 w-3.5 text-[#0038c8] dark:text-[#60a5fa]" />
             </div>
             <div className="mt-4">
-              <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
-                Ekos Labs
-              </p>
-              <p className="mt-1 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center border border-[#c7d8ff] bg-white p-1 dark:border-[#1e3a8a]">
+                  <img
+                    src="/sponsors/ekoslabs.png"
+                    alt="Ekos Labs symbol"
+                    width={20}
+                    height={20}
+                    className="h-5 w-5 object-contain"
+                  />
+                </span>
+                <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
+                  Ekos Labs
+                </p>
+              </div>
+              <p className="mt-2 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
                 AI-native GTM systems &amp; agentic workflows.
               </p>
             </div>

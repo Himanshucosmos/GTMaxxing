@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, CheckCircle2, Copy, Mail, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, Check, CheckCircle2, Copy, Mail, ShieldCheck } from "lucide-react";
 
 const CONTACT_EMAIL = "himanshu.cosmos9@gmail.com";
 
@@ -12,6 +12,8 @@ const WEEKLY_SLOTS = [
     status: "booked" as const,
     sponsorName: "Zintlr",
     note: "Data enrichment & sales intelligence",
+    logo: "/sponsors/zintlr.png",
+    href: "/api/go?slug=zintlr-weekly&placement=sponsors-wall",
   },
   {
     id: "slot-02",
@@ -19,6 +21,8 @@ const WEEKLY_SLOTS = [
     status: "booked" as const,
     sponsorName: "Ekos Labs",
     note: "AI-native GTM systems & agentic workflows",
+    logo: "/sponsors/ekoslabs.png",
+    href: "/api/go?slug=ekoslabs&placement=sponsors-wall",
   },
   {
     id: "slot-03",
@@ -26,6 +30,8 @@ const WEEKLY_SLOTS = [
     status: "open" as const,
     sponsorName: "Open Spot",
     note: "Homepage, tools, curriculum & bi-weekly email",
+    logo: null as string | null,
+    href: null as string | null,
   },
   {
     id: "slot-04",
@@ -33,6 +39,8 @@ const WEEKLY_SLOTS = [
     status: "open" as const,
     sponsorName: "Open Spot",
     note: "Homepage, tools, curriculum & bi-weekly email",
+    logo: null as string | null,
+    href: null as string | null,
   },
   {
     id: "slot-05",
@@ -40,6 +48,8 @@ const WEEKLY_SLOTS = [
     status: "open" as const,
     sponsorName: "Open Spot",
     note: "Homepage, tools, curriculum & bi-weekly email",
+    logo: null as string | null,
+    href: null as string | null,
   },
 ];
 
@@ -221,31 +231,69 @@ export default function SponsorsPage() {
               {WEEKLY_SLOTS.map((slot) => {
                 const isBooked = slot.status === "booked";
                 const active = slotId === slot.id;
+
+                if (isBooked && slot.href) {
+                  return (
+                    <a
+                      key={slot.id}
+                      href={slot.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex w-full items-center justify-between gap-4 border border-[#e4e4e7] bg-[#fafafa] px-4 py-3.5 text-left transition-colors duration-75 hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#050914]"
+                    >
+                      <div className="flex items-center gap-3.5">
+                        <span className="bg-[#e4e4e7] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52525b] dark:bg-[#1e293b] dark:text-[#94a3b8]">
+                          {slot.number}
+                        </span>
+                        {slot.logo && (
+                          <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-[#c7d8ff] bg-white p-1 dark:border-[#1e3a8a]">
+                            <img
+                              src={slot.logo}
+                              alt={`${slot.sponsorName} symbol`}
+                              width={22}
+                              height={22}
+                              className="h-5 w-5 object-contain"
+                            />
+                          </span>
+                        )}
+                        <div>
+                          <p className="text-[14px] font-medium text-[#09090b] dark:text-white">
+                            {slot.sponsorName}
+                          </p>
+                          <p className="text-[12px] text-[#52525b] dark:text-[#94a3b8]">
+                            {slot.note}
+                          </p>
+                        </div>
+                      </div>
+
+                      <span className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] font-semibold text-[#71717a]">
+                        BOOKED
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </span>
+                    </a>
+                  );
+                }
+
                 return (
                   <button
                     key={slot.id}
                     type="button"
-                    disabled={isBooked}
                     onClick={() => {
                       setSlotId(slot.id);
                       setStatus("idle");
                     }}
                     className={`flex w-full items-center justify-between gap-4 border px-4 py-3.5 text-left transition-colors duration-75 ${
-                      isBooked
-                        ? "cursor-default border-[#e4e4e7] bg-[#fafafa] opacity-70 dark:border-[#1e293b] dark:bg-[#050914]"
-                        : active
-                          ? "border-[#0038c8] bg-[#eef3ff]/80 dark:border-[#3b82f6] dark:bg-[#0f172a]"
-                          : "border-[#e4e4e7] bg-white hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120]"
+                      active
+                        ? "border-[#0038c8] bg-[#eef3ff]/80 dark:border-[#3b82f6] dark:bg-[#0f172a]"
+                        : "border-[#e4e4e7] bg-white hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120]"
                     }`}
                   >
                     <div className="flex items-center gap-3.5">
                       <span
                         className={`px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider ${
-                          isBooked
-                            ? "bg-[#e4e4e7] text-[#52525b] dark:bg-[#1e293b] dark:text-[#94a3b8]"
-                            : active
-                              ? "bg-[#0038c8] text-white dark:bg-[#2563eb]"
-                              : "border border-[#c7d8ff] bg-[#eef3ff] text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]"
+                          active
+                            ? "bg-[#0038c8] text-white dark:bg-[#2563eb]"
+                            : "border border-[#c7d8ff] bg-[#eef3ff] text-[#0038c8] dark:border-[#1e3a8a] dark:bg-[#0f172a] dark:text-[#60a5fa]"
                         }`}
                       >
                         {slot.number}
@@ -258,14 +306,8 @@ export default function SponsorsPage() {
                       </div>
                     </div>
 
-                    <span
-                      className={`shrink-0 font-mono text-[12px] font-semibold ${
-                        isBooked
-                          ? "text-[#71717a]"
-                          : "text-[#0038c8] dark:text-[#60a5fa]"
-                      }`}
-                    >
-                      {isBooked ? "BOOKED" : "$20 / wk"}
+                    <span className="shrink-0 font-mono text-[12px] font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+                      $20 / wk
                     </span>
                   </button>
                 );
