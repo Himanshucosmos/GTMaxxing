@@ -5,6 +5,8 @@ import { Check, CheckCircle2, Download, Lock, LogOut, Plus, Send, Trash2 } from 
 import type {
   BroadcastLog,
   ChangelogEntry,
+  LearnerNote,
+  SiteStats,
   SponsorInquiry,
   Subscriber,
   VaultSuggestion,
@@ -34,6 +36,13 @@ export default function AdminDispatchPage() {
   const [inquiries, setInquiries] = useState<SponsorInquiry[]>([]);
   const [broadcasts, setBroadcasts] = useState<BroadcastLog[]>([]);
   const [suggestions, setSuggestions] = useState<VaultSuggestion[]>([]);
+  const [learnerNotes, setLearnerNotes] = useState<LearnerNote[]>([]);
+  const [siteStats, setSiteStats] = useState<SiteStats>({
+    visitors: 0,
+    learners: 0,
+    toolsRun: 0,
+    updatedAt: "",
+  });
   const [clickTotal, setClickTotal] = useState(0);
   const [clickLast7Days, setClickLast7Days] = useState(0);
   const [clicksBySlug, setClicksBySlug] = useState<ClickSummaryRow[]>([]);
@@ -55,13 +64,15 @@ export default function AdminDispatchPage() {
 
   const loadAll = useCallback(async (activePin: string) => {
     const headers = { "x-admin-pin": activePin };
-    const [sRes, cRes, spRes, bRes, clkRes, sugRes] = await Promise.all([
+    const [sRes, cRes, spRes, bRes, clkRes, sugRes, statsRes, notesRes] = await Promise.all([
       fetch("/api/subscribe", { headers }).then((r) => r.json()),
       fetch("/api/changelog").then((r) => r.json()),
       fetch("/api/sponsors", { headers }).then((r) => r.json()),
       fetch("/api/newsletter/send", { headers }).then((r) => r.json()),
       fetch("/api/clicks", { headers }).then((r) => r.json()),
       fetch("/api/vault/suggestions", { headers }).then((r) => r.json()),
+      fetch("/api/stats").then((r) => r.json()),
+      fetch("/api/notes?all=1", { headers }).then((r) => r.json()),
     ]);
     setSubscribers(sRes.subscribers ?? []);
     setEntries(cRes.entries ?? []);
@@ -72,6 +83,13 @@ export default function AdminDispatchPage() {
     setClickLast7Days(clkRes.last7DaysTotal ?? 0);
     setClicksBySlug(clkRes.bySlug ?? []);
     setSuggestions(sugRes.suggestions ?? []);
+    setSiteStats({
+      visitors: Number(statsRes.visitors ?? 0),
+      learners: Number(statsRes.learners ?? 0),
+      toolsRun: Number(statsRes.toolsRun ?? 0),
+      updatedAt: String(statsRes.updatedAt ?? ""),
+    });
+    setLearnerNotes(notesRes.notes ?? []);
   }, []);
 
   const verifyPin = useCallback(
@@ -252,6 +270,17 @@ export default function AdminDispatchPage() {
     }
   };
 
+  const reviewNote = async (id: string, action: "approve" | "dismiss") => {
+    const res = await fetch("/api/notes", {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json", "x-admin-pin": pin },
+      body: JSON.stringify({ id, action }),
+    });
+    if (res.ok) {
+      loadAll(pin);
+    }
+  };
+
   if (!authed) {
     return (
       <div className="orgo-container flex min-h-[70vh] items-center justify-center py-12">
@@ -364,13 +393,14 @@ export default function AdminDispatchPage() {
       )}
 
       {/* TOP STATS */}
-      <div className="mt-6 grid grid-cols-2 border-l border-t border-[#e4e4e7] dark:border-[#1e293b] md:grid-cols-5">
+      <div className="mt-6 grid grid-cols-2 border-l border-t border-[#e4e4e7] dark:border-[#1e293b] md:grid-cols-6">
         {[
+          { label: "Live Visitors", val: siteStats.visitors },
+          { label: "Lessons Opened", val: siteStats.learners },
           { label: "Subscribers", val: subscribers.length },
           { label: "Sponsor Clicks (7d)", val: clickLast7Days },
-          { label: "Total Outbound Clicks", val: clickTotal },
           { label: "Sponsor Inquiries", val: inquiries.length },
-          { label: "Vault Queue", val: suggestions.length },
+          { label: "Learner Notes", val: learnerNotes.length },
         ].map((stat) => (
           <div
             key={stat.label}
@@ -398,7 +428,7 @@ export default function AdminDispatchPage() {
             </p>
           </div>
           <span className="font-mono text-[10px] uppercase text-[#0038c8] dark:text-[#60a5fa]">
-            Privacy-first (zero PII stored)
+            All-time clicks: {clickTotal} · Privacy-first
           </span>
         </div>
 
@@ -506,6 +536,66 @@ export default function AdminDispatchPage() {
                   >
                     <Trash2 className="h-3.5 w-3.5" />
                     Dismiss
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* REAL LEARNER NOTES MODERATION QUEUE */}
+      <div className="mt-8 border border-[#e4e4e7] bg-white p-6 dark:border-[#1e293b] dark:bg-[#0b1120]">
+        <div className="flex items-center justify-between">
+          <h2 className="text-[16px] font-medium text-[#09090b] dark:text-white">
+            Early Learner Notes ({learnerNotes.length})
+          </h2>
+          <span className="font-mono text-[10px] uppercase text-[#71717a]">
+            Approve to display live on homepage wall
+          </span>
+        </div>
+
+        {learnerNotes.length === 0 ? (
+          <p className="mt-3 text-[13px] text-[#71717a]">
+            No learner notes yet. Visitors can drop a 1-line note from the homepage wall.
+          </p>
+        ) : (
+          <div className="mt-4 divide-y divide-[#e4e4e7] dark:divide-[#1e293b]">
+            {learnerNotes.map((note) => (
+              <div
+                key={note.id}
+                className="flex flex-col justify-between gap-3 py-3 sm:flex-row sm:items-center"
+              >
+                <div className="min-w-0">
+                  <p className="text-[14px] text-[#09090b] dark:text-white">
+                    &ldquo;{note.quote}&rdquo;
+                  </p>
+                  <p className="mt-1 font-mono text-[11px] text-[#71717a]">
+                    {note.name} {note.handle} · {note.role} ·{" "}
+                    <span className={note.approved ? "text-[#0038c8] dark:text-[#60a5fa]" : ""}>
+                      {note.approved ? "LIVE ON HOMEPAGE" : "PENDING APPROVAL"}
+                    </span>
+                  </p>
+                </div>
+
+                <div className="flex shrink-0 items-center gap-2">
+                  {!note.approved && (
+                    <button
+                      type="button"
+                      onClick={() => reviewNote(note.id, "approve")}
+                      className="inline-flex h-8 items-center gap-1 bg-[#0038c8] px-3 text-[12px] font-medium text-white hover:bg-[#002999] dark:bg-[#2563eb]"
+                    >
+                      <Check className="h-3.5 w-3.5" />
+                      Approve
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => reviewNote(note.id, "dismiss")}
+                    className="inline-flex h-8 items-center gap-1 border border-[#e4e4e7] px-2.5 text-[12px] text-[#52525b] hover:border-red-600 hover:text-red-600 dark:border-[#1e293b] dark:text-[#94a3b8]"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" />
+                    Remove
                   </button>
                 </div>
               </div>

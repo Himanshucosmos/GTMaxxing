@@ -16,9 +16,9 @@ const WEEKLY_SLOTS = [
   {
     id: "slot-02",
     number: "SLOT 02",
-    status: "open" as const,
-    sponsorName: "Open Spot",
-    note: "Homepage, tools, curriculum & bi-weekly email",
+    status: "booked" as const,
+    sponsorName: "Ekos Labs",
+    note: "AI-native GTM systems & agentic workflows",
   },
   {
     id: "slot-03",
@@ -51,7 +51,7 @@ const INCLUDED = [
 ];
 
 export default function SponsorsPage() {
-  const [slotId, setSlotId] = useState("slot-02");
+  const [slotId, setSlotId] = useState("slot-03");
   const [company, setCompany] = useState("");
   const [email, setEmail] = useState("");
   const [website, setWebsite] = useState("");
@@ -71,7 +71,7 @@ export default function SponsorsPage() {
     }
   }, []);
 
-  const selectedSlot = WEEKLY_SLOTS.find((s) => s.id === slotId) ?? WEEKLY_SLOTS[1];
+  const selectedSlot = WEEKLY_SLOTS.find((s) => s.id === slotId) ?? WEEKLY_SLOTS[2];
   const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
     `Sponsor GTMaxxing: Weekly Site Sponsor ($20 / week · ${selectedSlot.number})`
   )}&body=${encodeURIComponent(
@@ -210,7 +210,7 @@ export default function SponsorsPage() {
           <div>
             <div className="mb-3 flex items-center justify-between">
               <p className="font-mono text-[11px] uppercase tracking-wider text-[#71717a]">
-                1. Pick an open slot (4 of 5 available this week)
+                1. Pick an open slot (3 of 5 available this week)
               </p>
               <span className="font-mono text-[10px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
                 Rotates every Monday

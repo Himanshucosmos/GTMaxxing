@@ -7,6 +7,11 @@ const TRACKED_DESTINATIONS: Record<string, { label: string; destination: string 
     destination:
       "https://www.zintlr.com/?utm_source=gtmaxxing&utm_medium=weekly_sponsor&utm_campaign=weekly_slot",
   },
+  "ekoslabs": {
+    label: "Ekos Labs (Weekly Sponsor)",
+    destination:
+      "https://www.ekoslabs.com/?utm_source=gtmaxxing&utm_medium=weekly_sponsor&utm_campaign=launch_week",
+  },
   "clay": {
     label: "Clay (Enrichment)",
     destination: "https://www.clay.com/?utm_source=gtmaxxing",

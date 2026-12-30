@@ -91,6 +91,23 @@ export interface LearnerProgress {
   updatedAt: string;
 }
 
+export interface SiteStats {
+  visitors: number;
+  learners: number;
+  toolsRun: number;
+  updatedAt: string;
+}
+
+export interface LearnerNote {
+  id: string;
+  name: string;
+  handle: string;
+  role: string;
+  quote: string;
+  approved: boolean;
+  createdAt: string;
+}
+
 const DEFAULT_CHANGELOG: ChangelogEntry[] = [
   {
     id: "v0-4",
@@ -297,4 +314,17 @@ export async function getVaultSuggestions(): Promise<VaultSuggestion[]> {
 
 export async function getLearnerProgressMap(): Promise<Record<string, LearnerProgress>> {
   return readJson<Record<string, LearnerProgress>>("learner-progress.json", {});
+}
+
+export async function getSiteStats(): Promise<SiteStats> {
+  return readJson<SiteStats>("site-stats.json", {
+    visitors: 0,
+    learners: 0,
+    toolsRun: 0,
+    updatedAt: new Date().toISOString(),
+  });
+}
+
+export async function getLearnerNotes(): Promise<LearnerNote[]> {
+  return readJson<LearnerNote[]>("learner-notes.json", []);
 }

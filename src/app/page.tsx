@@ -5,6 +5,8 @@ import { InteractiveLabTabs } from "@/components/InteractiveLabTabs";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ContinueLearningBanner } from "@/components/ContinueLearningBanner";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { LivePulseStrip } from "@/components/LivePulseStrip";
+import { LearnerNotesSection } from "@/components/LearnerNotesSection";
 import { FAQ_ITEMS } from "@/data/faq";
 
 const PHASES = [
@@ -204,6 +206,8 @@ export default function HomePage() {
           </Link>
         </p>
 
+        <LivePulseStrip />
+
         {/* INTERACTIVE HERO CENTERPIECE (Exact Blue + White Instrument Frame) */}
         <div className="mt-10 text-left">
           <InteractiveLabTabs />
@@ -366,7 +370,7 @@ export default function HomePage() {
             href="/sponsors"
             className="inline-flex items-center gap-1.5 font-mono text-[12px] font-semibold uppercase tracking-wider text-[#0038c8] hover:underline dark:text-[#60a5fa]"
           >
-            $20 / week · 4 of 5 slots open
+            $20 / week · 3 of 5 slots open
             <ArrowUpRight className="h-3.5 w-3.5" />
           </Link>
         </div>
@@ -396,8 +400,31 @@ export default function HomePage() {
             </div>
           </a>
 
-          {/* SLOTS 02 TO 05: OPEN $20/WEEK IMPULSE SLOTS */}
-          {["02", "03", "04", "05"].map((num) => (
+          {/* SLOT 02: ACTIVE WEEKLY SPONSOR */}
+          <a
+            href="/api/go?slug=ekoslabs&placement=home-slot-02"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex flex-col justify-between border-b border-r border-[#e4e4e7] bg-[#eef3ff]/70 p-5 transition-colors duration-75 hover:bg-[#eef3ff] dark:border-[#1e293b] dark:bg-[#0f172a] dark:hover:bg-[#131f3a]"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="bg-[#0038c8] px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-wider text-white dark:bg-[#2563eb]">
+                SLOT 02 · SPONSOR
+              </span>
+              <ArrowUpRight className="h-3.5 w-3.5 text-[#0038c8] dark:text-[#60a5fa]" />
+            </div>
+            <div className="mt-4">
+              <p className="text-[16px] font-semibold tracking-[-0.02em] text-[#09090b] dark:text-white">
+                Ekos Labs
+              </p>
+              <p className="mt-1 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
+                AI-native GTM systems &amp; agentic workflows.
+              </p>
+            </div>
+          </a>
+
+          {/* SLOTS 03 TO 05: OPEN $20/WEEK IMPULSE SLOTS */}
+          {["03", "04", "05"].map((num) => (
             <Link
               key={num}
               href="/sponsors#apply"
@@ -416,13 +443,16 @@ export default function HomePage() {
                   + Your Brand Here
                 </p>
                 <p className="mt-1 text-[12px] leading-[17px] text-[#71717a] dark:text-[#94a3b8]">
-                  7 days across site + newsletter. Open to anyone.
+                  7 days across site + bi-weekly email. Open to anyone.
                 </p>
               </div>
             </Link>
           ))}
         </div>
       </section>
+
+      {/* REAL COMMUNITY LEARNER NOTES WALL (ZERO FAKE REVIEWS) */}
+      <LearnerNotesSection />
 
       {/* SECTION 3.5: FREQUENTLY ASKED QUESTIONS (AEO / SEO SNIPPETS) */}
       <section className="orgo-container pt-28">
