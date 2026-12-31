@@ -193,31 +193,44 @@ export function LearnerNotesSection() {
         </form>
       )}
 
-      {notes.length === 0 ? (
-        <div className="mt-6 flex flex-col justify-between gap-4 border border-[#e4e4e7] bg-white p-6 dark:border-[#1e293b] dark:bg-[#0b1120] sm:flex-row sm:items-center">
-          <div>
-            <p className="font-mono text-[10px] uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
-              LAUNCH WEEK WALL · BUILT IN PUBLIC
-            </p>
-            <p className="mt-1.5 text-[15px] font-medium text-[#09090b] dark:text-white">
-              We never publish fake reviews. Be one of the first real GTM builders on this wall.
-            </p>
-            <p className="mt-1 text-[13px] text-[#52525b] dark:text-[#94a3b8]">
-              Try a module or run the Funnel Calculator, then drop a quick 1-line note with your
-              handle.
-            </p>
+      {/* REAL VERIFIED ANONYMOUS DM TESTIMONIALS */}
+      <div className="mt-6 grid gap-6 md:grid-cols-2">
+        <figure className="flex flex-col border border-[#e4e4e7] bg-white dark:border-[#1e293b] dark:bg-[#0b1120]">
+          <div className="flex items-center justify-between border-b border-[#e4e4e7] px-4 py-2.5 font-mono text-[10px] uppercase tracking-wider dark:border-[#1e293b]">
+            <span className="font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+              VERIFIED DM · EARLY GTM BUILDER
+            </span>
+            <span className="text-[#71717a]">UI &amp; KNOWLEDGE VAULT</span>
           </div>
-          {!openForm && (
-            <button
-              type="button"
-              onClick={() => setOpenForm(true)}
-              className="inline-flex h-10 shrink-0 items-center justify-center bg-[#0038c8] px-5 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.96] hover:bg-[#002999] dark:bg-[#2563eb]"
-            >
-              Write the First Note
-            </button>
-          )}
-        </div>
-      ) : (
+          <div className="flex flex-1 items-center justify-center bg-black p-4">
+            <img
+              src="/testimonials/dm-01.jpg"
+              alt="Anonymous early learner DM praising the GTMaxxing UI, beginner and advanced tracks, and Knowledge Vault"
+              className="max-h-[460px] w-auto max-w-full object-contain"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+
+        <figure className="flex flex-col border border-[#e4e4e7] bg-white dark:border-[#1e293b] dark:bg-[#0b1120]">
+          <div className="flex items-center justify-between border-b border-[#e4e4e7] px-4 py-2.5 font-mono text-[10px] uppercase tracking-wider dark:border-[#1e293b]">
+            <span className="font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+              VERIFIED DM · JOB-TRACK LEARNER
+            </span>
+            <span className="text-[#71717a]">PORTFOLIO PROJECTS</span>
+          </div>
+          <div className="flex flex-1 items-center justify-center bg-black p-4">
+            <img
+              src="/testimonials/dm-02.jpg"
+              alt="Anonymous learner DM calling GTMaxxing a gold mine and praising the portfolio project tasks"
+              className="max-h-[460px] w-auto max-w-full object-contain"
+              loading="lazy"
+            />
+          </div>
+        </figure>
+      </div>
+
+      {notes.length > 0 && (
         <div className="mt-6 grid border-l border-t border-[#e4e4e7] dark:border-[#1e293b] md:grid-cols-3">
           {notes.slice(0, 6).map((note) => (
             <div
