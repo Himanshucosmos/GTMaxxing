@@ -22,14 +22,23 @@ export async function POST(request: Request) {
     const title = String(body?.title ?? "").trim().slice(0, 140);
     const creatorName = String(body?.creatorName ?? "").trim().slice(0, 80);
     const handle = String(body?.handle ?? "").trim().slice(0, 60) || "@community";
-    const sourceUrl = String(body?.sourceUrl ?? "").trim();
+    const rawUrl = String(body?.sourceUrl ?? "").trim().slice(0, 300);
+    let safeUrl = "";
+    try {
+      const parsed = new URL(rawUrl);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        safeUrl = parsed.toString();
+      }
+    } catch {
+      safeUrl = "";
+    }
     const tldr = String(body?.tldr ?? "").trim().slice(0, 260);
     const submittedBy = String(body?.submittedBy ?? "Community Builder").trim().slice(0, 60);
     const category = (body?.category || "Cold Email") as VaultItem["category"];
 
-    if (!title || !creatorName || !sourceUrl.startsWith("http") || !tldr) {
+    if (!title || !creatorName || !safeUrl || !tldr) {
       return NextResponse.json(
-        { error: "Title, creator name, valid https URL, and short takeaway are required." },
+        { error: "Title, creator name, valid http/https URL, and short takeaway are required." },
         { status: 400 }
       );
     }
@@ -40,7 +49,7 @@ export async function POST(request: Request) {
       title,
       creatorName,
       handle,
-      sourceUrl,
+      sourceUrl: safeUrl,
       category,
       tldr,
       submittedBy,

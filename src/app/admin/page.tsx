@@ -101,7 +101,7 @@ export default function AdminDispatchPage() {
         body: JSON.stringify({ pin: candidate }),
       });
       if (!res.ok) {
-        setAuthError("Invalid Founder PIN. Check ADMIN_SECRET / VAULT_PIN (default: 1984).");
+        setAuthError("Invalid Founder PIN. Verify your ADMIN_SECRET or VAULT_PIN.");
         setAuthed(false);
         return;
       }
@@ -198,9 +198,16 @@ export default function AdminDispatchPage() {
   };
 
   const exportCsv = () => {
+    const safeCsvCell = (raw: string) => {
+      const str = String(raw ?? "").replace(/\r?\n/g, " ");
+      const neutralized = /^[=+\-@\t]/.test(str) ? `'${str}` : str;
+      return `"${neutralized.replace(/"/g, '""')}"`;
+    };
     const csv = [
       "email,subscribedAt,source",
-      ...subscribers.map((s) => `${s.email},${s.subscribedAt},${s.source}`),
+      ...subscribers.map((s) =>
+        [safeCsvCell(s.email), safeCsvCell(s.subscribedAt), safeCsvCell(s.source)].join(",")
+      ),
     ].join("\n");
     const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
@@ -312,7 +319,7 @@ export default function AdminDispatchPage() {
               autoFocus
               value={pinInput}
               onChange={(e) => setPinInput(e.target.value)}
-              placeholder="Enter PIN (local default: 1984)"
+              placeholder="Enter Founder PIN"
               className="mt-1.5 w-full border border-[#e4e4e7] bg-white px-3 py-2.5 font-mono text-[14px] text-[#09090b] outline-none focus:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
           </label>

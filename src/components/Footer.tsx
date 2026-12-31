@@ -3,7 +3,7 @@ import { SupportCoffeeButton } from "@/components/SupportCoffeeButton";
 
 export function Footer() {
   return (
-    <footer className="mt-24 w-full bg-white pb-20 dark:bg-black md:pb-0">
+    <footer className="mt-24 w-full bg-white pb-24 dark:bg-black md:pb-0">
       <div className="orgo-container border-t border-[#d9d9d9] pb-10 pt-12 dark:border-[#2e2e2e]">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">

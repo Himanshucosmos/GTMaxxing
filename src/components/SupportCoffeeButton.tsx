@@ -91,7 +91,7 @@ export function SupportCoffeeButton({ variant = "lesson-bar" }: SupportCoffeeBut
           aria-label="Buy Himanshu a Coffee"
         >
           <div
-            className="w-full max-w-md border border-[#0038c8] bg-white p-6 text-left shadow-2xl dark:border-[#3b82f6] dark:bg-[#0b1120]"
+            className="max-h-[90dvh] w-full max-w-md overflow-y-auto border border-[#0038c8] bg-white p-5 text-left shadow-2xl dark:border-[#3b82f6] dark:bg-[#0b1120] sm:p-6"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">

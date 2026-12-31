@@ -88,8 +88,8 @@ export function InfraCalculator() {
         </button>
       </div>
 
-      <div className="grid gap-6 p-5 lg:grid-cols-12">
-        <div className="space-y-4 lg:col-span-5">
+      <div className="grid gap-6 p-4 sm:p-5 lg:grid-cols-12">
+        <div className="min-w-0 space-y-4 lg:col-span-5">
           <div>
             <div className="flex items-center justify-between text-xs font-medium text-zinc-700">
               <label htmlFor="monthly">Monthly Email Target</label>
@@ -193,7 +193,7 @@ export function InfraCalculator() {
           </div>
         </div>
 
-        <div className="space-y-4 lg:col-span-7">
+        <div className="min-w-0 space-y-4 lg:col-span-7">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-lg border border-zinc-200 bg-zinc-50/70 p-3">
               <p className="font-mono text-[10px] uppercase text-zinc-500">Domains</p>
@@ -222,7 +222,7 @@ export function InfraCalculator() {
           </div>
 
           <div className="rounded-lg border border-zinc-200 overflow-hidden">
-            <div className="flex items-center justify-between bg-zinc-50 px-3.5 py-2 border-b border-zinc-200">
+            <div className="flex flex-wrap items-center justify-between gap-2 bg-zinc-50 px-3.5 py-2 border-b border-zinc-200">
               <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-600">
                 15-Day Warmup & Ramp Schedule
               </span>

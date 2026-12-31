@@ -1,5 +1,6 @@
 // Custom Cloudflare Worker entrypoint wrapping OpenNext's generated fetch handler
-// with a native Cloudflare Cron Trigger (scheduled) for weekly Knowledge Vault refreshes.
+// with strict HTTP security headers (CSP, HSTS, X-Frame-Options, etc.) and a native
+// Cloudflare Cron Trigger (scheduled) for weekly Knowledge Vault refreshes.
 // @ts-expect-error Generated at build time by @opennextjs/cloudflare
 import openNextHandler from "./.open-next/worker.js";
 
@@ -20,9 +21,60 @@ interface CfScheduledController {
   noRetry(): void;
 }
 
+const CONTENT_SECURITY_POLICY = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data:",
+  "connect-src 'self'",
+  "frame-ancestors 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+  "upgrade-insecure-requests",
+].join("; ");
+
+const PRIVATE_API_PREFIXES = [
+  "/api/admin",
+  "/api/subscribe",
+  "/api/sponsors",
+  "/api/newsletter",
+  "/api/clicks",
+  "/api/progress",
+];
+
+function applySecurityHeaders(request: Request, response: Response): Response {
+  const headers = new Headers(response.headers);
+  headers.set("Content-Security-Policy", CONTENT_SECURITY_POLICY);
+  headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  headers.set("X-Frame-Options", "DENY");
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=(), usb=()");
+  headers.set("Cross-Origin-Opener-Policy", "same-origin");
+  headers.delete("x-powered-by");
+
+  try {
+    const { pathname } = new URL(request.url);
+    if (PRIVATE_API_PREFIXES.some((prefix) => pathname.startsWith(prefix))) {
+      headers.set("Cache-Control", "no-store, private");
+    }
+  } catch {
+    // ignore malformed URL
+  }
+
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 const worker = {
   async fetch(request: Request, env: WorkerEnv, ctx: CfExecutionContext): Promise<Response> {
-    return openNextHandler.fetch(request, env, ctx);
+    const response = await openNextHandler.fetch(request, env, ctx);
+    return applySecurityHeaders(request, response);
   },
 
   async scheduled(
