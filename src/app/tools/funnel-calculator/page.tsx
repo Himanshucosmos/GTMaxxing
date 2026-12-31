@@ -3,16 +3,47 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { FunnelCalculator } from "@/components/tools/FunnelCalculator";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
+
 export const metadata: Metadata = {
-  title: "Free Outbound Funnel & Contact-to-Lead (CTL) Calculator (2026)",
+  title: "Free Outbound Funnel & Contact-to-Lead (CTL) Calculator (2027)",
   description:
     "Forecast B2B cold email volume, positive replies, booked meetings, CAC, and ROI before buying domains or scaling outbound.",
   alternates: { canonical: "/tools/funnel-calculator" },
 };
 
+const TOOL_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "GTMaxxing Outbound Funnel & CTL Calculator",
+      url: `${SITE_URL}/tools/funnel-calculator`,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description:
+        "Forecast outbound email send volume, Contact-to-Lead ratio, booked meetings, CAC, and monthly revenue.",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "GTMaxxing", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools` },
+        { "@type": "ListItem", position: 3, name: "Outbound Funnel Calculator", item: `${SITE_URL}/tools/funnel-calculator` },
+      ],
+    },
+  ],
+};
+
 export default function FunnelCalculatorPage() {
   return (
     <div className="orgo-container py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA) }}
+      />
       <Link
         href="/tools"
         className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#71717a] hover:text-[#0038c8] dark:hover:text-[#60a5fa]"

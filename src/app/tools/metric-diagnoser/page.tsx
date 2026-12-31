@@ -3,16 +3,47 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { MetricDiagnoser } from "@/components/tools/MetricDiagnoser";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
+
 export const metadata: Metadata = {
-  title: "Free Cold Email Campaign Diagnoser & Outbound Triage Tool (2026)",
+  title: "Free Cold Email Campaign Diagnoser & Outbound Triage Tool (2027)",
   description:
     "Diagnose broken B2B outbound campaigns instantly. Enter bounce rate, reply rate, and Contact-to-Lead ratio to isolate deliverability, list, or offer issues.",
   alternates: { canonical: "/tools/metric-diagnoser" },
 };
 
+const TOOL_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "GTMaxxing Cold Email Campaign Diagnoser",
+      url: `${SITE_URL}/tools/metric-diagnoser`,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description:
+        "Pinpoint whether deliverability, targeting, offer, or copy is holding back your B2B outbound campaign.",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "GTMaxxing", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools` },
+        { "@type": "ListItem", position: 3, name: "Campaign Metric Diagnoser", item: `${SITE_URL}/tools/metric-diagnoser` },
+      ],
+    },
+  ],
+};
+
 export default function MetricDiagnoserPage() {
   return (
     <div className="orgo-container py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA) }}
+      />
       <Link
         href="/tools"
         className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#71717a] hover:text-[#0038c8] dark:hover:text-[#60a5fa]"

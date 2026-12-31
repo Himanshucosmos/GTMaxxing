@@ -3,16 +3,47 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { InfraCalculator } from "@/components/tools/InfraCalculator";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
+
 export const metadata: Metadata = {
-  title: "Free Cold Email Infrastructure, Domain & Warmup Calculator (2026)",
+  title: "Free Cold Email Infrastructure, Domain & Warmup Calculator (2027)",
   description:
     "Calculate how many secondary domains, Google Workspace or Microsoft 365 inboxes, and reserve mailboxes you need for safe daily cold email volume.",
   alternates: { canonical: "/tools/infra-calculator" },
 };
 
+const TOOL_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "GTMaxxing Sending Infrastructure & Warmup Calculator",
+      url: `${SITE_URL}/tools/infra-calculator`,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description:
+        "Size secondary domains, Google and Microsoft mailboxes, reserve pools, and a 15-day cold email warmup schedule.",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "GTMaxxing", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools` },
+        { "@type": "ListItem", position: 3, name: "Sending Infrastructure Calculator", item: `${SITE_URL}/tools/infra-calculator` },
+      ],
+    },
+  ],
+};
+
 export default function InfraCalculatorPage() {
   return (
     <div className="orgo-container py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA) }}
+      />
       <Link
         href="/tools"
         className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#71717a] hover:text-[#0038c8] dark:hover:text-[#60a5fa]"

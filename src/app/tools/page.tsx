@@ -1,6 +1,20 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Activity, ArrowRight, Calculator, Layers, Server, Sparkles } from "lucide-react";
 import { ZintlrSpotlight } from "@/components/ZintlrSpotlight";
+
+export const metadata: Metadata = {
+  title: "5 Free GTM Engineering & Cold Email Calculators (2027)",
+  description:
+    "Run free browser calculators for outbound funnel math, cold email spam and spintax linting, sending domain warmup capacity, campaign triage, and GTM tech stack budgeting.",
+  alternates: { canonical: "/tools" },
+  openGraph: {
+    title: "5 Free GTM Engineering & Cold Email Calculators (2027) | GTMaxxing",
+    description:
+      "Free interactive GTM engineering tools: outbound funnel calculator, cold email linter, warmup planner, metric diagnoser, and stack picker.",
+    url: "https://gtmaxxing.org/tools",
+  },
+};
 
 const TOOLS = [
   {

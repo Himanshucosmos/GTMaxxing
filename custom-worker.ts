@@ -73,6 +73,24 @@ function applySecurityHeaders(request: Request, response: Response): Response {
 
 const worker = {
   async fetch(request: Request, env: WorkerEnv, ctx: CfExecutionContext): Promise<Response> {
+    try {
+      const url = new URL(request.url);
+      if (url.hostname === "www.gtmaxxing.org") {
+        url.hostname = "gtmaxxing.org";
+        url.protocol = "https:";
+        return new Response(null, {
+          status: 301,
+          headers: {
+            Location: url.toString(),
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+            "Cache-Control": "public, max-age=86400",
+          },
+        });
+      }
+    } catch {
+      // ignore malformed URL
+    }
+
     const response = await openNextHandler.fetch(request, env, ctx);
     return applySecurityHeaders(request, response);
   },

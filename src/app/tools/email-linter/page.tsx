@@ -3,16 +3,47 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { ColdEmailLinter } from "@/components/tools/ColdEmailLinter";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
+
 export const metadata: Metadata = {
-  title: "Free Cold Email Linter, Spam Checker & Spintax Tester (2026)",
+  title: "Free Cold Email Linter, Spam Checker & Spintax Tester (2027)",
   description:
     "Audit B2B cold emails for word count, spam triggers, AI tells, CTA friction, and spintax uniqueness before launching your sequence.",
   alternates: { canonical: "/tools/email-linter" },
 };
 
+const TOOL_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "GTMaxxing Cold Email Linter & Spintax Tester",
+      url: `${SITE_URL}/tools/email-linter`,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description:
+        "Audit cold emails for length, spam words, AI writing tells, soft CTAs, and live Spintax permutations.",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "GTMaxxing", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Tools", item: `${SITE_URL}/tools` },
+        { "@type": "ListItem", position: 3, name: "Cold Email Linter", item: `${SITE_URL}/tools/email-linter` },
+      ],
+    },
+  ],
+};
+
 export default function EmailLinterPage() {
   return (
     <div className="orgo-container py-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(TOOL_SCHEMA) }}
+      />
       <Link
         href="/tools"
         className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#71717a] hover:text-[#0038c8] dark:hover:text-[#60a5fa]"

@@ -3,7 +3,7 @@ import { CURRICULUM } from "@/data/curriculum";
 import { GLOSSARY } from "@/data/glossary";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://gtmaxxing.org";
-const LAST_MOD = new Date("2026-12-28T00:00:00.000Z");
+const LAST_MOD = new Date("2027-01-01T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [

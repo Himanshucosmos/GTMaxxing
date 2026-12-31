@@ -38,9 +38,6 @@ export const metadata: Metadata = {
     statusBarStyle: "default",
     title: "GTMaxxing",
   },
-  alternates: {
-    canonical: "/",
-  },
   title: {
     default: "GTMaxxing | Free Go-To-Market (GTM) Engineering Curriculum & Tools",
     template: "%s | GTMaxxing",

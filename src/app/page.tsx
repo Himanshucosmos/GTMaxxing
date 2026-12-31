@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 import { CURRICULUM } from "@/data/curriculum";
 import { InteractiveLabTabs } from "@/components/InteractiveLabTabs";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
