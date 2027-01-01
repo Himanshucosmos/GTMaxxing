@@ -33,18 +33,30 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "48x48", type: "image/x-icon" },
+    ],
+    shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
     title: "GTMaxxing",
   },
   title: {
-    default: "GTMaxxing | Free Go-To-Market (GTM) Engineering Curriculum & Tools",
+    default: "GTMaxxing: Free GTM Engineering Curriculum & Tools",
     template: "%s | GTMaxxing",
   },
   description:
-    "Learn Go-To-Market (GTM) engineering from Zero to Pro free on gtmaxxing.org: 20 modules, 5 live calculators, 19 tool setups, open-source GitHub repos, 49 creator playbooks, and weekly junior projects.",
+    "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 49 creator playbooks, and 44 glossary guides. No login wall.",
   keywords: [
+    "GTMaxxing",
     "GTM engineering",
     "Go-To-Market engineering",
     "learn GTM engineering free",
@@ -53,22 +65,21 @@ export const metadata: Metadata = {
     "email deliverability warmup planner",
     "Clay enrichment tutorials",
     "B2B outbound curriculum",
-    "GTMaxxing",
     "gtmaxxing.org",
   ],
   openGraph: {
     type: "website",
     url: SITE_URL,
     siteName: "GTMaxxing",
-    title: "GTMaxxing | Free Go-To-Market (GTM) Engineering Curriculum & Tools",
+    title: "GTMaxxing: Free GTM Engineering Curriculum & Tools",
     description:
-      "Free, zero-jargon Go-To-Market (GTM) engineering curriculum with 20 Zero-to-Pro modules, 5 interactive calculators, open-source GitHub repos, and 49 credited creator playbooks.",
+      "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 49 creator playbooks, and 44 glossary guides.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "GTMaxxing | Free Go-To-Market (GTM) Engineering Curriculum & Tools",
+    title: "GTMaxxing: Free GTM Engineering Curriculum & Tools",
     description:
-      "Free Go-To-Market (GTM) engineering curriculum, live calculators, Knowledge Vault, and weekly junior projects on gtmaxxing.org.",
+      "Free Go-To-Market (GTM) engineering curriculum, 5 live calculators, Knowledge Vault, and weekly portfolio projects on gtmaxxing.org.",
   },
   robots: {
     index: true,
@@ -90,16 +101,30 @@ const JSON_LD = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: "GTMaxxing",
+      alternateName: "GTMaxxing.org",
       url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${SITE_URL}/#logo`,
+        url: `${SITE_URL}/icon-512.png`,
+        contentUrl: `${SITE_URL}/icon-512.png`,
+        width: 512,
+        height: 512,
+        caption: "GTMaxxing Logo",
+      },
+      image: { "@id": `${SITE_URL}/#logo` },
+      sameAs: ["https://github.com/Himanshucosmos/GTMaxxing"],
       description:
-        "Free-forever, beginner-first Go-To-Market (GTM) engineering curriculum, interactive calculators, and open Knowledge Vault.",
+        "Free-forever, beginner-first Go-To-Market (GTM) engineering curriculum, 5 browser calculators, and open Knowledge Vault.",
     },
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       name: "GTMaxxing",
+      alternateName: ["gtmaxxing.org", "GTMaxxing.org", "GTMaxxing Curriculum"],
       url: SITE_URL,
       publisher: { "@id": `${SITE_URL}/#organization` },
+      inLanguage: "en",
       potentialAction: {
         "@type": "SearchAction",
         target: `${SITE_URL}/faq?q={search_term_string}`,
@@ -111,11 +136,33 @@ const JSON_LD = {
       name: "GTMaxxing: Go-To-Market (GTM) Engineering Curriculum",
       url: `${SITE_URL}/curriculum`,
       description:
-        "A free, Zero-to-Pro 20-module curriculum teaching outbound funnel math, custom Google Maps & Ads Library scraping, Pain-Qualified Segments (PQS), Clay waterfalls, Reverse ETL, 100-account ABM + WhatsApp, self-cleaning CRMs, and Cloudflare GTM command center apps.",
+        "Free 20-module curriculum teaching outbound funnel math, custom scraping, Pain-Qualified Segments (PQS), Clay waterfalls, Reverse ETL, cold email deliverability, and AI/MCP workflows.",
       provider: { "@id": `${SITE_URL}/#organization` },
       isAccessibleForFree: true,
       educationalLevel: "Beginner to Advanced",
       numberOfLessons: 20,
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+        category: "Free",
+      },
+      hasCourseInstance: {
+        "@type": "CourseInstance",
+        courseMode: "online",
+        courseWorkload: "PT20H",
+      },
+    },
+    {
+      "@type": "ItemList",
+      name: "GTMaxxing Core Sections",
+      itemListElement: [
+        { "@type": "SiteNavigationElement", position: 1, name: "20-Module Curriculum", url: `${SITE_URL}/curriculum` },
+        { "@type": "SiteNavigationElement", position: 2, name: "5 Free GTM Calculators", url: `${SITE_URL}/tools` },
+        { "@type": "SiteNavigationElement", position: 3, name: "Knowledge Vault (49 Playbooks)", url: `${SITE_URL}/vault` },
+        { "@type": "SiteNavigationElement", position: 4, name: "GTM Glossary (44 Terms)", url: `${SITE_URL}/glossary` },
+        { "@type": "SiteNavigationElement", position: 5, name: "Weekly Portfolio Projects", url: `${SITE_URL}/projects` },
+      ],
     },
     {
       "@type": "WebApplication",
@@ -123,6 +170,7 @@ const JSON_LD = {
       url: `${SITE_URL}/tools`,
       applicationCategory: "BusinessApplication",
       operatingSystem: "Any",
+      isAccessibleForFree: true,
       offers: {
         "@type": "Offer",
         price: "0",
