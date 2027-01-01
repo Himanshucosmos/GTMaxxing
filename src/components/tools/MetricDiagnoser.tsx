@@ -79,27 +79,37 @@ export function MetricDiagnoser() {
             </p>
           </div>
         </div>
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-2">
           {[
             { label: "High Bounce", r: 0.9, b: 4.5, p: 15, c: 800 },
             { label: "Spam Folder", r: 0.3, b: 1.2, p: 20, c: 1400 },
             { label: "Weak Offer", r: 2.1, b: 1.1, p: 6, c: 950 },
             { label: "Healthy", r: 2.8, b: 1.4, p: 28, c: 240 },
-          ].map((preset) => (
-            <button
-              key={preset.label}
-              type="button"
-              onClick={() => {
-                setReplyRate(preset.r);
-                setBounceRate(preset.b);
-                setPositiveRate(preset.p);
-                setCtl(preset.c);
-              }}
-              className="rounded-md border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] font-medium text-zinc-700 hover:border-[#0038c8]/50 hover:text-[#0038c8]"
-            >
-              {preset.label}
-            </button>
-          ))}
+          ].map((preset) => {
+            const isActive =
+              replyRate === preset.r &&
+              bounceRate === preset.b &&
+              positiveRate === preset.p &&
+              ctl === preset.c;
+            return (
+              <button
+                key={preset.label}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => {
+                  setReplyRate(preset.r);
+                  setBounceRate(preset.b);
+                  setPositiveRate(preset.p);
+                  setCtl(preset.c);
+                }}
+                className={`px-3 py-1.5 font-mono text-[11px] font-medium ${
+                  isActive ? "gtm-btn-tool-active" : "gtm-btn-tool"
+                }`}
+              >
+                {preset.label}
+              </button>
+            );
+          })}
         </div>
       </div>
 

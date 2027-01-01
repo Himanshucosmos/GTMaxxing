@@ -81,10 +81,12 @@ export function InfraCalculator() {
         <button
           type="button"
           onClick={copyPlan}
-          className="inline-flex items-center gap-1.5 rounded-md border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-xs font-medium text-zinc-700 hover:border-[#0038c8]/40 hover:text-[#0038c8]"
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 font-mono text-xs font-medium ${
+            copied ? "gtm-btn-tool-active" : "gtm-btn-tool"
+          }`}
         >
-          {copied ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
-          {copied ? "Copied Spec" : "Copy Spec"}
+          {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+          {copied ? "Copied Spec!" : "Copy Spec"}
         </button>
       </div>
 

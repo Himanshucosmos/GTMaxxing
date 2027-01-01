@@ -32,18 +32,19 @@ export function InteractiveLabTabs() {
           </span>
         </div>
 
-        <div className="grid w-full grid-cols-2 border border-[#c7d8ff] dark:border-[#1e293b] sm:flex sm:w-auto">
+        <div className="grid w-full grid-cols-2 border border-[#0038c8]/30 dark:border-[#334155] sm:flex sm:w-auto">
           {TABS.map((tab) => {
             const isActive = tab.id === active;
             return (
               <button
                 key={tab.id}
                 type="button"
+                aria-pressed={isActive}
                 onClick={() => setActive(tab.id)}
-                className={`min-h-[40px] border-b border-r border-[#c7d8ff] px-3 py-2 font-mono text-[11px] font-medium transition-colors duration-75 active:scale-[0.97] dark:border-[#1e293b] sm:min-h-0 sm:border-b-0 sm:px-3.5 sm:py-1.5 sm:text-[12px] sm:last:border-r-0 ${
+                className={`min-h-[40px] cursor-pointer border-b border-r border-[#0038c8]/25 px-3 py-2 font-mono text-[11px] font-medium transition-colors duration-75 active:scale-[0.97] dark:border-[#334155] sm:min-h-0 sm:border-b-0 sm:px-3.5 sm:py-1.5 sm:text-[12px] sm:last:border-r-0 ${
                   isActive
-                    ? "bg-[#0038c8] text-white dark:bg-[#2563eb] dark:text-white"
-                    : "bg-white text-[#52525b] hover:bg-[#fafafa] hover:text-[#0038c8] dark:bg-[#0b1120] dark:text-[#94a3b8] dark:hover:text-white"
+                    ? "bg-[#0038c8] font-semibold text-white dark:bg-[#2563eb] dark:text-white"
+                    : "bg-white text-[#18181b] hover:bg-[#dbe6ff] hover:text-[#0038c8] dark:bg-[#0b1120] dark:text-[#cbd5e1] dark:hover:bg-[#172554] dark:hover:text-white"
                 }`}
               >
                 {tab.label}
