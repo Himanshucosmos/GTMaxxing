@@ -87,6 +87,17 @@ const worker = {
           },
         });
       }
+      if (url.pathname === "/learn/clay-waterfalls-and-ai-enrichment") {
+        url.pathname = "/learn/data-engineering-enrichment";
+        return new Response(null, {
+          status: 301,
+          headers: {
+            Location: url.toString(),
+            "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+            "Cache-Control": "public, max-age=86400",
+          },
+        });
+      }
     } catch {
       // ignore malformed URL
     }

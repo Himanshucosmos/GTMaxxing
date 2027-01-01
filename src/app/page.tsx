@@ -198,7 +198,7 @@ export default function HomePage() {
             <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
-            href="/learn/clay-waterfalls-and-ai-enrichment"
+            href="/learn/data-engineering-enrichment"
             className="inline-flex h-12 items-center gap-2 border border-[#0038c8] bg-white px-6 text-[15px] font-medium text-[#0038c8] transition-transform duration-75 active:scale-[0.96] hover:bg-[#eef3ff] dark:border-[#334155] dark:bg-[#0b1120] dark:text-[#f8fafc] dark:hover:bg-[#0f172a]"
           >
             Already in GTM: Clay, AI &amp; MCP
