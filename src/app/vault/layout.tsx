@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "GTM Engineering Knowledge Vault (49 Curated Playbooks)",
+  title: "GTM Engineering Knowledge Vault (64 Curated Playbooks)",
   description:
-    "Browse 49 credited GTM engineering playbooks, Clay tutorials, cold email teardowns, AI workflows, and open GitHub resources from top operators.",
+    "Browse 64 credited GTM engineering playbooks covering Sales & Offers fundamentals, SEO & AEO, Clay tutorials, cold email teardowns, AI workflows, and open GitHub resources.",
   alternates: { canonical: "/vault" },
   openGraph: {
     title: "GTM Engineering Knowledge Vault | GTMaxxing",
     description:
-      "49 curated GTM engineering playbooks across Clay, cold email deliverability, AI agents, MCP servers, and RevOps.",
+      "64 curated playbooks across Sales & Offers, SEO & AEO, Clay, cold email deliverability, AI agents, MCP servers, and RevOps.",
     url: "https://gtmaxxing.org/vault",
   },
 };

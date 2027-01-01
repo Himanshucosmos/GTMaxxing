@@ -1,5 +1,348 @@
 [
   {
+    "id": "sales-founder-notes-offer-first",
+    "creatorName": "Himanshu (GTMaxxing Founder)",
+    "platform": "Founder Dump",
+    "handle": "@himanshucosmos",
+    "sourceUrl": "https://gtmaxxing.org/learn/offer-engineering",
+    "specialty": "Founder Sales Field Note",
+    "title": "Why Your Offer Kills Your Outbound Long Before Your Clay Table Does",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "Coming from real sales before GTM engineering, here is the blunt truth: no enrichment waterfall can rescue a vague pitch. Fix the offer mechanics first, then automate distribution.",
+    "keyPlaybook": [
+      "Before buying domains, write your offer in one plain sentence: who gets what measurable outcome, in how many days, with what safety net.",
+      "Never ask cold prospects for 15 minutes to explore synergies. Give them a 60-second working proof asset they can judge without getting on a call.",
+      "Sit on 5 real sales calls (or listen to recordings) and copy the exact frustrated phrases buyers use. Those words belong in Email 1."
+    ],
+    "toolsMentioned": [
+      "Gong",
+      "Google Docs",
+      "GTMaxxing Email Linter"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-founder-notes-first-clients",
+    "creatorName": "Himanshu (GTMaxxing Founder)",
+    "platform": "Founder Dump",
+    "handle": "@himanshucosmos",
+    "sourceUrl": "https://gtmaxxing.org/learn/portfolio-career-roadmap",
+    "specialty": "Founder Sales Field Note",
+    "title": "How Ex-Salespeople Close Their First 3 GTM Clients Without Case Studies",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "When you have zero logos, stop pitching $3,000 monthly retainers cold. Sell proof first: send a finished 20-account sample, run a tight 15-minute scoping call, and close a fixed 30-day pilot.",
+    "keyPlaybook": [
+      "Pick one vertical you understand (B2B SaaS, recruiting, dev agencies, or logistics) so your sample list immediately shows domain fluency.",
+      "Lead with a finished 20-row verified list + 90-second Loom showing exact gaps in their current outbound or CRM workflow.",
+      "Price the first build as a low-friction 30-day pilot ($750 to $1,500) tied to a clear deliverable, then convert to a monthly retainer once replies hit."
+    ],
+    "toolsMentioned": [
+      "Loom",
+      "Zintlr",
+      "Clay",
+      "Google Sheets"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-hormozi-value-equation",
+    "creatorName": "Alex Hormozi",
+    "platform": "Article",
+    "handle": "@AlexHormozi",
+    "sourceUrl": "https://www.acquisition.com/books",
+    "specialty": "Offer Architecture",
+    "title": "The Value Equation: How to Engineer a B2B Offer Buyers Feel Silly Ignoring",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "Perceived Value = (Dream Outcome x Likelihood of Achievement) divided by (Time Delay x Effort & Sacrifice). Good GTM engineers shrink time delay and buyer effort to near zero.",
+    "keyPlaybook": [
+      "Audit your current pitch against the 4 levers: can you cut buyer setup time from 6 weeks to 7 days?",
+      "Replace vague retainers with a concrete done-for-you deliverable so the buyer does not have to manage another contractor.",
+      "Add clear risk reversal (conditional performance guarantee or paid pilot) to raise perceived likelihood of achievement."
+    ],
+    "toolsMentioned": [
+      "Notion",
+      "Google Docs"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-april-dunford-positioning",
+    "creatorName": "April Dunford",
+    "platform": "Article",
+    "handle": "@aprildunford",
+    "sourceUrl": "https://www.aprildunford.com/books",
+    "specialty": "B2B Positioning",
+    "title": "Obviously Awesome: Positioning Your Product Against the Status Quo",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "In B2B sales, your #1 competitor is rarely another startup. Roughly 40% to 60% of deals die to No Decision (spreadsheets, interns, or doing nothing).",
+    "keyPlaybook": [
+      "List what your buyer would actually do if your product vanished tomorrow (usually spreadsheets, manual VA work, or ignoring the problem).",
+      "Isolate 2 unique capabilities you have that the status quo cannot match, then translate each capability into a hard dollar or hour value.",
+      "Name the exact buyer segment that cares most about that value today. That becomes your real ICP."
+    ],
+    "toolsMentioned": [
+      "Notion",
+      "HubSpot"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-chris-orlob-discovery-gap",
+    "creatorName": "Chris Orlob (pclub.io)",
+    "platform": "YouTube",
+    "handle": "@chrisorlob",
+    "sourceUrl": "https://www.pclub.io/blog",
+    "specialty": "B2B Sales Discovery",
+    "title": "Gap Selling & Discovery Calls: How to Diagnose Revenue Pain Before Pitching",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "Buyers do not buy features; they buy the gap between where they are stuck today and where they need to be next quarter. Great discovery quantifies that gap in dollars.",
+    "keyPlaybook": [
+      "Open discovery by mapping their current workflow step by step until they admit where leads leak or reps waste hours.",
+      "Quantify the cost of inaction: multiply wasted rep hours or missed meetings by their average deal size.",
+      "Hold your demo or proposal until the buyer confirms the problem is urgent enough to fix this month."
+    ],
+    "toolsMentioned": [
+      "Gong",
+      "Fathom",
+      "HubSpot"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-josh-braun-zone-of-resistance",
+    "creatorName": "Josh Braun",
+    "platform": "Article",
+    "handle": "@joshbraun",
+    "sourceUrl": "https://joshbraun.com/blog/",
+    "specialty": "Buyer Psychology",
+    "title": "Detaching From the Outcome: Lowering the Buyer Zone of Resistance",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "The second a prospect smells commission breath or a scripted pitch, their defensive shield slams shut. Neutral, curious questions lower resistance immediately.",
+    "keyPlaybook": [
+      "Drop hype adjectives (best-in-class, revolutionary, guaranteed 10x) from every email and call opener.",
+      "Use permission-based openers on cold calls: give prospects an easy out so they lower their guard.",
+      "Frame cold emails around illuminating a hidden cost in their current approach rather than bragging about your tool."
+    ],
+    "toolsMentioned": [
+      "Zintlr",
+      "Smartlead"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-sandler-pain-funnel",
+    "creatorName": "Sandler Training",
+    "platform": "Article",
+    "handle": "@SandlerTraining",
+    "sourceUrl": "https://www.sandler.com/blog/",
+    "specialty": "Sales Fundamentals",
+    "title": "The Pain Funnel: Moving Prospects From Surface Complaints to Urgent Budgets",
+    "category": "Sales & Offers",
+    "difficulty": "Beginner",
+    "tldr": "A polite complaint (outbound is slow) never gets budget approved. Walk prospects down 4 levels: surface issue -> specific example -> business impact -> personal urgency.",
+    "keyPlaybook": [
+      "When a buyer mentions a symptom, ask: Can you give me a specific example from last week?",
+      "Follow with: What have you already tried to fix that, and why did it fall short?",
+      "Close the diagnostic loop with: What happens to your Q2 target if this stays broken for another 90 days?"
+    ],
+    "toolsMentioned": [
+      "CRM",
+      "Notion"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-buying-committee-meddpicc",
+    "creatorName": "MEDDPICC Framework",
+    "platform": "Article",
+    "handle": "@meddicc",
+    "sourceUrl": "https://meddicc.com/what-is-meddpicc",
+    "specialty": "B2B Deal Qualification",
+    "title": "Mapping the B2B Buying Committee: Champion vs. Economic Buyer",
+    "category": "Sales & Offers",
+    "difficulty": "Intermediate",
+    "tldr": "A GTM manager can love your system and still lose the deal if the CFO or VP Sales never saw the ROI math. Always map both the Champion and the Economic Buyer.",
+    "keyPlaybook": [
+      "Identify your Champion (feels the daily pain and sells internally when you are not in the room).",
+      "Equip your Champion with a 1-page ROI math sheet built for the Economic Buyer (person who actually signs the invoice).",
+      "Verify the decision timeline and legal/security steps early so deals do not stall at the end of the quarter."
+    ],
+    "toolsMentioned": [
+      "HubSpot",
+      "Salesforce",
+      "GTMaxxing Funnel Calculator"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "sales-rob-snyder-case-study-offers",
+    "creatorName": "Rob Snyder (PMF Camp)",
+    "platform": "Article",
+    "handle": "@robsnyder",
+    "sourceUrl": "https://www.reframeb2b.com/",
+    "specialty": "Demand & Offers",
+    "title": "Demand-First Offers: Sell What Buyers Are Already Trying to Pull Off the Shelf",
+    "category": "Sales & Offers",
+    "difficulty": "Intermediate",
+    "tldr": "Good offers attach to an active project already on the buyer calendar instead of trying to educate them into caring about a brand-new category.",
+    "keyPlaybook": [
+      "Talk to 10 target buyers and ask what revenue project is already funded on their roadmap this quarter.",
+      "Frame your GTM service or product as the fastest, lowest-risk way to finish that exact project.",
+      "Build 1-page case studies around the buyer before-state and after-state rather than listing your internal tech stack."
+    ],
+    "toolsMentioned": [
+      "Google Docs",
+      "LinkedIn"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "aeo-llms-txt-ai-search-playbook",
+    "creatorName": "Jeremy Howard (llmstxt.org)",
+    "platform": "Article",
+    "handle": "@jeremyphoward",
+    "sourceUrl": "https://llmstxt.org/",
+    "specialty": "Answer Engine Optimization (AEO)",
+    "title": "The /llms.txt Standard: Making Your B2B Site Machine-Readable for AI Search",
+    "category": "SEO & AEO",
+    "difficulty": "Beginner",
+    "tldr": "ChatGPT Search, Perplexity, Claude, and Google AI Overviews parse clean Markdown summaries faster than bloated JS marketing pages. Shipping /llms.txt gives AI engines exact citations.",
+    "keyPlaybook": [
+      "Publish a clean /llms.txt index at your root domain summarizing your core product, pricing, tools, and canonical URLs.",
+      "Add /llms-full.txt with concise factual Q&A pairs so AI retrieval systems pull accurate numbers without hallucinating.",
+      "Verify robots.txt allows OAI-SearchBot, PerplexityBot, and Googlebot (watch out for CDN managed bot blockers overriding your allow rules)."
+    ],
+    "toolsMentioned": [
+      "Cloudflare",
+      "Next.js",
+      "llms.txt"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "aeo-google-structured-data-schema",
+    "creatorName": "Google Search Central",
+    "platform": "Article",
+    "handle": "@googlesearchc",
+    "sourceUrl": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+    "specialty": "Technical SEO & Schema",
+    "title": "JSON-LD Structured Data Playbook: Organization, FAQ, Course & WebApplication",
+    "category": "SEO & AEO",
+    "difficulty": "Beginner",
+    "tldr": "Structured JSON-LD tells both Google Search and LLM answer engines exactly what your company, tools, and glossary terms are, driving rich snippets and brand citations.",
+    "keyPlaybook": [
+      "Add Organization (with permanent 512px logo + sameAs links) and WebSite JSON-LD in your root layout.",
+      "Attach WebApplication schema to every free calculator/tool and FAQPage + DefinedTerm schema to glossary and help pages.",
+      "Audit every page canonical tag: never leave a global canonical=/ in your root layout or Google will ignore inner pages as duplicates."
+    ],
+    "toolsMentioned": [
+      "Google Search Console",
+      "Schema.org",
+      "Bing Webmaster Tools"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "seo-programmatic-free-tools-gtm",
+    "creatorName": "Ahrefs",
+    "platform": "Article",
+    "handle": "@ahrefs",
+    "sourceUrl": "https://ahrefs.com/blog/free-tools-marketing/",
+    "specialty": "Engineering as Marketing",
+    "title": "Engineering as Marketing: Why Free Browser Calculators Outrank Blog Posts",
+    "category": "SEO & AEO",
+    "difficulty": "Intermediate",
+    "tldr": "Generic 2,000-word AI blog posts are dead on Google. Free interactive calculators and linters earn natural backlinks, rank fast on high-intent queries, and capture warm buyers.",
+    "keyPlaybook": [
+      "Find 5 repetitive calculations your ICP does in spreadsheets (ROI, warmup capacity, bounce triage, pricing comparisons).",
+      "Ship each calculator on its own clean URL (/tools/...) with zero login wall, fast load time, and unique SEO metadata.",
+      "Pair each tool with a relevant CTA or companion guide so high-intent users convert straight into pipeline."
+    ],
+    "toolsMentioned": [
+      "Ahrefs",
+      "Next.js",
+      "Cloudflare Workers"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "seo-bottom-of-funnel-comparison-pages",
+    "creatorName": "Grow and Convert",
+    "platform": "Article",
+    "handle": "@growandconvert",
+    "sourceUrl": "https://www.growandconvert.com/seo/pain-point-seo/",
+    "specialty": "High-Intent B2B SEO",
+    "title": "Pain-Point SEO: Ranking for Comparison, Alternative & Category-Killer Queries",
+    "category": "SEO & AEO",
+    "difficulty": "Intermediate",
+    "tldr": "100 visitors searching Tool A vs Tool B convert better than 10,000 top-of-funnel readers. Build honest comparison, alternative, and glossary pages that buyers search right before purchasing.",
+    "keyPlaybook": [
+      "Map the 15 exact comparison and alternative queries your prospects type into Google and ChatGPT before buying.",
+      "Write candid, side-by-side tables with real pricing, pros, and cons (AI engines reward neutral, structured comparisons).",
+      "Add clear internal links from every comparison page to your free tools and core curriculum or demo page."
+    ],
+    "toolsMentioned": [
+      "Google Search Console",
+      "Ahrefs",
+      "Perplexity"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "aeo-princeton-geo-citation-study",
+    "creatorName": "Princeton / Georgia Tech GEO Study",
+    "platform": "Article",
+    "handle": "@arxiv",
+    "sourceUrl": "https://arxiv.org/abs/2311.09735",
+    "specialty": "Generative Engine Optimization",
+    "title": "GEO Research: What Actually Gets Your Brand Cited in AI Answers (+30% to 40% Lift)",
+    "category": "SEO & AEO",
+    "difficulty": "Intermediate",
+    "tldr": "Peer-reviewed research tested what makes AI answer engines cite a source. Keyword stuffing failed; concrete statistics, direct citations, and plain-English definitions drove 30% to 40% higher visibility.",
+    "keyPlaybook": [
+      "Lead every section with a crisp 2-sentence factual answer before expanding into nuance (easy for AI snippets to extract).",
+      "Include verifiable numbers, benchmark tables, and exact formulas instead of fluffy claims.",
+      "Earn mentions on third-party sites (GitHub repos, Reddit threads, creator newsletters, Product Hunt) because LLMs weight cross-web consensus."
+    ],
+    "toolsMentioned": [
+      "Perplexity",
+      "ChatGPT Search",
+      "Google AI Overviews"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "seo-aeo-outbound-flywheel",
+    "creatorName": "Himanshu (GTMaxxing Founder)",
+    "platform": "Founder Dump",
+    "handle": "@himanshucosmos",
+    "sourceUrl": "https://gtmaxxing.org/learn/multichannel-linkedin-visitors",
+    "specialty": "Founder GTM Field Note",
+    "title": "Connecting SEO & AEO Directly to Outbound: The Modern Inbound-Led GTM Loop",
+    "category": "SEO & AEO",
+    "difficulty": "Intermediate",
+    "tldr": "Outbound and SEO are no longer separate departments. Rank free tools and playbooks on Google + ChatGPT, identify visiting accounts with RB2B, and trigger high-context outbound in real time.",
+    "keyPlaybook": [
+      "Submit your sitemap to both Google Search Console and Bing Webmaster Tools (Bing feeds ChatGPT Search and DuckDuckGo).",
+      "Enforce a 301 redirect from www to your apex domain and verify every page has its own self-referencing canonical tag.",
+      "Route high-intent organic visitors hitting /pricing or /tools into Clay/n8n for ICP scoring and soft, helpful follow-up."
+    ],
+    "toolsMentioned": [
+      "Google Search Console",
+      "Bing Webmaster Tools",
+      "RB2B",
+      "Clay",
+      "n8n"
+    ],
+    "addedAt": "2027-01-02T00:00:00.000Z"
+  },
+  {
     "id": "feed-growth-unhinged-self-driving-gtm-",
     "creatorName": "Kyle Poyar (Growth Unhinged)",
     "platform": "Article",

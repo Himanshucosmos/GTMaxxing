@@ -5,6 +5,8 @@ import Link from "next/link";
 import { ArrowLeft, CheckCircle2, ChevronDown, ChevronUp, Smartphone, Zap } from "lucide-react";
 
 const CATEGORIES = [
+  "Sales & Offers",
+  "SEO & AEO",
   "Cold Email",
   "Clay & Data",
   "Deliverability",
@@ -14,7 +16,7 @@ const CATEGORIES = [
 ] as const;
 
 export default function VaultCapturePage() {
-  const [pin, setPin] = useState("1984");
+  const [pin, setPin] = useState("");
   const [sourceUrl, setSourceUrl] = useState("");
   const [tldr, setTldr] = useState("");
   const [category, setCategory] = useState<(typeof CATEGORIES)[number]>("Cold Email");

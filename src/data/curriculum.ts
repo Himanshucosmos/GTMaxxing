@@ -147,6 +147,18 @@ export const CURRICULUM: LessonModule[] = [
             "Learn basic campaign math → define your exact Ideal Customer Profile (ICP) → craft a no-brainer offer → build a clean verified list → set up safe sending infrastructure → automate with n8n & AI.",
         },
       },
+      {
+        heading: "5. Who actually thrives in this job? (Sales DNA + Systems Thinking)",
+        paragraphs: [
+          "Here is something most GTM tool courses skip because they only want to sell software demos: tooling is only half the job. Coming from real sales before building automated pipelines, the biggest difference I see is between people who understand how a buyer thinks and people who only collect fancy Clay tables.",
+          "If you have ever cold-called a busy founder, sat through an awkward discovery call, or chased a deal that stalled in procurement, you already have a massive head start. You know what real pain sounds like and why buyers ignore generic pitches. If you come from coding or ops instead, spend your first week listening to real sales calls and reading our Sales & Offers Vault before writing a single sequence.",
+        ],
+        bullets: [
+          "Former SDRs, AEs, and founders: you already understand buyer psychology, objections, and offer framing. Learn clean data hygiene, APIs, and basic workflows and you become very hard to replace.",
+          "Analysts, ops folks, and junior devs: you already know spreadsheets, webhooks, and debugging. Pair that with plain-English sales fundamentals (discovery, positioning, and risk reversal) so your automations book real revenue instead of vanity clicks.",
+          "The 3 traits that win in this role: curiosity about why a company buys today, strict discipline around clean verified data, and the habit of shipping small working tests instead of building 40-step workflows nobody asked for.",
+        ],
+      },
     ],
     buildTask: {
       title: "Map your first real GTM bottleneck (Zero code required)",
@@ -427,6 +439,43 @@ export const CURRICULUM: LessonModule[] = [
           label: "Test Your Draft Live Below",
           text: "Use the Cold Email Linter right below. Click 'Load Bad Draft' vs. 'Load Strong Draft' to see every rule in action, then paste your own email and spin your Spintax variations.",
           tone: "cobalt",
+        },
+      },
+      {
+        heading: "4. Founder Sales Reality Check: Why Your Offer Beats Your Clay Table",
+        paragraphs: [
+          "In real sales, nobody buys because your webhook fired in 200 milliseconds or your Clay table had 18 enrichment columns. People buy because you spotted a real revenue leak and gave them a low-risk path to plug it fast.",
+          "When campaigns stall at 0.2% replies, beginners keep tweaking subject lines and swapping sequencers. Nine times out of ten, the real culprit is the offer itself. Run every offer through this 4-part sales stress test before you spend a dollar on sending domains:",
+        ],
+        table: {
+          headers: ["Offer Lever", "Weak Pitch (Ignored)", "Strong Sales Offer (Gets Replies)"],
+          rows: [
+            [
+              "Specific Pain",
+              "We help B2B companies grow faster with AI",
+              "Cuts 40 hours/month of manual SDR account research for Series A SaaS teams",
+            ],
+            [
+              "Proof of Outcome",
+              "Best-in-class outbound systems tailored to your needs",
+              "Booked 9 qualified demos in 14 days for a 30-person RevOps team",
+            ],
+            [
+              "Time & Effort",
+              "6-week onboarding + weekly alignment workshops",
+              "Live in 7 days with a 25-account verified sample delivered upfront",
+            ],
+            [
+              "Risk Reversal",
+              "$4,000/month with a 6-month minimum lock-in",
+              "$1,000 fixed 30-day pilot; only move to retainer if replies hit target",
+            ],
+          ],
+        },
+        callout: {
+          label: "Deepen Your Sales & Offer Fundamentals",
+          text: "Want the full reading list on Value Equations, B2B Positioning, Discovery Calls, and Buying Committees? Open the new Sales & Offers tab inside the Knowledge Vault (/vault).",
+          tone: "amber",
         },
       },
     ],
@@ -975,6 +1024,46 @@ export const CURRICULUM: LessonModule[] = [
           tone: "cobalt",
         },
       },
+      {
+        heading: "3. How to Land Your First 3 Paid Clients (4 Industry-Specific Playbooks)",
+        paragraphs: [
+          "If you want freelance or agency clients rather than a full-time job, stop pitching 'full-stack GTM engineering' to random founders. Nobody pays $3,000/month to a stranger with zero logos. Instead, pick ONE industry, send a finished mini-deliverable upfront, run a tight 15-minute discovery call, and close a fixed 30-day pilot.",
+        ],
+        table: {
+          headers: ["Industry Vertical", "Who Signs the Check", "Free Proof Asset (Trojan Horse)", "Starter Pilot -> Retainer"],
+          rows: [
+            [
+              "B2B SaaS ($1M to $15M ARR)",
+              "Founder / VP Sales / Head of Growth",
+              "25-account Pain-Qualified list (companies hiring their target persona) + 90s Loom",
+              "$1,000 30-day outbound setup -> $2,500/mo",
+            ],
+            [
+              "Recruiting & Staffing Agencies",
+              "Managing Partner / Agency Owner",
+              "Live scrape of 25 companies with 3+ open roles sitting unfilled for 45+ days + hiring manager emails",
+              "$750 automated job-signal feed -> $2,000/mo",
+            ],
+            [
+              "Dev, AI & Design Agencies",
+              "Agency Founder / Partner",
+              "25 freshly funded Seed/Series A startups with product-hiring spikes + direct founder emails",
+              "$1,000 outbound sprint -> $2,500/mo",
+            ],
+            [
+              "Logistics, Freight & Industrial B2B",
+              "VP Operations / Sales Director",
+              "Google Maps + regional directory scrape of 40 verified shippers/warehouses with direct dials",
+              "$1,500 territory data engine -> $3,000/mo",
+            ],
+          ],
+        },
+        bullets: [
+          "Step 1 (Send proof, never a calendar link): 'Hey Sarah - scraped 25 companies in Texas with 3+ engineering roles open over 45 days and verified the hiring managers. Mind if I drop the sheet here?'",
+          "Step 2 (Run a real 15-minute sales call): Spend 10 minutes asking how their team currently finds accounts, how many hours reps lose each week, and what one closed client is worth. Never pitch before they agree the gap is real.",
+          "Step 3 (Close a fixed-scope pilot): Offer one clear 30-day deliverable with zero long-term lock-in. Deliver early, document the numbers, and turn that first client into the case study that closes clients #2 and #3.",
+        ],
+      },
     ],
     buildTask: {
       title: "Publish Portfolio Project #1 & send 5 unsolicited pitches",
@@ -1261,6 +1350,43 @@ export const CURRICULUM: LessonModule[] = [
           label: "Cross-Channel Stop Webhook",
           text: "Always wire an n8n webhook from Smartlead 'Lead Replied' -> HeyReach 'Pause Lead' and from HeyReach 'Reply Received' -> Smartlead 'Pause Lead'. Nothing screams amateur automation faster than pitching someone on LinkedIn two hours after they already booked a meeting by email.",
           tone: "amber",
+        },
+      },
+      {
+        heading: "4. The Inbound Half of Modern GTM: SEO + Answer Engine Optimization (AEO)",
+        paragraphs: [
+          "Cold outbound works 3x harder when prospects Google your brand or ask ChatGPT, Perplexity, or Google AI Overviews about your category and immediately see you cited as the authority. In 2027, strong GTM teams treat Search Engine Optimization (SEO) and Answer Engine Optimization (AEO) as an engineering channel that feeds their outbound loop.",
+          "Skip generic 2,000-word blog essays. Buyers and AI answer engines reward structured tools, crisp definitions, honest comparisons, and clean technical foundations:",
+        ],
+        table: {
+          headers: ["SEO / AEO Lever", "What You Ship", "Why It Drives Pipeline"],
+          rows: [
+            [
+              "Engineering as Marketing",
+              "Free zero-login browser calculators (ROI, warmup, stack cost, linter)",
+              "Ranks fast on bottom-of-funnel queries and earns organic backlinks without ad spend",
+            ],
+            [
+              "Answer Engine Readiness (AEO)",
+              "Root /llms.txt, clean robots.txt allowing AI search bots, and JSON-LD (Organization, FAQ, WebApplication)",
+              "Makes ChatGPT Search, Perplexity, and Google AI Overviews cite your exact numbers and URLs",
+            ],
+            [
+              "High-Intent Comparison & Glossary Pages",
+              "Plain-English glossary terms plus honest Tool A vs. Tool B comparison tables",
+              "Captures buyers actively evaluating solutions right before booking a call",
+            ],
+            [
+              "Technical Hygiene + Inbound-to-Outbound",
+              "Self-referencing canonical tags on every page, www -> apex 301 redirect, GSC + Bing Webmaster sitemaps, wired into RB2B",
+              "Every organic or AI search visitor hitting /pricing or /tools triggers real-time ICP routing",
+            ],
+          ],
+        },
+        callout: {
+          label: "Explore the SEO & AEO Vault",
+          text: "Filter by SEO & AEO inside the Knowledge Vault (/vault) for the full llms.txt spec, Princeton GEO citation benchmarks, and Pain-Point SEO playbooks.",
+          tone: "cobalt",
         },
       },
     ],

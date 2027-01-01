@@ -25,6 +25,25 @@ export default function JuniorProjectsPage() {
   const featuredIdx = (weekNum - 1) % JUNIOR_PROJECTS.length;
   const featuredProject = JUNIOR_PROJECTS[featuredIdx];
 
+  const previousWeeks = Array.from({ length: Math.min(5, JUNIOR_PROJECTS.length - 1) }, (_, offset) => {
+    const stepsBack = offset + 1;
+    const pastWeekNum = ((weekNum - 1 - stepsBack + 52) % 52) + 1;
+    const projIdx = (featuredIdx - stepsBack + JUNIOR_PROJECTS.length) % JUNIOR_PROJECTS.length;
+    return {
+      pastWeekNum,
+      weeksAgo: stepsBack,
+      project: JUNIOR_PROJECTS[projIdx],
+    };
+  });
+
+  const jumpToProject = (projId: string) => {
+    setTier("All");
+    setTimeout(() => {
+      const el = document.getElementById(projId);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 40);
+  };
+
   useEffect(() => {
     setWeekNum(getCurrentWeekNumber());
     const loaded: Record<string, boolean[]> = {};
@@ -119,6 +138,63 @@ export default function JuniorProjectsPage() {
         </p>
       </section>
 
+      {/* PREVIOUS WEEKS ARCHIVE GLIMPSE */}
+      <section className="mt-6 border border-[#e4e4e7] bg-white dark:border-[#1e293b] dark:bg-[#0b1120]">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#e4e4e7] bg-[#fafafa] px-5 py-3 dark:border-[#1e293b] dark:bg-[#0f172a]">
+          <div className="flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#09090b] dark:text-white">
+            <span className="h-2 w-2 bg-[#0038c8] dark:bg-[#60a5fa]" />
+            <span>Previous Weeks Archive</span>
+          </div>
+          <span className="font-mono text-[11px] text-[#71717a] dark:text-[#94a3b8]">
+            GLIMPSE OF LAST {previousWeeks.length} WEEKLY BUILDS
+          </span>
+        </div>
+
+        <div className="grid divide-y divide-[#e4e4e7] dark:divide-[#1e293b] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-5">
+          {previousWeeks.map(({ pastWeekNum, weeksAgo, project }, idx) => {
+            const pChecks = progress[project.id] ?? project.steps.map(() => false);
+            const pDone = pChecks.filter(Boolean).length;
+            return (
+              <button
+                key={project.id}
+                type="button"
+                onClick={() => jumpToProject(project.id)}
+                className={`group flex flex-col justify-between p-4 text-left transition-colors duration-75 hover:bg-[#eef3ff]/60 dark:hover:bg-[#0f172a] ${
+                  idx < previousWeeks.length - 1
+                    ? "lg:border-r lg:border-[#e4e4e7] dark:lg:border-[#1e293b]"
+                    : ""
+                } ${idx % 2 === 0 ? "sm:border-r sm:border-[#e4e4e7] dark:sm:border-[#1e293b] lg:border-r" : ""} border-b border-[#e4e4e7] dark:border-[#1e293b] lg:border-b-0`}
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-wider">
+                    <span className="font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+                      WEEK #{pastWeekNum}
+                    </span>
+                    <span className="text-[#71717a] dark:text-[#94a3b8]">
+                      {weeksAgo === 1 ? "LAST WK" : `${weeksAgo}W AGO`}
+                    </span>
+                  </div>
+                  <p className="mt-2 line-clamp-2 text-[13px] font-medium leading-[18px] text-[#09090b] group-hover:text-[#0038c8] dark:text-white dark:group-hover:text-[#60a5fa]">
+                    {project.title}
+                  </p>
+                  <p className="mt-1.5 line-clamp-2 text-[12px] leading-[17px] text-[#52525b] dark:text-[#94a3b8]">
+                    {project.businessProblem}
+                  </p>
+                </div>
+                <div className="mt-3 flex items-center justify-between border-t border-[#e4e4e7] pt-2.5 font-mono text-[10px] dark:border-[#1e293b]">
+                  <span className="text-[#71717a] dark:text-[#94a3b8]">
+                    {pDone}/{project.steps.length} DONE
+                  </span>
+                  <span className="font-semibold text-[#0038c8] group-hover:underline dark:text-[#60a5fa]">
+                    Open Build -&gt;
+                  </span>
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       {/* TIER FILTERS */}
       <div className="mt-8 flex flex-wrap gap-1.5">
         {TIERS.map((t) => {
@@ -151,12 +227,13 @@ export default function JuniorProjectsPage() {
           return (
             <article
               key={proj.id}
-              className="flex flex-col justify-between border border-[#e4e4e7] bg-white p-6 dark:border-[#1e293b] dark:bg-[#0b1120]"
+              id={proj.id}
+              className="flex scroll-mt-24 flex-col justify-between border border-[#e4e4e7] bg-white p-6 dark:border-[#1e293b] dark:bg-[#0b1120]"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
-                    {proj.tier} / {proj.timeEstimate}
+                    SLOT #{proj.weekSlot} · {proj.tier} / {proj.timeEstimate}
                   </span>
                   <span
                     className={`px-2 py-0.5 font-mono text-[10px] font-semibold ${

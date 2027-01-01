@@ -47,6 +47,8 @@ export interface VaultItem {
   specialty: string;
   title: string;
   category:
+    | "Sales & Offers"
+    | "SEO & AEO"
     | "Cold Email"
     | "Clay & Data"
     | "Deliverability"
@@ -109,6 +111,19 @@ export interface LearnerNote {
 }
 
 const DEFAULT_CHANGELOG: ChangelogEntry[] = [
+  {
+    id: "v0-5",
+    date: "Jan 2027",
+    version: "v0.5 | Sales & Offers Vault, SEO/AEO Guide, Industry Client Playbooks & Weekly Project Archive",
+    items: [
+      "Added a dedicated Sales & Offers category to the Knowledge Vault (/vault) covering value equations, positioning, discovery fundamentals, risk reversal, and Founder Sales Field Notes.",
+      "Added a dedicated SEO & AEO (Answer Engine Optimization) category to the Knowledge Vault plus a full SEO/AEO playbook inside Module 14.",
+      "Added 4 industry-specific playbooks for landing your first paid GTM clients (B2B SaaS, Recruiting, Dev/AI Agencies, Logistics/Industrial) inside Module 11.",
+      "Added a Previous Weeks Archive glimpse strip to Weekly Projects (/projects) so builders can preview and jump straight into past weekly challenges.",
+      "Sharpened Module 00 (Who Actually Thrives in GTM: Sales DNA + Systems Thinking) and Module 03 (Founder Sales Reality Check), built from early community learner feedback.",
+    ],
+    createdAt: "2027-01-02T00:00:00.000Z",
+  },
   {
     id: "v0-4",
     date: "Dec 2026",
@@ -289,7 +304,10 @@ export async function getSubscribers(): Promise<Subscriber[]> {
 }
 
 export async function getChangelogEntries(): Promise<ChangelogEntry[]> {
-  return readJson<ChangelogEntry[]>("changelog.json", DEFAULT_CHANGELOG);
+  const stored = await readJson<ChangelogEntry[]>("changelog.json", DEFAULT_CHANGELOG);
+  const existingIds = new Set(stored.map((entry) => entry.id));
+  const missing = DEFAULT_CHANGELOG.filter((entry) => !existingIds.has(entry.id));
+  return missing.length > 0 ? [...missing, ...stored] : stored;
 }
 
 export async function getSponsorInquiries(): Promise<SponsorInquiry[]> {
@@ -301,7 +319,10 @@ export async function getBroadcastLogs(): Promise<BroadcastLog[]> {
 }
 
 export async function getVaultItems(): Promise<VaultItem[]> {
-  return readJson<VaultItem[]>("vault.json", BUNDLED_VAULT_ITEMS);
+  const stored = await readJson<VaultItem[]>("vault.json", BUNDLED_VAULT_ITEMS);
+  const existingIds = new Set(stored.map((item) => item.id));
+  const missing = BUNDLED_VAULT_ITEMS.filter((item) => !existingIds.has(item.id));
+  return missing.length > 0 ? [...missing, ...stored] : stored;
 }
 
 export async function getClickEvents(): Promise<ClickEvent[]> {

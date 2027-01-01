@@ -8,6 +8,8 @@ import { VaultSubNav } from "@/components/VaultSubNav";
 
 const CATEGORIES = [
   "All",
+  "Sales & Offers",
+  "SEO & AEO",
   "Cold Email",
   "Clay & Data",
   "Deliverability",
