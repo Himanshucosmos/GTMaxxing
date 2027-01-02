@@ -50,7 +50,7 @@ export default function AdminDispatchPage() {
 
   // Publish Changelog form
   const [version, setVersion] = useState("");
-  const [date, setDate] = useState("Dec 2026");
+  const [date, setDate] = useState("Jan 2027");
   const [bullets, setBullets] = useState("");
   const [clMsg, setClMsg] = useState("");
 

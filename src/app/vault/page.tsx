@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Bookmark, Check, Copy, Plus, Search, Smartphone, X } from "lucide-react";
+import { ArrowUpRight, Bookmark, Check, Copy, Plus, Search, X } from "lucide-react";
 import type { VaultItem } from "@/lib/store";
 import { VaultSubNav } from "@/components/VaultSubNav";
 
@@ -148,12 +148,12 @@ export default function KnowledgeVaultPage() {
             <span>Open GTM Knowledge Vault</span>
           </div>
           <h1 className="mt-3 text-3xl font-medium leading-[1.1] tracking-[-0.03em] text-[#09090b] dark:text-white sm:text-4xl">
-            Distilled playbooks from 40+ top GTM engineers
+            Curated playbooks across sales, offers, Clay, deliverability &amp; AI
           </h1>
           <p className="mt-2.5 text-[14px] leading-[22px] text-[#52525b] dark:text-[#94a3b8]">
-            Actionable breakdowns from top YouTube channels ({ytCount}), X/Twitter operators (
-            {xCount}), and live Founder phone dumps. Every single insight carries full creator
-            credit and direct links back to the original source.
+            Actionable breakdowns from YouTube channels ({ytCount}), X operators ({xCount}),
+            articles, and Founder sales field notes. Every insight carries full creator credit and
+            direct source links.
           </p>
         </div>
 
@@ -164,18 +164,11 @@ export default function KnowledgeVaultPage() {
               setShowSuggest((v) => !v);
               setSugStatus("");
             }}
-            className="inline-flex h-10 items-center gap-1.5 border border-[#0038c8] bg-white px-4 text-[13px] font-medium text-[#0038c8] transition-transform duration-75 active:scale-[0.96] hover:bg-[#eef3ff] dark:border-[#3b82f6] dark:bg-[#0b1120] dark:text-[#60a5fa]"
+            className="inline-flex h-10 items-center gap-1.5 bg-[#0038c8] px-4 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.96] hover:bg-[#002999] dark:bg-[#2563eb] dark:hover:bg-[#3b82f6]"
           >
             {showSuggest ? <X className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
-            Suggest a Resource
+            {showSuggest ? "Close Form" : "Suggest a Resource"}
           </button>
-          <Link
-            href="/vault/capture"
-            className="inline-flex h-10 items-center gap-2 bg-[#0038c8] px-4 text-[13px] font-medium text-white transition-transform duration-75 active:scale-[0.96] hover:bg-[#002999] dark:bg-[#2563eb]"
-          >
-            <Smartphone className="h-4 w-4" />
-            Phone Quick Dump
-          </Link>
         </div>
       </div>
 
@@ -203,7 +196,7 @@ export default function KnowledgeVaultPage() {
               value={sugTitle}
               onChange={(e) => setSugTitle(e.target.value)}
               placeholder="Playbook Title (e.g. Clay Waterfall for Hiring Signals)"
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
             <input
               type="url"
@@ -211,7 +204,7 @@ export default function KnowledgeVaultPage() {
               value={sugUrl}
               onChange={(e) => setSugUrl(e.target.value)}
               placeholder="https://youtube.com/... or https://x.com/..."
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
             <input
               type="text"
@@ -219,19 +212,19 @@ export default function KnowledgeVaultPage() {
               value={sugCreator}
               onChange={(e) => setSugCreator(e.target.value)}
               placeholder="Original Creator Name (for credit)"
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
             <input
               type="text"
               value={sugHandle}
               onChange={(e) => setSugHandle(e.target.value)}
               placeholder="Creator Handle (e.g. @ericnowoslawski)"
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
             <select
               value={sugCategory}
               onChange={(e) => setSugCategory(e.target.value as VaultItem["category"])}
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             >
               {CATEGORIES.filter((c) => c !== "All").map((c) => (
                 <option key={c} value={c}>
@@ -244,7 +237,7 @@ export default function KnowledgeVaultPage() {
               value={sugBy}
               onChange={(e) => setSugBy(e.target.value)}
               placeholder="Your Name or @handle (optional)"
-              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+              className="border border-[#e4e4e7] bg-white px-3 py-2 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
             />
           </div>
 
@@ -254,7 +247,7 @@ export default function KnowledgeVaultPage() {
             value={sugTldr}
             onChange={(e) => setSugTldr(e.target.value)}
             placeholder="1 to 2 sentence plain-English takeaway of why beginners should study this..."
-            className="w-full border border-[#e4e4e7] bg-white p-3 text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
+            className="w-full border border-[#e4e4e7] bg-white p-3 text-[16px] sm:text-[13px] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-white"
           />
 
           <div className="flex flex-wrap items-center gap-3">
@@ -283,7 +276,7 @@ export default function KnowledgeVaultPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search creator, tool (Clay, n8n, SPF), or topic..."
-            className="w-full border border-[#e4e4e7] bg-white py-2 pl-9 pr-3 text-[13px] text-[#09090b] outline-none focus:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-white"
+            className="w-full border border-[#e4e4e7] bg-white py-2 pl-9 pr-3 text-[16px] text-[#09090b] outline-none focus:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-white sm:text-[13px]"
           />
         </div>
 
@@ -310,18 +303,17 @@ export default function KnowledgeVaultPage() {
       </div>
 
       {/* CATEGORY TABS */}
-      <div className="mt-3 flex flex-wrap gap-1.5">
+      <div className="mt-3 flex flex-wrap gap-2">
         {CATEGORIES.map((c) => {
           const act = category === c;
           return (
             <button
               key={c}
               type="button"
+              aria-pressed={act}
               onClick={() => setCategory(c)}
-              className={`border px-3 py-1 font-mono text-[11px] transition-colors duration-75 ${
-                act
-                  ? "border-[#0038c8] bg-[#eef3ff] font-semibold text-[#0038c8] dark:border-[#3b82f6] dark:bg-[#0f172a] dark:text-[#60a5fa]"
-                  : "border-[#e4e4e7] bg-white text-[#52525b] hover:border-[#0038c8]/50 dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-[#94a3b8]"
+              className={`px-3 py-1.5 font-mono text-[11px] font-medium ${
+                act ? "gtm-btn-tool-active" : "gtm-btn-tool"
               }`}
             >
               {c}

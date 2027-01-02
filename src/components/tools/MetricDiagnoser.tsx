@@ -10,7 +10,6 @@ export function MetricDiagnoser() {
   const [ctl, setCtl] = useState(950);
 
   const diagnosis = useMemo(() => {
-    // Strict GTM Triage Order: 1. Deliverability -> 2. List Hygiene -> 3. Offer -> 4. Copy
     if (bounceRate >= 3.0) {
       return {
         priority: "STEP 1: LIST HYGIENE EMERGENCY",
@@ -41,7 +40,7 @@ export function MetricDiagnoser() {
       return {
         priority: "STEP 3: OFFER & TARGETING MISMATCH",
         severity: "warning" as const,
-        headline: "Emails are landing, but prospects aren't excited by the offer.",
+        headline: "Emails are landing, but prospects are not excited by the offer.",
         why: `People are seeing your emails (${replyRate.toFixed(1)}% reply rate), yet your Contact-to-Lead Ratio (${ctl}:1) or positive share (${positiveRate}%) shows weak pull.`,
         actions: [
           "Audit your last 30 replies: are prospects saying 'not relevant' (ICP list problem) or 'no budget/not interested' (offer problem)?",
@@ -64,17 +63,17 @@ export function MetricDiagnoser() {
   }, [replyRate, bounceRate, positiveRate, ctl]);
 
   return (
-    <div className="rounded-xl border border-zinc-200 bg-white shadow-xs">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 px-5 py-4">
+    <div className="border border-[#e4e4e7] bg-white dark:border-[#1e293b] dark:bg-[#0b1120]">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#e4e4e7] px-5 py-4 dark:border-[#1e293b]">
         <div className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#eef3ff] text-[#0038c8]">
+          <span className="flex h-8 w-8 items-center justify-center bg-[#eef3ff] text-[#0038c8] dark:bg-[#0f172a] dark:text-[#60a5fa]">
             <Activity className="h-4 w-4" />
           </span>
           <div>
-            <h3 className="text-sm font-semibold text-zinc-950">
+            <h3 className="text-sm font-semibold text-[#09090b] dark:text-white">
               Campaign Triage &amp; Metric Diagnoser
             </h3>
-            <p className="font-mono text-[11px] text-zinc-500">
+            <p className="font-mono text-[11px] text-[#71717a] dark:text-[#94a3b8]">
               FIX ORDER: DELIVERABILITY -&gt; LIST -&gt; OFFER -&gt; COPY
             </p>
           </div>
@@ -116,9 +115,11 @@ export function MetricDiagnoser() {
       <div className="grid gap-6 p-5 lg:grid-cols-12">
         <div className="space-y-4 lg:col-span-5">
           <div>
-            <div className="flex justify-between text-xs font-medium text-zinc-700">
+            <div className="flex justify-between text-xs font-medium text-[#3f3f46] dark:text-[#cbd5e1]">
               <label htmlFor="diag-bounce">Hard Bounce Rate (%)</label>
-              <span className="font-mono font-semibold text-zinc-950">{bounceRate.toFixed(1)}%</span>
+              <span className="font-mono font-semibold text-[#09090b] dark:text-white">
+                {bounceRate.toFixed(1)}%
+              </span>
             </div>
             <input
               id="diag-bounce"
@@ -133,9 +134,11 @@ export function MetricDiagnoser() {
           </div>
 
           <div>
-            <div className="flex justify-between text-xs font-medium text-zinc-700">
+            <div className="flex justify-between text-xs font-medium text-[#3f3f46] dark:text-[#cbd5e1]">
               <label htmlFor="diag-reply">Total Reply Rate (%)</label>
-              <span className="font-mono font-semibold text-zinc-950">{replyRate.toFixed(1)}%</span>
+              <span className="font-mono font-semibold text-[#09090b] dark:text-white">
+                {replyRate.toFixed(1)}%
+              </span>
             </div>
             <input
               id="diag-reply"
@@ -150,9 +153,11 @@ export function MetricDiagnoser() {
           </div>
 
           <div>
-            <div className="flex justify-between text-xs font-medium text-zinc-700">
+            <div className="flex justify-between text-xs font-medium text-[#3f3f46] dark:text-[#cbd5e1]">
               <label htmlFor="diag-pos">Positive Share of Replies (%)</label>
-              <span className="font-mono font-semibold text-zinc-950">{positiveRate}%</span>
+              <span className="font-mono font-semibold text-[#09090b] dark:text-white">
+                {positiveRate}%
+              </span>
             </div>
             <input
               id="diag-pos"
@@ -167,9 +172,11 @@ export function MetricDiagnoser() {
           </div>
 
           <div>
-            <div className="flex justify-between text-xs font-medium text-zinc-700">
+            <div className="flex justify-between text-xs font-medium text-[#3f3f46] dark:text-[#cbd5e1]">
               <label htmlFor="diag-ctl">Contact-to-Lead Ratio (CTL)</label>
-              <span className="font-mono font-semibold text-[#0038c8]">{ctl}:1</span>
+              <span className="font-mono font-semibold text-[#0038c8] dark:text-[#60a5fa]">
+                {ctl}:1
+              </span>
             </div>
             <input
               id="diag-ctl"
@@ -186,52 +193,60 @@ export function MetricDiagnoser() {
 
         <div className="flex flex-col justify-between gap-4 lg:col-span-7">
           <div
-            className={`rounded-xl border p-5 ${
+            className={`border p-5 ${
               diagnosis.severity === "critical"
-                ? "border-red-200/80 bg-red-50/40"
+                ? "border-red-200/80 bg-red-50/40 dark:border-red-900/60 dark:bg-red-950/30"
                 : diagnosis.severity === "warning"
-                  ? "border-amber-200 bg-amber-50/70"
-                  : "border-emerald-200 bg-emerald-50/70"
+                  ? "border-amber-200 bg-amber-50/70 dark:border-amber-900/60 dark:bg-amber-950/30"
+                  : "border-emerald-200 bg-emerald-50/70 dark:border-emerald-900/60 dark:bg-emerald-950/30"
             }`}
           >
             <div className="flex items-center gap-2">
               {diagnosis.severity === "critical" ? (
-                <ShieldAlert className="h-4 w-4 text-red-600" />
+                <ShieldAlert className="h-4 w-4 text-red-600 dark:text-red-400" />
               ) : diagnosis.severity === "warning" ? (
-                <AlertTriangle className="h-4 w-4 text-amber-600" />
+                <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400" />
               ) : (
-                <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
               )}
-              <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-zinc-700">
+              <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#3f3f46] dark:text-[#cbd5e1]">
                 {diagnosis.priority}
               </span>
             </div>
-            <h4 className="mt-2 text-base font-semibold text-zinc-950">{diagnosis.headline}</h4>
-            <p className="mt-1.5 text-xs leading-relaxed text-zinc-700">{diagnosis.why}</p>
+            <h4 className="mt-2 text-base font-semibold text-[#09090b] dark:text-white">
+              {diagnosis.headline}
+            </h4>
+            <p className="mt-1.5 text-xs leading-relaxed text-[#3f3f46] dark:text-[#cbd5e1]">
+              {diagnosis.why}
+            </p>
 
             <ol className="mt-4 space-y-2">
               {diagnosis.actions.map((act, idx) => (
                 <li
                   key={act}
-                  className="flex items-start gap-2 rounded-lg bg-white/90 px-3 py-2 text-xs text-zinc-800"
+                  className="flex items-start gap-2 bg-white/90 px-3 py-2 text-xs text-[#18181b] dark:bg-[#0b1120] dark:text-[#e2e8f0]"
                 >
-                  <span className="font-mono font-bold text-[#0038c8]">{idx + 1}.</span>
+                  <span className="font-mono font-bold text-[#0038c8] dark:text-[#60a5fa]">
+                    {idx + 1}.
+                  </span>
                   <span>{act}</span>
                 </li>
               ))}
             </ol>
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-3.5 py-2.5 text-xs text-zinc-600">
+          <div className="flex flex-wrap items-center justify-between gap-2 border border-[#e4e4e7] bg-[#fafafa] px-3.5 py-2.5 text-xs text-[#52525b] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-[#94a3b8]">
             <span>
-              <strong className="font-semibold text-zinc-900">Fix bounce rates fast:</strong>{" "}
+              <strong className="font-semibold text-[#09090b] dark:text-white">
+                Fix bounce rates fast:
+              </strong>{" "}
               Multi-layer verified emails &amp; direct dials keep domains clean.
             </span>
             <a
               href="https://www.zintlr.com/?utm_source=gtmaxxing&utm_medium=metric_diagnoser&utm_campaign=partner"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#0038c8] hover:underline"
+              className="inline-flex items-center gap-1 font-semibold text-[#0038c8] hover:underline dark:text-[#60a5fa]"
             >
               Verify with Zintlr (Partner)
               <ArrowUpRight className="h-3.5 w-3.5" />

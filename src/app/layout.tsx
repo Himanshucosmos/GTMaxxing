@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     template: "%s | GTMaxxing",
   },
   description:
-    "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 49 creator playbooks, and 44 glossary guides. No login wall.",
+    "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 70+ operator playbooks, and 44 glossary guides. No login wall.",
   keywords: [
     "GTMaxxing",
     "GTM engineering",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     siteName: "GTMaxxing",
     title: "GTMaxxing: Free GTM Engineering Curriculum & Tools",
     description:
-      "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 49 creator playbooks, and 44 glossary guides.",
+      "Free Go-To-Market (GTM) engineering curriculum: 20 Zero-to-Pro modules, 5 live calculators, 70+ operator playbooks, and 44 glossary guides.",
   },
   twitter: {
     card: "summary_large_image",
@@ -159,7 +159,7 @@ const JSON_LD = {
       itemListElement: [
         { "@type": "SiteNavigationElement", position: 1, name: "20-Module Curriculum", url: `${SITE_URL}/curriculum` },
         { "@type": "SiteNavigationElement", position: 2, name: "5 Free GTM Calculators", url: `${SITE_URL}/tools` },
-        { "@type": "SiteNavigationElement", position: 3, name: "Knowledge Vault (49 Playbooks)", url: `${SITE_URL}/vault` },
+        { "@type": "SiteNavigationElement", position: 3, name: "Knowledge Vault (70+ Playbooks)", url: `${SITE_URL}/vault` },
         { "@type": "SiteNavigationElement", position: 4, name: "GTM Glossary (44 Terms)", url: `${SITE_URL}/glossary` },
         { "@type": "SiteNavigationElement", position: 5, name: "Weekly Portfolio Projects", url: `${SITE_URL}/projects` },
       ],

@@ -27,7 +27,7 @@ const QUICK_ROUTES = [
     code: "04",
     label: "CURATED LIBRARY",
     title: "Knowledge Vault & Glossary",
-    desc: "49 creator playbooks and 44 plain-English GTM definitions.",
+    desc: "70+ operator playbooks and 44 plain-English GTM definitions.",
     href: "/vault",
   },
 ];

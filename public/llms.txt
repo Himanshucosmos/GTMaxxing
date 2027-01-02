@@ -35,7 +35,7 @@ GTMaxxing teaches beginners and B2B operators how to build measurable outbound, 
 - [Budget GTM Stack Picker](https://gtmaxxing.org/tools/stack-picker)
 
 ## Playbooks, Projects, FAQ & Credentials
-- [Open GTM Knowledge Vault](https://gtmaxxing.org/vault): 49+ distilled playbooks from top YouTube and X GTM engineers with full creator credits and weekly automated updates.
+- [Open GTM Knowledge Vault](https://gtmaxxing.org/vault): 70+ curated playbooks covering Sales & Offers, SEO & AEO, Clay, cold email deliverability, and AI/MCP with full creator credits and weekly updates.
 - [Weekly Junior GTM Project Lab](https://gtmaxxing.org/projects): Hands-on portfolio projects rotating weekly with Proof-of-Work templates.
 - [Production Prompt & SQL Vault](https://gtmaxxing.org/prompts): Live variable templates for Claygent, n8n, Claude Code, and SQL segmentation.
 - [Zero-Jargon GTM Glossary](https://gtmaxxing.org/glossary): Plain-English definitions of ICP, TAM, PQS, PVP, PLS, PQL, Reverse ETL, SPF, DKIM, DMARC, CTL, Webhook, HITL, and MCP.

@@ -14,7 +14,7 @@ export async function POST(request: Request) {
       return unauthorizedAdminResponse();
     }
     const version = String(body?.version ?? "").trim();
-    const date = String(body?.date ?? "").trim() || "Dec 2026";
+    const date = String(body?.date ?? "").trim() || "Jan 2027";
     const rawItems = Array.isArray(body?.items)
       ? body.items
       : String(body?.items ?? "")

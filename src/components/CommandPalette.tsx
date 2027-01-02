@@ -53,16 +53,9 @@ const STATIC_ITEMS: SearchItem[] = [
   {
     id: "vault-knowledge",
     group: "Vault",
-    title: "Open GTM Knowledge Vault (40+ Credited Creators)",
-    subtitle: "Search distilled playbooks from top YouTube & X GTM engineers",
+    title: "Open GTM Knowledge Vault (70+ Playbooks)",
+    subtitle: "Search Sales & Offers, SEO & AEO, Clay, deliverability, and AI playbooks",
     href: "/vault",
-  },
-  {
-    id: "vault-capture",
-    group: "Vault",
-    title: "Phone Quick Dump -> Knowledge Vault",
-    subtitle: "Dump YouTube, X, or field notes directly from your phone",
-    href: "/vault/capture",
   },
   {
     id: "tool-stack-picker",

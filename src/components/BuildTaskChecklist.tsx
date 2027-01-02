@@ -50,19 +50,19 @@ export function BuildTaskChecklist({
   const allDone = completed === steps.length;
 
   return (
-    <div className="rounded-xl border border-zinc-200 bg-white p-5 shadow-xs">
+    <div className="border border-[#e4e4e7] bg-white p-5 dark:border-[#1e293b] dark:bg-[#0b1120]">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0038c8]">
+          <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0038c8] dark:text-[#60a5fa]">
             Hands-On Build Task
           </p>
-          <h3 className="mt-0.5 text-base font-semibold text-zinc-950">{title}</h3>
+          <h3 className="mt-0.5 text-base font-semibold text-[#09090b] dark:text-white">{title}</h3>
         </div>
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[11px] font-medium ${
+          className={`inline-flex items-center gap-1.5 border px-2.5 py-1 font-mono text-[11px] font-medium ${
             allDone
-              ? "border-emerald-200 bg-emerald-50 text-emerald-800"
-              : "border-zinc-200 bg-zinc-50 text-zinc-600"
+              ? "border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+              : "border-[#e4e4e7] bg-[#fafafa] text-[#52525b] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-[#94a3b8]"
           }`}
         >
           {allDone && <Trophy className="h-3 w-3" />}
@@ -70,8 +70,9 @@ export function BuildTaskChecklist({
         </span>
       </div>
 
-      <p className="mt-2 rounded-lg bg-zinc-50 px-3 py-2 text-xs text-zinc-600">
-        <strong className="font-semibold text-zinc-900">Done when:</strong> {doneWhen}
+      <p className="mt-2 border border-[#e4e4e7] bg-[#fafafa] px-3 py-2 text-xs text-[#52525b] dark:border-[#1e293b] dark:bg-[#0f172a] dark:text-[#cbd5e1]">
+        <strong className="font-semibold text-[#09090b] dark:text-white">Done when:</strong>{" "}
+        {doneWhen}
       </p>
 
       <ul className="mt-3 space-y-2">
@@ -80,14 +81,20 @@ export function BuildTaskChecklist({
             <button
               type="button"
               onClick={() => toggle(i)}
-              className="flex w-full items-start gap-2.5 rounded-lg p-2 text-left text-sm transition-colors hover:bg-zinc-50"
+              className="flex w-full items-start gap-2.5 p-2 text-left text-sm transition-colors hover:bg-[#eef3ff]/60 dark:hover:bg-[#0f172a]"
             >
               {checked[i] ? (
-                <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[#0038c8]" />
+                <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[#0038c8] dark:text-[#60a5fa]" />
               ) : (
-                <Square className="mt-0.5 h-4 w-4 shrink-0 text-zinc-400" />
+                <Square className="mt-0.5 h-4 w-4 shrink-0 text-[#71717a] dark:text-[#64748b]" />
               )}
-              <span className={checked[i] ? "text-zinc-400 line-through" : "text-zinc-800"}>
+              <span
+                className={
+                  checked[i]
+                    ? "text-[#71717a] line-through dark:text-[#64748b]"
+                    : "text-[#18181b] dark:text-[#e2e8f0]"
+                }
+              >
                 {step}
               </span>
             </button>

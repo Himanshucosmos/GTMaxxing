@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const VAULT_TABS = [
-  { href: "/vault", label: "Knowledge Vault", badge: "49+ Playbooks" },
+  { href: "/vault", label: "Knowledge Vault", badge: "70+ Playbooks" },
   { href: "/projects", label: "Build Projects", badge: "Portfolio" },
   { href: "/prompts", label: "Prompt Vault", badge: "Copy-Ready" },
 ];

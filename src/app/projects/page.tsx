@@ -196,18 +196,17 @@ export default function JuniorProjectsPage() {
       </section>
 
       {/* TIER FILTERS */}
-      <div className="mt-8 flex flex-wrap gap-1.5">
+      <div className="mt-8 flex flex-wrap gap-2">
         {TIERS.map((t) => {
           const act = tier === t;
           return (
             <button
               key={t}
               type="button"
+              aria-pressed={act}
               onClick={() => setTier(t)}
-              className={`border px-3 py-1.5 font-mono text-[11px] transition-colors duration-75 ${
-                act
-                  ? "border-[#0038c8] bg-[#0038c8] font-semibold text-white dark:border-[#2563eb] dark:bg-[#2563eb]"
-                  : "border-[#e4e4e7] bg-white text-[#52525b] hover:border-[#0038c8] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-[#94a3b8]"
+              className={`px-3 py-1.5 font-mono text-[11px] font-medium ${
+                act ? "gtm-btn-tool-active" : "gtm-btn-tool"
               }`}
             >
               {t}

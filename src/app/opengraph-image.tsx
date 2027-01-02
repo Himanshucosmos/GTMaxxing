@@ -61,18 +61,18 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "18px", maxWidth: "960px" }}>
           <div
             style={{
-              fontSize: "74px",
+              fontSize: "68px",
               fontWeight: 700,
-              lineHeight: 1.04,
+              lineHeight: 1.05,
               letterSpacing: "-0.03em",
               color: "#09090B",
             }}
           >
-            Revenue Systems for Builders.
+            Learn GTM Engineering From Zero to Pro.
           </div>
           <div style={{ fontSize: "26px", lineHeight: 1.4, color: "#52525B" }}>
-            Zero-to-Pro Go-To-Market (GTM) engineering: 20 hands-on modules, 5 live tools,
-            open-source GitHub repos, and 49 credited creator playbooks.
+            Free hands-on B2B sales and outbound curriculum: 20 modules, 5 live calculators,
+            open-source repos, and 70+ operator playbooks.
           </div>
         </div>
 
@@ -89,7 +89,7 @@ export default function OpenGraphImage() {
             {[
               { k: "MODULES", v: "20 LIVE" },
               { k: "TOOLS", v: "5 FREE" },
-              { k: "VAULT", v: "49 PLAYBOOKS" },
+              { k: "VAULT", v: "70+ PLAYBOOKS" },
               { k: "PRICE", v: "$0 FOREVER" },
             ].map((stat) => (
               <div key={stat.k} style={{ display: "flex", flexDirection: "column", gap: "4px" }}>

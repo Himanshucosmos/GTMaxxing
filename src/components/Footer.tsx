@@ -155,13 +155,13 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <Link href="/vault/capture" className="hover:text-black dark:hover:text-white">
-                    Quick Add Resource
+                  <Link href="/projects" className="hover:text-black dark:hover:text-white">
+                    Weekly Build Projects
                   </Link>
                 </li>
                 <li>
-                  <Link href="/admin" className="hover:text-black dark:hover:text-white">
-                    Founder Studio
+                  <Link href="/certificate" className="hover:text-black dark:hover:text-white">
+                    Builder Certificate
                   </Link>
                 </li>
               </ul>
@@ -170,7 +170,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[#d9d9d9] pt-6 text-[13px] text-[#737373] dark:border-[#262626] dark:text-[#8c8c8c] sm:flex-row sm:items-center">
-          <p>© 2026 GTMaxxing. Free forever. Every weekly sponsor is explicitly labeled.</p>
+          <p>© 2027 GTMaxxing. Free forever. Every weekly sponsor is explicitly labeled.</p>
           <p className="font-mono text-[11px] uppercase tracking-wider">
             CURRICULUM FIRST · ROTATING WEEKLY SPONSORS
           </p>

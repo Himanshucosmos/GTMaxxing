@@ -21,7 +21,7 @@ export default async function ModuleOpenGraphImage({
   const title = lesson ? lesson.title : "Free Go-To-Market Engineering Curriculum";
   const summary = lesson
     ? lesson.summary
-    : "20 hands-on modules, 5 live calculators, and 49+ credited creator playbooks.";
+    : "20 hands-on modules, 5 live calculators, and 70+ credited operator playbooks.";
   const readTime = lesson ? lesson.readTime : "Free Forever";
 
   return new ImageResponse(

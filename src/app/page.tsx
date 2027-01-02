@@ -179,14 +179,15 @@ export default function HomePage() {
           <span>Open GTM Engineering Curriculum · Free Forever</span>
         </Link>
 
-        <h1 className="mx-auto mt-5 max-w-3xl text-[clamp(2.5rem,6vw,3.75rem)] font-medium leading-[1.07] tracking-[-0.035em] text-black dark:text-white">
-          Revenue Systems for Builders
+        <h1 className="mx-auto mt-5 max-w-3xl text-balance text-[clamp(2.35rem,6vw,3.75rem)] font-medium leading-[1.06] tracking-[-0.035em] text-black dark:text-white">
+          Learn GTM Engineering
+          <br />
+          From Zero to Pro
         </h1>
 
-        <p className="mx-auto mt-5 max-w-2xl text-[18px] font-normal leading-[28px] text-[#5c5c5c] dark:text-[#a3a3a3]">
-          The free, zero-jargon curriculum for Go-To-Market (GTM) engineers.
-          <br className="hidden sm:inline" /> Learn campaign math, data enrichment, sending infra,
-          and AI workflows by building.
+        <p className="mx-auto mt-5 max-w-2xl text-balance text-[17px] font-normal leading-[27px] text-[#5c5c5c] dark:text-[#a3a3a3] sm:text-[18px] sm:leading-[28px]">
+          The free, hands-on curriculum for modern B2B sales and outbound systems. Master offers,
+          data enrichment, deliverability, and AI workflows step by step.
         </p>
 
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">

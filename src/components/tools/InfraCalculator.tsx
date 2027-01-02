@@ -8,7 +8,7 @@ export function InfraCalculator() {
   const [sendsPerInbox, setSendsPerInbox] = useState(15);
   const [inboxesPerDomain, setInboxesPerDomain] = useState(3);
   const [reservePct, setReservePct] = useState(25);
-  const [costPerInbox, setCostPerInbox] = useState(3); // $3 reseller vs $8 direct
+  const [costPerInbox, setCostPerInbox] = useState(3);
   const [copied, setCopied] = useState(false);
 
   const plan = useMemo(() => {
@@ -19,18 +19,44 @@ export function InfraCalculator() {
     const totalDomains = Math.ceil(totalInboxes / Math.max(1, inboxesPerDomain));
 
     const inboxMonthlyCost = totalInboxes * costPerInbox;
-    const domainAnnualCost = totalDomains * 11; // ~$11/yr .com
+    const domainAnnualCost = totalDomains * 11;
     const domainMonthlyAmortized = domainAnnualCost / 12;
-    const sequencerName = monthlyTarget >= 50000 ? "EmailBison (Dedicated IP)" : "Smartlead / Instantly";
+    const sequencerName =
+      monthlyTarget >= 50000 ? "EmailBison (Dedicated IP)" : "Smartlead / Instantly";
     const sequencerCost = monthlyTarget >= 50000 ? 500 : 94;
     const totalMonthly = inboxMonthlyCost + domainMonthlyAmortized + sequencerCost;
 
     const warmupDays = [
-      { days: "Days 1 to 3", warm: "5 → 7 / inbox", cold: "0 (Warmup only)", note: "Verify SPF, DKIM, DMARC & custom tracking OFF" },
-      { days: "Days 4 to 8", warm: "8 → 12 / inbox", cold: "0 (Warmup only)", note: "70%+ reply rate inside warmup pool" },
-      { days: "Days 9 to 15", warm: "13 → 20 / inbox", cold: "0 (Warmup only)", note: "Run first inbox placement test on Day 14" },
-      { days: "Days 16 to 20", warm: "15 / inbox", cold: "5 → 9 / inbox", note: "Launch verified list (<3% bounce), monitor replies" },
-      { days: "Day 21+", warm: "10 to 15 / inbox", cold: `${sendsPerInbox} / inbox`, note: "Steady state: swap any decaying inbox from reserve" },
+      {
+        days: "Days 1 to 3",
+        warm: "5 -> 7 / inbox",
+        cold: "0 (Warmup only)",
+        note: "Verify SPF, DKIM, DMARC & custom tracking OFF",
+      },
+      {
+        days: "Days 4 to 8",
+        warm: "8 -> 12 / inbox",
+        cold: "0 (Warmup only)",
+        note: "70%+ reply rate inside warmup pool",
+      },
+      {
+        days: "Days 9 to 15",
+        warm: "13 -> 20 / inbox",
+        cold: "0 (Warmup only)",
+        note: "Run first inbox placement test on Day 14",
+      },
+      {
+        days: "Days 16 to 20",
+        warm: "15 / inbox",
+        cold: "5 -> 9 / inbox",
+        note: "Launch verified list (<3% bounce), monitor replies",
+      },
+      {
+        days: "Day 21+",
+        warm: "10 to 15 / inbox",
+        cold: `${sendsPerInbox} / inbox`,
+        note: "Steady state: swap any decaying inbox from reserve",
+      },
     ];
 
     return {
@@ -63,18 +89,18 @@ export function InfraCalculator() {
   };
 
   return (
-    <div className="rounded-xl border border-zinc-200 bg-white shadow-xs">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-200 px-5 py-4">
+    <div className="border border-[#e4e4e7] bg-white dark:border-[#1e293b] dark:bg-[#0b1120]">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#e4e4e7] px-5 py-4 dark:border-[#1e293b]">
         <div className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#eef3ff] text-[#0038c8]">
+          <span className="flex h-8 w-8 items-center justify-center bg-[#eef3ff] text-[#0038c8] dark:bg-[#0f172a] dark:text-[#60a5fa]">
             <Server className="h-4 w-4" />
           </span>
           <div>
-            <h3 className="text-sm font-semibold text-zinc-950">
-              Sending Infrastructure & 15-Day Warmup Planner
+            <h3 className="text-sm font-semibold text-[#09090b] dark:text-white">
+              Sending Infrastructure &amp; 15-Day Warmup Planner
             </h3>
-            <p className="font-mono text-[11px] text-zinc-500">
-              DOMAINS, INBOXES, RESERVES & MONTHLY STACK BUDGET
+            <p className="font-mono text-[11px] text-[#71717a] dark:text-[#94a3b8]">
+              DOMAINS, INBOXES, RESERVES &amp; MONTHLY STACK BUDGET
             </p>
           </div>
         </div>
@@ -93,9 +119,9 @@ export function InfraCalculator() {
       <div className="grid gap-6 p-4 sm:p-5 lg:grid-cols-12">
         <div className="min-w-0 space-y-4 lg:col-span-5">
           <div>
-            <div className="flex items-center justify-between text-xs font-medium text-zinc-700">
+            <div className="flex items-center justify-between text-xs font-medium text-[#3f3f46] dark:text-[#cbd5e1]">
               <label htmlFor="monthly">Monthly Email Target</label>
-              <span className="font-mono font-semibold text-[#0038c8] tabular-nums">
+              <span className="font-mono font-semibold text-[#0038c8] tabular-nums dark:text-[#60a5fa]">
                 {monthlyTarget.toLocaleString()} / mo
               </span>
             </div>
@@ -113,7 +139,7 @@ export function InfraCalculator() {
 
           <div className="grid grid-cols-2 gap-3">
             <label className="block">
-              <span className="text-[11px] font-medium text-zinc-600">
+              <span className="text-[11px] font-medium text-[#52525b] dark:text-[#94a3b8]">
                 Cold Sends / Inbox / Day
               </span>
               <input
@@ -122,11 +148,11 @@ export function InfraCalculator() {
                 max={30}
                 value={sendsPerInbox}
                 onChange={(e) => setSendsPerInbox(Number(e.target.value) || 15)}
-                className="mt-1 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 font-mono text-sm text-zinc-950 focus:border-[#0038c8] focus:bg-white focus:outline-none"
+                className="mt-1 w-full border border-[#d4d4d8] bg-[#fafafa] px-3 py-1.5 font-mono text-[16px] text-[#09090b] focus:border-[#0038c8] focus:bg-white focus:outline-none dark:border-[#334155] dark:bg-[#0f172a] dark:text-white sm:text-sm"
               />
             </label>
             <label className="block">
-              <span className="text-[11px] font-medium text-zinc-600">
+              <span className="text-[11px] font-medium text-[#52525b] dark:text-[#94a3b8]">
                 Inboxes per Domain
               </span>
               <input
@@ -135,25 +161,24 @@ export function InfraCalculator() {
                 max={5}
                 value={inboxesPerDomain}
                 onChange={(e) => setInboxesPerDomain(Number(e.target.value) || 3)}
-                className="mt-1 w-full rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 font-mono text-sm text-zinc-950 focus:border-[#0038c8] focus:bg-white focus:outline-none"
+                className="mt-1 w-full border border-[#d4d4d8] bg-[#fafafa] px-3 py-1.5 font-mono text-[16px] text-[#09090b] focus:border-[#0038c8] focus:bg-white focus:outline-none dark:border-[#334155] dark:bg-[#0f172a] dark:text-white sm:text-sm"
               />
             </label>
           </div>
 
           <div>
-            <span className="text-[11px] font-medium text-zinc-600">
+            <span className="text-[11px] font-medium text-[#52525b] dark:text-[#94a3b8]">
               Warm Reserve Capacity
             </span>
-            <div className="mt-1.5 grid grid-cols-4 gap-1.5">
+            <div className="mt-1.5 grid grid-cols-4 gap-2">
               {[0, 25, 50, 100].map((pct) => (
                 <button
                   key={pct}
                   type="button"
+                  aria-pressed={reservePct === pct}
                   onClick={() => setReservePct(pct)}
-                  className={`rounded-md border py-1.5 font-mono text-xs font-medium transition-colors ${
-                    reservePct === pct
-                      ? "border-[#0038c8] bg-[#eef3ff] text-[#002999]"
-                      : "border-zinc-200 bg-zinc-50 text-zinc-600 hover:bg-zinc-100"
+                  className={`py-1.5 font-mono text-xs font-medium ${
+                    reservePct === pct ? "gtm-btn-tool-active" : "gtm-btn-tool"
                   }`}
                 >
                   {pct}%
@@ -163,33 +188,31 @@ export function InfraCalculator() {
           </div>
 
           <div>
-            <span className="text-[11px] font-medium text-zinc-600">
+            <span className="text-[11px] font-medium text-[#52525b] dark:text-[#94a3b8]">
               Inbox Sourcing Route
             </span>
             <div className="mt-1.5 grid grid-cols-2 gap-2">
               <button
                 type="button"
+                aria-pressed={costPerInbox === 3}
                 onClick={() => setCostPerInbox(3)}
-                className={`rounded-lg border p-2.5 text-left text-xs transition-colors ${
-                  costPerInbox === 3
-                    ? "border-[#0038c8] bg-[#eef3ff] text-[#002999]"
-                    : "border-zinc-200 bg-zinc-50 text-zinc-700"
+                className={`p-2.5 text-left text-xs ${
+                  costPerInbox === 3 ? "gtm-btn-tool-active" : "gtm-btn-tool"
                 }`}
               >
                 <div className="font-semibold">Reseller (~$3/mo)</div>
-                <div className="mt-0.5 text-[11px] opacity-80">Automated DNS & setup</div>
+                <div className="mt-0.5 text-[11px] opacity-85">Automated DNS &amp; setup</div>
               </button>
               <button
                 type="button"
+                aria-pressed={costPerInbox === 8}
                 onClick={() => setCostPerInbox(8)}
-                className={`rounded-lg border p-2.5 text-left text-xs transition-colors ${
-                  costPerInbox === 8
-                    ? "border-[#0038c8] bg-[#eef3ff] text-[#002999]"
-                    : "border-zinc-200 bg-zinc-50 text-zinc-700"
+                className={`p-2.5 text-left text-xs ${
+                  costPerInbox === 8 ? "gtm-btn-tool-active" : "gtm-btn-tool"
                 }`}
               >
                 <div className="font-semibold">Direct (~$8/mo)</div>
-                <div className="mt-0.5 text-[11px] opacity-80">Manual Workspace DNS</div>
+                <div className="mt-0.5 text-[11px] opacity-85">Manual Workspace DNS</div>
               </button>
             </div>
           </div>
@@ -197,44 +220,52 @@ export function InfraCalculator() {
 
         <div className="min-w-0 space-y-4 lg:col-span-7">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <div className="rounded-lg border border-zinc-200 bg-zinc-50/70 p-3">
-              <p className="font-mono text-[10px] uppercase text-zinc-500">Domains</p>
-              <p className="mt-1 font-mono text-xl font-semibold text-zinc-950 tabular-nums">
+            <div className="border border-[#e4e4e7] bg-[#fafafa] p-3 dark:border-[#1e293b] dark:bg-[#0f172a]">
+              <p className="font-mono text-[10px] uppercase text-[#71717a] dark:text-[#94a3b8]">
+                Domains
+              </p>
+              <p className="mt-1 font-mono text-xl font-semibold text-[#09090b] tabular-nums dark:text-white">
                 {plan.totalDomains}
               </p>
             </div>
-            <div className="rounded-lg border border-zinc-200 bg-zinc-50/70 p-3">
-              <p className="font-mono text-[10px] uppercase text-zinc-500">Active Inboxes</p>
-              <p className="mt-1 font-mono text-xl font-semibold text-zinc-950 tabular-nums">
+            <div className="border border-[#e4e4e7] bg-[#fafafa] p-3 dark:border-[#1e293b] dark:bg-[#0f172a]">
+              <p className="font-mono text-[10px] uppercase text-[#71717a] dark:text-[#94a3b8]">
+                Active Inboxes
+              </p>
+              <p className="mt-1 font-mono text-xl font-semibold text-[#09090b] tabular-nums dark:text-white">
                 {plan.activeInboxes}
               </p>
             </div>
-            <div className="rounded-lg border border-zinc-200 bg-zinc-50/70 p-3">
-              <p className="font-mono text-[10px] uppercase text-zinc-500">Reserve Pool</p>
-              <p className="mt-1 font-mono text-xl font-semibold text-zinc-950 tabular-nums">
+            <div className="border border-[#e4e4e7] bg-[#fafafa] p-3 dark:border-[#1e293b] dark:bg-[#0f172a]">
+              <p className="font-mono text-[10px] uppercase text-[#71717a] dark:text-[#94a3b8]">
+                Reserve Pool
+              </p>
+              <p className="mt-1 font-mono text-xl font-semibold text-[#09090b] tabular-nums dark:text-white">
                 +{plan.reserveInboxes}
               </p>
             </div>
-            <div className="rounded-lg border border-[#c7d8ff] bg-[#eef3ff]/70 p-3">
-              <p className="font-mono text-[10px] uppercase text-[#0038c8]">Est. / Month</p>
-              <p className="mt-1 font-mono text-xl font-semibold text-[#002999] tabular-nums">
+            <div className="border border-[#c7d8ff] bg-[#eef3ff]/70 p-3 dark:border-[#1e3a8a] dark:bg-[#172554]/50">
+              <p className="font-mono text-[10px] uppercase text-[#0038c8] dark:text-[#60a5fa]">
+                Est. / Month
+              </p>
+              <p className="mt-1 font-mono text-xl font-semibold text-[#002999] tabular-nums dark:text-white">
                 ${Math.round(plan.totalMonthly).toLocaleString()}
               </p>
             </div>
           </div>
 
-          <div className="rounded-lg border border-zinc-200 overflow-hidden">
-            <div className="flex flex-wrap items-center justify-between gap-2 bg-zinc-50 px-3.5 py-2 border-b border-zinc-200">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-600">
-                15-Day Warmup & Ramp Schedule
+          <div className="overflow-hidden border border-[#e4e4e7] dark:border-[#1e293b]">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#e4e4e7] bg-[#fafafa] px-3.5 py-2 dark:border-[#1e293b] dark:bg-[#0f172a]">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52525b] dark:text-[#cbd5e1]">
+                15-Day Warmup &amp; Ramp Schedule
               </span>
-              <span className="font-mono text-[10px] text-zinc-500">
+              <span className="font-mono text-[10px] text-[#71717a] dark:text-[#94a3b8]">
                 Recommended: {plan.sequencerName}
               </span>
             </div>
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs">
-                <thead className="border-b border-zinc-100 bg-white font-mono text-[10px] uppercase text-zinc-400">
+                <thead className="border-b border-[#e4e4e7] bg-white font-mono text-[10px] uppercase text-[#71717a] dark:border-[#1e293b] dark:bg-[#0b1120] dark:text-[#94a3b8]">
                   <tr>
                     <th className="px-3.5 py-2">Phase</th>
                     <th className="px-3.5 py-2">Warmup</th>
@@ -242,19 +273,19 @@ export function InfraCalculator() {
                     <th className="px-3.5 py-2">Operational Note</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-zinc-100">
+                <tbody className="divide-y divide-[#e4e4e7] dark:divide-[#1e293b]">
                   {plan.warmupDays.map((row) => (
-                    <tr key={row.days} className="bg-white">
-                      <td className="px-3.5 py-2 font-mono font-medium text-zinc-900 whitespace-nowrap">
+                    <tr key={row.days} className="bg-white dark:bg-[#0b1120]">
+                      <td className="whitespace-nowrap px-3.5 py-2 font-mono font-medium text-[#09090b] dark:text-white">
                         {row.days}
                       </td>
-                      <td className="px-3.5 py-2 font-mono text-zinc-700 whitespace-nowrap">
+                      <td className="whitespace-nowrap px-3.5 py-2 font-mono text-[#3f3f46] dark:text-[#cbd5e1]">
                         {row.warm}
                       </td>
-                      <td className="px-3.5 py-2 font-mono text-[#0038c8] whitespace-nowrap">
+                      <td className="whitespace-nowrap px-3.5 py-2 font-mono text-[#0038c8] dark:text-[#60a5fa]">
                         {row.cold}
                       </td>
-                      <td className="px-3.5 py-2 text-zinc-600">{row.note}</td>
+                      <td className="px-3.5 py-2 text-[#52525b] dark:text-[#94a3b8]">{row.note}</td>
                     </tr>
                   ))}
                 </tbody>

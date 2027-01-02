@@ -28,7 +28,7 @@ Finish all 20 build tasks and all 20 quizzes with your synced email to claim a v
 - **[GTM Tech Stack Picker](https://gtmaxxing.org/tools/stack-picker):** Compare $0, $250, and $1,500 monthly stacks across enrichment, sequencers, automation, and CRM.
 
 ### 3. Open Resource Hubs
-- **[Knowledge Vault](https://gtmaxxing.org/vault):** 49 credited creator playbooks across cold email, Clay, deliverability, AI/MCP, and RevOps.
+- **[Knowledge Vault](https://gtmaxxing.org/vault):** 70+ credited operator playbooks across Sales & Offers, SEO & AEO, cold email, Clay, deliverability, AI/MCP, and RevOps.
 - **[GTM Glossary](https://gtmaxxing.org/glossary):** 44 plain-English definitions with real B2B examples (ICP, TAM, PQS, CTL, SPF, DKIM, DMARC, Reverse ETL, and more).
 - **[Weekly Projects](https://gtmaxxing.org/projects):** Concrete weekend and portfolio builds you can show hiring managers or clients.
 - **[Prompt Library](https://gtmaxxing.org/prompts):** Copy-paste Claygent, GPT, and Claude prompts for account research and qualification.

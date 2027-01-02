@@ -32,7 +32,7 @@ export default function CertificatePage() {
 
   const [fullName, setFullName] = useState("");
   const [handle, setHandle] = useState("");
-  const [issueDate, setIssueDate] = useState("Dec 2026");
+  const [issueDate, setIssueDate] = useState("Jan 2027");
   const [copiedPost, setCopiedPost] = useState(false);
 
   const [taskIds, setTaskIds] = useState<string[]>([]);
